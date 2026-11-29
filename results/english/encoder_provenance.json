@@ -1,0 +1,31 @@
+{
+  "imported_on": "2026-11-22",
+  "source_archive": "01_english_encoders_and_baselines_results.zip",
+  "sha256": "b9e523061183327c4eb049e8ab4b731d81de6f27121bfe5c79ebac56e803f93d",
+  "verified_prediction_rows": {
+    "multilingual_mpnet_sts_existing_predictions.csv": 1378,
+    "distilbert_paws_finetuned_predictions.csv": 4980,
+    "minilm_l12_sts_existing_predictions.csv": 1378,
+    "e5_large_paws_existing_predictions.csv": 4980,
+    "labse_paws_existing_predictions.csv": 4980,
+    "localdoc_minilm_paws_existing_predictions.csv": 4980,
+    "multilingual_mpnet_paws_existing_predictions.csv": 4980,
+    "labse_sts_existing_predictions.csv": 1378,
+    "mbert_paws_finetuned_predictions.csv": 4980,
+    "xlmr_paws_finetuned_predictions.csv": 4980,
+    "minilm_l12_paws_existing_predictions.csv": 4980,
+    "mdeberta_sts_finetuned_predictions.csv": 1378,
+    "mbert_sts_finetuned_predictions.csv": 1378,
+    "distilbert_sts_finetuned_predictions.csv": 1378,
+    "e5_large_sts_existing_predictions.csv": 1378,
+    "xlmr_sts_finetuned_predictions.csv": 1378,
+    "localdoc_minilm_sts_existing_predictions.csv": 1378,
+    "mdeberta_paws_finetuned_predictions.csv": 4980
+  },
+  "notes": "Prediction sentences and gold labels match the repository English test pairs. Source training notebook not supplied. Lexical/embedding STS errors retain their original uncalibrated score scale; use correlations for comparison.",
+  "recomputed_summary_checks": {
+    "paws_confusion_counts": "exact",
+    "sts_pearson_max_abs_difference": 3.963778527626971e-09,
+    "sts_pearson_tolerance": 1e-06
+  }
+}

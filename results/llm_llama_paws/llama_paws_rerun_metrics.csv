@@ -1,0 +1,3 @@
+n,accuracy,precision,recall,f1,mcc,tn,fp,fn,tp,model,model_id,task,condition,seed,split
+4980,0.555421686746988,0.0,0.0,0.0,0.0,2766,0,2214,0,llama32_3b,meta-llama/Llama-3.2-3B-Instruct,paws,zero_shot,42,test
+4980,0.9066265060240963,0.8803827751196173,0.9141824751580849,0.8969643252825171,0.8121330742913001,2491,275,190,2024,llama32_3b,meta-llama/Llama-3.2-3B-Instruct,paws,qlora_finetuned,42,test

@@ -1,0 +1,24 @@
+{
+  "imported_on": "2026-11-22",
+  "sources": [
+    {
+      "notebook": "english-sts-paws-zero-shot-qlora.ipynb",
+      "sha256": "53dc95d663bb8e8801ef2d765057b0a6a47e03520c7dee0f3cb42e59c6c3a7e4",
+      "extracted_rows": 4,
+      "precision": "six decimal places as displayed in saved notebook output"
+    },
+    {
+      "notebook": "qwen3-4b-english-sts-paws-zero-shot-qlora.ipynb",
+      "sha256": "487009db513cb8bc648acb02ff724687bbedd9a5d69138381d4f4f05a31ca44d",
+      "extracted_rows": 4,
+      "precision": "six decimal places as displayed in saved notebook output"
+    },
+    {
+      "notebook": "llama-3-2-3b-instruct-english-sts-paws-zero-s (1).ipynb",
+      "sha256": "9e0eabb5436becaf4f0b39b836a44e5a1908b98e6fb105822cb55a38c5477119",
+      "extracted_rows": 4,
+      "precision": "six decimal places as displayed in saved notebook output"
+    }
+  ],
+  "notes": "All three LLMs have saved English STS and PAWS zero-shot and QLoRA summaries. Values retained as reported, without GPU reruns."
+}

@@ -1,0 +1,8 @@
+{
+  "source": "llama-paws (1).ipynb",
+  "source_sha256": "e64b8550a3424978c49e066275485339cc5bb173b6ff258877df342c87aa51b0",
+  "split": "test",
+  "zero_shot_n": 4980,
+  "qlora_n": 4980,
+  "notes": "Executed notebook confirms test F1 0.8969643252825171. Earlier 0.8955552497591853 belongs to dev (7991 pairs). Original collapsed run retained separately."
+}

@@ -1,0 +1,12 @@
+{
+  "source": "Downloads/AzSemBench_results_small/paraphrase_detection_all_metrics.csv",
+  "recovered_date": "2026-11-15",
+  "source_sha256": "5b1e88cef49418b1ae0210f6019cb0b3c81126a7968786a4bd4cd27ac04b6a6a",
+  "rows": 32,
+  "verification": {
+    "sentence_pairs_and_labels_match_repository": true,
+    "verified_pair_predictions": 498176,
+    "confusion_counts_reproduced_for_all_train_dev_test_rows": true
+  },
+  "threshold_selection": "development F1, accuracy tie-break; fixed on test"
+}

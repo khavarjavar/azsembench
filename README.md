@@ -108,45 +108,39 @@ python audit_core_and_translation_dataset.py --out-dir /tmp/azsembench-model-rea
 
 ## Run the notebooks
 
+The individual evaluation, fine-tuning and diagnostic notebooks have been replaced by two unified workflows. Existing result files and provenance are retained; these new workflows have not been rerun here and do not change historical scores.
+
 | Notebook | Workflow |
 |---|---|
-| [evaluate_sts.ipynb](notebooks/evaluate_sts.ipynb) | Evaluate existing sentence encoders on STS; no weight updates; embedding and lexical scores |
-| [evaluate_paraphrase.ipynb](notebooks/evaluate_paraphrase.ipynb) | Evaluate existing sentence encoders on PAWS-Wiki; choose a cosine threshold on dev F1 |
-| [finetune_sts.ipynb](notebooks/finetune_sts.ipynb) | Fine-tune four multilingual cross-encoders with a 1-output STS regression head |
-| [finetune_paws.ipynb](notebooks/finetune_paws.ipynb) | Fine-tune four multilingual cross-encoders for binary paraphrase classification; supplied results included |
-| [llm_sts_llama.ipynb](notebooks/llm_sts_llama.ipynb) | Llama 3.2 3B: zero-shot and QLoRA STS |
-| [llm_paws_qwen.ipynb](notebooks/llm_paws_qwen.ipynb) | Qwen3-4B: zero-shot and QLoRA PAWS |
-| [llm_paws_gemma.ipynb](notebooks/llm_paws_gemma.ipynb) | Gemma 3 4B: zero-shot and QLoRA PAWS |
-| [llm_paws_llama.ipynb](notebooks/llm_paws_llama.ipynb) | Llama 3.2 3B: zero-shot and QLoRA PAWS |
+| [01_azsembench_all_models_both_languages.ipynb](notebooks/01_azsembench_all_models_both_languages.ipynb) | English and Azerbaijani STS/PAWS: eight lexical baselines, existing encoders, four supervised encoders, and Gemma/Qwen/Llama zero-shot and QLoRA |
+| [02_azsembench_statistical_analysis.ipynb](notebooks/02_azsembench_statistical_analysis.ipynb) | Test metrics, paired bootstrap confidence intervals and differences, Wilcoxon, exact McNemar, within-language and matched cross-language comparisons, Holm correction |
 
-Open the notebook in Colab or Kaggle, enable Internet and a GPU, then run every cell from top to bottom. The first code cell installs dependencies. Each notebook downloads `core_model_ready.csv` **from this repository itself**, using `https://raw.githubusercontent.com/MehribanAliyeva/azsembench/main/data/model_ready/core_model_ready.csv`. No dataset upload or Kaggle input is required. The initial publication must include that file before notebook downloads work.
-
-For local execution:
+Run notebook 01 in cell order in a fresh CUDA GPU session with Internet enabled, on Kaggle, Colab or locally. The dependency cell installs the runtime; restart if requested. Set model-family switches, `LANGUAGES` and `TASKS` before running the experiments. MiniLM-L12 is evaluated on PAWS only. The full matrix is expensive; run selected families in separate fresh sessions if needed. Unsloth is loaded before Transformers when Gemma is enabled. Runtime package versions are recorded; the dependency installation is not a locked environment.
 
 ```bash
 python -m pip install -r requirements-notebooks.txt
 jupyter lab
 ```
 
-The notebook configuration reads `AZSEMBENCH_REPO` and `AZSEMBENCH_REF` from environment variables or `.env`. Set the ref to a commit SHA to reproduce a fixed dataset. The download cell prints the URL and SHA-256. `AZSEMBENCH_OUTPUT_DIR` overrides each notebook's default `outputs/<workflow>/` path. CSV results are linked at the end; model weights are not bundled into an automatic ZIP.
+Notebook 01 downloads `core_model_ready.csv` **from this GitHub repository**. Set `AZSEMBENCH_REPO` and `AZSEMBENCH_REF` through environment variables or `.env`; prefer a commit SHA. Optional `AZSEMBENCH_DATA_SHA256` verifies content. Both languages use the same filtered pairs, labels, partitions and task/split/source IDs. Download URL, hash, package versions, seed and family switches are recorded in `run_config.json`.
 
-Existing STS models: `LocalDoc/az-en-MiniLM-L6-v2`, LaBSE, multilingual MPNet, multilingual E5-large. Paraphrase evaluation also includes multilingual MiniLM-L12-v2. E5 uses `query: ` on both sentences for symmetric similarity. Embeddings are L2-normalized.
+Use `HF_TOKEN` through an environment variable, ignored `.env`, Kaggle Secrets or Colab Secrets, and obtain gated-model access before running Llama/Gemma. Notebook sources contain no personal credentials and published outputs are cleared. The statistics notebook needs neither a GPU nor a model token.
 
-Both encoder fine-tuning notebooks use only `FacebookAI/xlm-roberta-base`, `google-bert/bert-base-multilingual-cased`, `distilbert/distilbert-base-multilingual-cased`, and `microsoft/mdeberta-v3-base`. Each encodes the sentence pair jointly. STS selects the best checkpoint by **dev Pearson**; PAWS selects by **dev F1**. Test is held out from checkpoint and threshold selection. Seed is 42; max sequence length is 192; learning rate is 2e-5; weight decay is 0.01; training batch size is 8 with 2 gradient-accumulation steps; evaluation batch size is 32. STS allows 5 epochs with early-stopping patience 2; PAWS allows 4 epochs with patience 1. These are the prepared notebook settings, not a recovered log of the supplied runs.
+`AZSEMBENCH_OUTPUT_DIR` is the output parent (default `/kaggle/working` on Kaggle or `outputs` locally). Choose a fresh parent per experiment. Notebook 01 writes standardized test predictions, incremental metrics, adapters and a dataset snapshot into `azsembench_all_models/` and creates its sibling ZIP. Existing predictions stop a new run from silently overwriting them. Use the directory or ZIP with notebook 02; set `AZSEMBENCH_PREDICTIONS_DIR` for a different location, including a Kaggle input mount. Outputs from disjoint model-family runs can be combined; conflicting copies of the same run are rejected. Analyze each experimental seed separately.
 
-STS uses float32 regression loss and reports raw and clipped [0,5] predictions separately. Its tokenizer uses a fast implementation where available and falls back to a slow tokenizer. PAWS neural predictions use paraphrase probability at least 0.5. Its lexical baselines choose thresholds by dev F1, breaking ties by accuracy. Temporary checkpoints are deleted after saving the best model; CSV progress is saved after each model. Models run sequentially to limit GPU memory usage.
+### Current experiment settings
 
-### Small-LLM notebooks
+Existing encoders use normalized embeddings and cosine; E5 receives `query: ` on both sentences. Lexical and embedding PAWS thresholds are selected on development F1. Their native STS similarity scores support correlation comparisons, while regression-error comparisons require a common 0–5 scale.
 
-Use a fresh CUDA GPU session for each notebook; Gemma uses Unsloth while Qwen and Llama use Transformers/PEFT/TRL. Run the dependency cell first, then the configuration, data, zero-shot, training and adapted evaluation cells in order. Llama checkpoints require approved Hugging Face access. Set `HF_TOKEN` in an environment variable, an ignored local `.env`, Kaggle Secrets or Colab Secrets. The notebooks never embed personal credentials and their published outputs are cleared.
+The four supervised encoders are mDeBERTa-v3-base, XLM-RoBERTa-base, multilingual BERT and multilingual DistilBERT. A manual FP32 PyTorch loop uses seed 42, maximum length 256, learning rate 2e-5, batch size 8, gradient accumulation 2, weight decay 0.01 and 6% warmup. STS runs three epochs and selects development Pearson; PAWS selects development F1 after two epochs (three for XLM-R). PAWS decisions use the two-class argmax. Weak test outcomes are retained with a warning rather than removed from the results.
 
-These notebooks fetch `core_model_ready.csv` from this repo, print its SHA-256, explicitly select Azerbaijani columns and the relevant task, and preserve split assignments. PAWS IDs combine split and source ID because source IDs repeat between partitions. No Kaggle dataset mount is needed. `AZSEMBENCH_REPO` / `AZSEMBENCH_REF` select a repository revision, optional `AZSEMBENCH_DATA_SHA256` verifies its content, and `AZSEMBENCH_OUTPUT_DIR` sets the parent of each notebook's separate output directory. Pin the ref and expected hash for a reproducible run. Configuration metadata prevents reusing outputs with a different model, dataset or main training settings; choose a fresh output directory when changing prompts or other experimental settings.
+The three LLMs use deterministic STS generation and direct next-token `0`/`1` scores for PAWS. QLoRA uses one epoch, maximum length 256, learning rate 2e-4, batch size 1, accumulation 4, rank 16 and 50 warmup steps. STS uses its full training split; PAWS uses a stratified 15,000-example training subset. Gemma uses Unsloth with alpha 16/dropout 0; Qwen and Llama use Transformers/PEFT with alpha 32/dropout 0.05. These are the new notebook settings, not recovered historical run logs or a guarantee of reproducing prior scores.
 
-All three PAWS notebooks retain the submitted workflow's **15,000 stratified training examples**, **one epoch**, seed **42**, maximum sequence length **256**, learning rate **2e-4**, training batch **1**, gradient accumulation **4**, inference batch **16**, and LoRA rank **16**. Gemma uses alpha **16**, dropout **0.0** and Unsloth; Qwen and Llama use alpha **32**, dropout **0.05** and 4-bit NF4 base weights with float32 trainable adapters. Training uses 50 warmup steps, packing and completion-only loss when supported by the installed TRL configuration. No development evaluation or intermediate checkpoint selection is performed in these PAWS runs. Runtime versions and accepted trainer arguments are printed.
+### Statistical analysis
 
-PAWS decisions compare the next-token logits of `0` and `1`; probabilities normalize those two logits, and the larger logit determines the label. Left padding is used for batched classification. Qwen disables thinking in its chat template. The fine-tuned evaluation reloads a fresh base plus the saved adapter and recomputes its predictions. The cleaned Gemma workflow also corrects a copied Qwen model label in prediction records. These maintenance changes apply to future runs; imported historical metrics remain unchanged.
+Run notebook 02 after collecting standardized test prediction exports from notebook 01. Set `AZSEMBENCH_N_BOOT` (default 10,000; 2,000 for development). It produces aggregate metrics, within-language pairwise tables, same-model AZ-minus-EN comparisons, a paper summary and a ZIP under `azsembench_statistical_analysis/`.
 
-Llama STS uses the submitted notebook's two epochs, maximum length 384, learning rate 2e-4, batch size 1, accumulation 8, and LoRA rank 16 / alpha 32 / dropout 0.05. Its Azerbaijani prompt requests a 0–5 score with deterministic generation. Adapters, predictions, run configuration and trainer logs are saved under the configured output directory, which is ignored by Git. The cleaned workflows have not been retrained here.
+Runs must have identical matched test IDs and gold labels; conflicting duplicates and partial paired exports stop the analysis. Aggregate historical CSVs alone cannot support paired testing. Percentile bootstrap intervals quantify example-sampling uncertainty conditional on each trained model, not training-seed variance. Bootstrap tail values are approximate; exact McNemar tests assess PAWS correctness and Wilcoxon tests assess STS absolute errors. Holm correction is separate for each metric/test within the documented task/language family. Predeclare primary outcomes; sentence-cluster resampling may be needed when examples share sentences. Native similarity scores are excluded from STS MAE/RMSE/R² and error-based tests. No new statistical findings are claimed before running the analysis.
 
 ## Metrics and score functions
 
@@ -169,7 +163,7 @@ A score function computes a similarity per pair; an evaluation metric compares t
 
 Correlations are undefined (saved as blank/NaN) for constant predictions, constant labels, or fewer than two examples. Uncalibrated lexical and embedding similarities are not STS scores in [0,5], so their supplied evaluation reports correlations rather than regression errors. The fine-tuning notebook reports regression errors for neural outputs and correlations for lexical baselines.
 
-The supplied fine-tuned STS CSV also reports `binary_*` metrics: both gold and predicted scores are converted to positive when they are **>=4.0**. This is an auxiliary high-similarity diagnostic, not the PAWS paraphrase task. The cleaned notebook retains it.
+The supplied fine-tuned STS CSV also reports `binary_*` metrics: both gold and predicted scores are converted to positive when they are **>=4.0**. This is an auxiliary high-similarity diagnostic, not the PAWS paraphrase task. It remains in the historical exports; the combined workflow reports the primary continuous STS metrics.
 
 ### Paraphrase and binary STS metrics
 
@@ -236,11 +230,11 @@ E5 has the highest cosine Pearson; LocalDoc has the highest cosine Spearman. Amo
 
 mDeBERTa is strongest among the four supplied fine-tuned STS runs. Its Pearson exceeds the best supplied existing-model cosine Pearson by approximately 0.0978. This is a comparison of different systems, including different encoders and joint pair encoding; it is not a controlled estimate of the effect of fine-tuning alone.
 
-[Fine-tuned STS metrics](results/sts_finetuned/sts_finetuned_all_metrics.csv) contain 12 rows (four models × three splits). This supplied CSV has no prediction-variant column, fine-tuned predictions, training logs, or additional regression/lexical metrics. The new notebook emits raw/clipped variants and additional diagnostics on future runs. The supplied values are not relabeled as either variant.
+[Fine-tuned STS metrics](results/sts_finetuned/sts_finetuned_all_metrics.csv) contain 12 rows (four models × three splits). This supplied CSV has no prediction-variant column, fine-tuned predictions, training logs, or additional regression/lexical metrics. The combined notebook emits its regression predictions and additional diagnostics on future runs. The supplied values are not relabeled as either variant.
 
 ### Small-LLM results: STS and PAWS
 
-The current study compares zero-shot and QLoRA conditions for **Gemma 3 4B IT**, **Qwen3-4B** and **Llama 3.2 3B Instruct**, superseding the earlier LLM experiment. All three STS and all three PAWS result summaries are available. Qwen PAWS metrics come from stored notebook outputs; Gemma and Llama PAWS metrics come from separately supplied result dictionaries/logs. Cleaned PAWS workflows for all three models and the supplied Llama STS workflow are included.
+The current study compares zero-shot and QLoRA conditions for **Gemma 3 4B IT**, **Qwen3-4B** and **Llama 3.2 3B Instruct**, superseding the earlier LLM experiment. All three STS and all three PAWS result summaries are available. Qwen PAWS metrics come from stored notebook outputs; Gemma and Llama PAWS metrics come from separately supplied result dictionaries/logs. The combined workflow now covers all three models on both tasks and languages.
 
 #### STS test results
 
@@ -261,9 +255,26 @@ All three adapted LLMs exceed the strongest existing-model cosine Pearson (E5-la
 
 Sources: [Gemma STS metrics](results/llm_gemma_sts/gemma_sts_metrics.csv), [Qwen STS metrics](results/llm_qwen_sts/qwen_sts_metrics.csv), and [Llama STS metrics](results/llm_llama_sts/llama_sts_metrics.csv). Gemma and Qwen values come from six-decimal screenshots. Llama's zero-shot dictionary retains full precision; its fine-tuned summary is displayed to six decimals in the supplied notebook. Provenance files record the origins of each export. Raw LLM predictions and weights were not supplied.
 
+#### Lexical PAWS test results
+
+Recovered saved results evaluate the same **4,980 PAWS test pairs**. Thresholds were selected on development F1, breaking ties by accuracy. All 498,176 lexical pair predictions across train/dev/test were checked against repository sentences and labels; their confusion counts reproduce the supplied metric summaries.
+
+| Baseline | Accuracy ↑ | Precision ↑ | Recall ↑ | F1 ↑ | MCC ↑ | ROC-AUC ↑ |
+|---|---:|---:|---:|---:|---:|---:|
+| SequenceMatcher | 0.758233 | 0.714894 | 0.758808 | 0.736196 | 0.514211 | 0.833877 |
+| Levenshtein | 0.738353 | 0.702175 | 0.714544 | 0.708305 | 0.471186 | 0.806583 |
+| Jaro–Winkler | 0.561044 | 0.503735 | 0.852755 | 0.633345 | 0.207642 | 0.714188 |
+| Token overlap | 0.574900 | 0.513901 | 0.809846 | 0.628792 | 0.213403 | 0.643849 |
+| Char-4 Jaccard | 0.542570 | 0.491837 | 0.870822 | 0.628627 | 0.182887 | 0.703121 |
+| Token Jaccard | 0.547992 | 0.495078 | 0.840560 | 0.623137 | 0.178314 | 0.638144 |
+| Token Dice | 0.547992 | 0.495078 | 0.840560 | 0.623137 | 0.178314 | 0.638144 |
+| Char-3 Jaccard | 0.486145 | 0.461760 | 0.940831 | 0.619480 | 0.107234 | 0.657364 |
+
+SequenceMatcher leads the lexical PAWS baselines with **F1 0.736196**, exceeding existing MPNet by 0.119448 and Qwen QLoRA by 0.027727. It remains 0.177411 below fine-tuned mDeBERTa. The strongest lexical method differs by task: char-3 Jaccard leads STS Pearson, while SequenceMatcher leads PAWS F1. [Full lexical PAWS metrics](results/paraphrase_detection/paws_lexical_baseline_metrics.csv) include every split, thresholds, ranking diagnostics and confusion counts.
+
 #### Small-LLM PAWS test results
 
-All reported conditions evaluate **4,980 test pairs** with seed **42**. The submitted PAWS training workflows use a **15,000-example stratified subset** and **one epoch**.
+All reported PAWS conditions use **4,980 test pairs** with seed **42**. The submitted PAWS training workflows use a **15,000-example stratified subset** and **one epoch**.
 
 | Model | Condition | Accuracy ↑ | Precision ↑ | Recall ↑ | F1 ↑ | MCC ↑ |
 |---|---|---:|---:|---:|---:|---:|
@@ -271,14 +282,14 @@ All reported conditions evaluate **4,980 test pairs** with seed **42**. The subm
 | Gemma 3 4B | QLoRA | 0.909639 | 0.895516 | 0.901987 | 0.898740 | 0.817178 |
 | Qwen3-4B | Zero-shot | 0.587952 | 0.521463 | 0.888889 | 0.657315 | 0.273703 |
 | Qwen3-4B | QLoRA | 0.784337 | 0.887755 | 0.589431 | 0.708469 | 0.577160 |
-| Llama 3.2 3B | Zero-shot | 0.508434 | 0.426783 | 0.308040 | 0.357817 | -0.024616 |
-| Llama 3.2 3B | QLoRA | 0.555422 | 0.000000 | 0.000000 | 0.000000 | 0.000000 |
+| Llama 3.2 3B | Zero-shot rerun | 0.555422 | 0.000000 | 0.000000 | 0.000000 | 0.000000 |
+| Llama 3.2 3B | QLoRA rerun | 0.906627 | 0.880383 | 0.914182 | 0.896964 | 0.812133 |
 
 **Gemma** improves F1 from **0.599045 to 0.898740** (+0.299695) and accuracy from **0.730120 to 0.909639** (+17.95 percentage points). Recall rises from 0.453478 to 0.901987 while precision remains high (0.882250 → 0.895516). Gemma QLoRA is the strongest tested LLM on PAWS F1, **0.014868 below** fine-tuned mDeBERTa (0.913607) and **0.281991 above** the strongest existing encoder F1 (MPNet: 0.616749).
 
 **Qwen** improves accuracy by **19.64 percentage points**, F1 by **0.051154**, and MCC by **0.303457**. Precision rises from 0.521463 to 0.887755 while recall decreases from 0.888889 to 0.589431. False positives fall from 1,806 to 165, but false negatives rise from 246 to 909. Qwen QLoRA F1 (0.708469) exceeds MPNet by 0.091720 while remaining 0.205138 below mDeBERTa.
 
-**Llama** behaves differently: QLoRA predicts **every test pair as non-paraphrase** (TN=2,766, FP=0, FN=2,214, TP=0). Its accuracy rises from 0.508434 to 0.555422 because non-paraphrases are the majority class, while F1 falls from 0.357817 to **0.000000** and MCC is **0.000000**. This run does not provide a useful positive-class detector. The result is retained rather than omitted. Diagnosing the training objective, completion labels, adapter behavior and decision scores requires further investigation; the aggregate metrics do not identify a cause.
+**Llama’s updated run** reaches test accuracy **0.906627**, precision **0.880383**, recall **0.914182**, F1 **0.896964** and MCC **0.812133** after QLoRA. The latest zero-shot run predicts all pairs as non-paraphrases (F1 0). The executed notebook confirms these test results on 4,980 pairs; the earlier F1 0.895555 is its development result on 7,991 pairs. [Rerun metrics](results/llm_llama_paws/llama_paws_rerun_metrics.csv) supersede the historical collapsed QLoRA run, which is retained for provenance.
 
 | Model | Condition | TN | FP | FN | TP |
 |---|---|---:|---:|---:|---:|
@@ -286,18 +297,14 @@ All reported conditions evaluate **4,980 test pairs** with seed **42**. The subm
 | Gemma 3 4B | QLoRA | 2533 | 233 | 217 | 1997 |
 | Qwen3-4B | Zero-shot | 960 | 1806 | 246 | 1968 |
 | Qwen3-4B | QLoRA | 2601 | 165 | 909 | 1305 |
-| Llama 3.2 3B | Zero-shot | 1850 | 916 | 1532 | 682 |
-| Llama 3.2 3B | QLoRA | 2766 | 0 | 2214 | 0 |
+| Llama 3.2 3B | Zero-shot rerun | 2766 | 0 | 2214 | 0 |
+| Llama 3.2 3B | QLoRA rerun | 2491 | 275 | 190 | 2024 |
 
-The encoder PAWS workflow uses the full 49,301-row training split, while the submitted LLM PAWS workflow uses 15,000 examples and one epoch. These descriptive comparisons do not isolate architecture or fine-tuning effectiveness. ROC-AUC, average precision and Brier scores were not supplied for these LLM PAWS runs and are not inferred from hard labels. No lexical PAWS result is supplied.
+The encoder PAWS workflow uses the full 49,301-row training split, while the submitted LLM PAWS workflow uses 15,000 examples and one epoch. These descriptive comparisons do not isolate architecture or fine-tuning effectiveness. ROC-AUC, average precision and Brier scores were not supplied for these LLM PAWS runs and are not inferred from hard labels.
 
-Sources: [Gemma PAWS metrics](results/llm_gemma_paws/gemma_paws_metrics.csv), [Qwen PAWS metrics](results/llm_qwen_paws/qwen_paws_metrics.csv), and [Llama PAWS metrics](results/llm_llama_paws/llama_paws_metrics.csv). Each directory includes provenance; reported values and confusion-matrix counts are imported unchanged. Raw LLM predictions and adapters were not supplied.
+Sources: [Gemma PAWS metrics](results/llm_gemma_paws/gemma_paws_metrics.csv), [Qwen PAWS metrics](results/llm_qwen_paws/qwen_paws_metrics.csv), and [latest Llama PAWS rerun metrics](results/llm_llama_paws/llama_paws_rerun_metrics.csv). Each directory includes provenance; reported values and confusion-matrix counts are imported unchanged. Raw LLM predictions and adapters were not supplied.
 
-| Model | STS metrics | STS notebook | PAWS metrics | PAWS notebook |
-|---|---|---|---|---|
-| Gemma 3 4B IT | Available | Awaiting intended attachment | Available | [Ready](notebooks/llm_paws_gemma.ipynb) |
-| Qwen3-4B | Available | Awaiting intended attachment | Available | [Ready](notebooks/llm_paws_qwen.ipynb) |
-| Llama 3.2 3B Instruct | Available | [Ready](notebooks/llm_sts_llama.ipynb) | Available | [Ready](notebooks/llm_paws_llama.ipynb) |
+The [combined experiment notebook](notebooks/01_azsembench_all_models_both_languages.ipynb) now provides both STS and PAWS workflows for Gemma, Qwen and Llama in both languages. Supplied historical metrics remain separate from future reruns.
 
 The earlier [Gemma and Qwen STS supplement](presentations/AzSemBench_Gemma_Qwen_STS_Supplement.pptx) is a historical STS presentation. The tables above contain the latest supplied results.
 
@@ -373,3 +380,63 @@ git push -u origin main
 ```
 
 If `origin` already exists, inspect `git remote -v` rather than adding it again. The local `.env`, `.venv`, intermediate builds and model outputs are ignored. The first push makes the notebook dataset-download URLs available. Source snapshots, cache and overrides are retained because they contributed to `model_ready`; experimental caches, backups, IDE files and obsolete weights are excluded.
+
+## English experiments and comparison with Azerbaijani
+
+The English experiments use `sentence1_en` and `sentence2_en` from the same filtered `core_model_ready.csv`; they retain its labels and partitions rather than using an independently filtered English dataset. English STS test has **1,378 pairs**, and English PAWS test has **4,980 pairs**.
+
+Use the [combined bilingual experiment notebook](notebooks/01_azsembench_all_models_both_languages.ipynb) for all English encoder, lexical and LLM runs, and [statistical analysis](notebooks/02_azsembench_statistical_analysis.ipynb) for matched comparisons. The historical English results below remain unchanged.
+
+### English existing encoders, fine-tuned encoders and lexical baselines
+
+Encoder predictions in the supplied English archive were checked against repository English test sentence pairs and labels. The archive does not include its training notebook, so missing training details are not inferred. All supplied metric columns and gzip-compressed encoder predictions are in [results/english](results/english/). STS comparisons use correlations, since uncalibrated lexical/embedding scores have a different scale from the 0–5 target.
+
+| System | Condition | STS Pearson ↑ | STS Spearman ↑ | PAWS accuracy ↑ | PAWS F1 ↑ | PAWS ROC-AUC ↑ |
+|---|---|---:|---:|---:|---:|---:|
+| LocalDoc MiniLM | Existing | 0.779438 | 0.790951 | 0.444578 | 0.615513 | 0.559364 |
+| LaBSE | Existing | 0.726840 | 0.722434 | 0.452410 | 0.615102 | 0.591791 |
+| Multilingual MPNet | Existing | 0.854303 | 0.868254 | 0.444779 | 0.615598 | 0.634253 |
+| MiniLM-L12 | Existing | 0.834199 | 0.844269 | 0.447992 | 0.615793 | 0.606016 |
+| E5-large | Existing | 0.835883 | 0.854807 | 0.530723 | 0.613910 | 0.636850 |
+| mDeBERTa-v3 | Fine-tuned | 0.877817 | 0.873921 | 0.949799 | 0.943618 | 0.984155 |
+| XLM-RoBERTa | Fine-tuned | 0.829866 | 0.817844 | 0.555422 | 0.000000 | 0.499859 |
+| Multilingual BERT | Fine-tuned | 0.846121 | 0.835040 | 0.923695 | 0.915780 | 0.975372 |
+| DistilBERT | Fine-tuned | 0.796055 | 0.784210 | 0.890964 | 0.879092 | 0.956806 |
+| Char-3 Jaccard | Lexical | 0.647744 | 0.647926 | 0.479719 | 0.617339 | 0.595485 |
+| Char-4 Jaccard | Lexical | 0.622599 | 0.627387 | 0.531928 | 0.625903 | 0.639398 |
+| SequenceMatcher | Lexical | 0.504157 | 0.499603 | 0.662450 | 0.675796 | 0.776123 |
+| Token Dice | Lexical | 0.506400 | 0.505765 | 0.460040 | 0.618960 | 0.504412 |
+| Token Jaccard | Lexical | 0.506450 | 0.505765 | 0.460040 | 0.618960 | 0.504412 |
+| Token overlap | Lexical | 0.491529 | 0.492105 | 0.460442 | 0.620212 | 0.510840 |
+| Levenshtein | Lexical | 0.406258 | 0.403710 | 0.596185 | 0.639799 | 0.726011 |
+| Jaro–Winkler | Lexical | 0.331340 | 0.338421 | 0.468072 | 0.616254 | 0.619484 |
+
+mDeBERTa leads English STS Pearson (**0.877817**) and English PAWS F1 (**0.943618**). Char-3 Jaccard leads lexical STS Pearson (**0.647744**); SequenceMatcher leads lexical PAWS F1 (**0.675796**). The supplied fine-tuned English XLM-RoBERTa PAWS run predicts all negatives (F1 0); that observed run is retained.
+
+### English LLM STS results
+
+| Model | Condition | Pearson ↑ | Spearman ↑ | Kendall ↑ | RMSE ↓ | MAE ↓ | R² ↑ |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Gemma 3 4B | Zero-shot | 0.516977 | 0.498397 | 0.399089 | 2.097861 | 1.680022 | -0.891959 |
+| Gemma 3 4B | QLoRA | 0.379912 | 0.340539 | 0.284522 | 2.395828 | 1.873840 | -1.467571 |
+| Qwen3-4B | Zero-shot | 0.012759 | 0.009603 | 0.007998 | 3.015872 | 2.601571 | -2.910068 |
+| Qwen3-4B | QLoRA | 0.375067 | 0.299427 | 0.258287 | 2.396618 | 1.838619 | -1.469199 |
+| Llama 3.2 3B | Zero-shot | 0.334407 | 0.418539 | 0.347805 | 1.445399 | 1.168120 | 0.101881 |
+| Llama 3.2 3B | QLoRA | 0.516936 | 0.475881 | 0.399595 | 2.020811 | 1.496917 | -0.755536 |
+
+### English LLM PAWS results
+
+| Model | Condition | Accuracy ↑ | Precision ↑ | Recall ↑ | F1 ↑ | MCC ↑ |
+|---|---|---:|---:|---:|---:|---:|
+| Gemma 3 4B | Zero-shot | 0.543173 | 0.492925 | 0.959801 | 0.651341 | 0.246978 |
+| Gemma 3 4B | QLoRA | 0.923494 | 0.921767 | 0.904697 | 0.913152 | 0.844916 |
+| Qwen3-4B | Zero-shot | 0.720884 | 0.626071 | 0.924119 | 0.746443 | 0.504618 |
+| Qwen3-4B | QLoRA | 0.929317 | 0.921267 | 0.919603 | 0.920434 | 0.856851 |
+| Llama 3.2 3B | Zero-shot | 0.550000 | 0.495558 | 0.680217 | 0.573387 | 0.128370 |
+| Llama 3.2 3B | QLoRA | 0.923695 | 0.919872 | 0.907407 | 0.913597 | 0.845345 |
+
+Qwen QLoRA leads the supplied English LLM PAWS results at **F1 0.920434**, followed by Llama at **0.913597** and Gemma at **0.913152**. F1 gains over zero-shot are **0.173991** for Qwen, **0.340210** for Llama and **0.261811** for Gemma. English STS does not show uniform improvement: Gemma Pearson decreases from **0.516977 to 0.379912**, while Qwen increases from **0.012759 to 0.375067** and Llama from **0.334407 to 0.516936**. These reported scores do not establish a language effect in isolation because prompts, scoring and training workflows differ across runs.
+
+The English LLM tables preserve the **six decimal places displayed in saved notebook outputs**; full-precision LLM CSVs and predictions were not supplied. [LLM provenance](results/english/llm_provenance.json) and [encoder archive provenance](results/english/encoder_provenance.json) record source hashes and checks. English Llama results are now imported from its completed notebook; PAWS ROC-AUC is 0.604986 zero-shot and 0.975897 after QLoRA.
+
+Approximate published model parameter counts, including embeddings, are recorded in [model_sizes.json](docs/model_sizes.json). Lexical baselines have no model parameter count. Size is not a measurement of speed or memory use.

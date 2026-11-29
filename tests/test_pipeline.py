@@ -142,49 +142,6 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(n, 2); self.assertEqual(len(errors), 1)
 
 
-class NotebookTests(unittest.TestCase):
-    def test_tokenizer_uses_fast_factory_without_recursion(self):
-        import ast
-        root = Path(__file__).resolve().parents[1]
-        notebook = json.loads((root / 'notebooks/finetune_sts.ipynb').read_text())
-        source = '\n'.join(''.join(c['source']) for c in notebook['cells'] if c['cell_type'] == 'code')
-        source = '\n'.join(line for line in source.splitlines() if not line.startswith('%'))
-        nodes = ast.parse(source).body
-        function = next(n for n in nodes if isinstance(n, ast.FunctionDef) and n.name == 'load_tokenizer_robust')
-        calls = []
-        def from_pretrained(name, use_fast):
-            calls.append((name, use_fast))
-            if use_fast:raise ValueError('fast tokenizer unavailable')
-            return 'slow'
-        ns = {'AutoTokenizer': SimpleNamespace(from_pretrained=from_pretrained)}
-        exec(compile(ast.Module(body=[function], type_ignores=[]), '<notebook>', 'exec'), ns)
-        self.assertEqual(ns['load_tokenizer_robust']('example'), 'slow')
-        self.assertEqual(calls, [('example', True), ('example', False)])
-        self.assertNotIn('interneuronai', source)
-
-    def test_fast_threshold_matches_original_brute_force(self):
-        import ast
-        import numpy as np
-        root = Path(__file__).resolve().parents[1]
-        notebook = json.loads((root / 'notebooks/evaluate_paraphrase.ipynb').read_text())
-        source = next(''.join(c['source']) for c in notebook['cells'] if 'def choose_threshold' in ''.join(c['source']))
-        function = next(n for n in ast.parse(source).body if isinstance(n, ast.FunctionDef) and n.name == 'choose_threshold')
-        ns = {'np': np}; exec(compile(ast.Module(body=[function], type_ignores=[]), '<threshold>', 'exec'), ns)
-        rng = np.random.default_rng(42)
-        for size in [1, 2, 10, 100]:
-            for _ in range(20):
-                y = rng.integers(0, 2, size); scores = rng.integers(0, 10, size) / 10
-                unique = np.unique(scores)
-                candidates = unique if len(unique) == 1 else np.r_[unique[0]-1e-6, (unique[:-1]+unique[1:])/2, unique[-1]+1e-6]
-                best_t, best_f, best_a = None, -1., -1.
-                for t in candidates:
-                    pred = scores >= t
-                    tp = np.sum((y == 1) & pred); fp = np.sum((y == 0) & pred); fn = np.sum((y == 1) & ~pred)
-                    f = 2*tp/(2*tp+fp+fn) if 2*tp+fp+fn else 0.
-                    a = np.mean(pred == y)
-                    if f > best_f or (np.isclose(f, best_f) and a > best_a):best_t, best_f, best_a = float(t), float(f), float(a)
-                self.assertEqual(ns['choose_threshold'](y, scores), (best_t, best_f))
-
 
 if __name__ == '__main__':
     unittest.main()

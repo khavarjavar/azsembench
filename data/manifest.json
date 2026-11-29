@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-11-11",
+  "snapshot_date": "2026-11-22",
   "repository": "MehribanAliyeva/azsembench",
   "provenance": {
     "source_snapshots": "Original columns extracted from project data/final_from_cache/azsembench_core.csv and pawsx_multilingual_with_az.csv; exact upstream revision was not recorded in the supplied project.",
@@ -226,6 +226,488 @@
       "rows": 10
     },
     {
+      "path": "results/english/distilbert_paws_finetuned_predictions.csv.gz",
+      "bytes": 397307,
+      "sha256": "823bb7296d4013561ad4f8c6d1b949b1066adec310f744d1de05330a4c6613bf",
+      "columns": [
+        "id",
+        "sentence1",
+        "sentence2",
+        "gold",
+        "prediction",
+        "probability",
+        "model",
+        "condition",
+        "task",
+        "language",
+        "seed",
+        "split"
+      ],
+      "rows": 4980
+    },
+    {
+      "path": "results/english/distilbert_sts_finetuned_predictions.csv.gz",
+      "bytes": 66992,
+      "sha256": "d53e20f405b2b4696879c9a8177db7bdb639095c41528043f32ef5150813bcae",
+      "columns": [
+        "id",
+        "sentence1",
+        "sentence2",
+        "gold",
+        "prediction",
+        "model",
+        "condition",
+        "task",
+        "language",
+        "seed",
+        "split"
+      ],
+      "rows": 1378
+    },
+    {
+      "path": "results/english/e5_large_paws_existing_predictions.csv.gz",
+      "bytes": 390773,
+      "sha256": "41afcb4ae9ce71e7dbec11b27d98193c4e7d8a7e385c2da819a24f15b4e90992",
+      "columns": [
+        "id",
+        "sentence1",
+        "sentence2",
+        "gold",
+        "prediction",
+        "probability",
+        "model",
+        "condition",
+        "task",
+        "language",
+        "seed",
+        "split"
+      ],
+      "rows": 4980
+    },
+    {
+      "path": "results/english/e5_large_sts_existing_predictions.csv.gz",
+      "bytes": 66178,
+      "sha256": "37d0d55c4f0b33ee3be0bc5f1d3ad48b9ed6aec04d2bd8ab8512ec7bfbd4b5b9",
+      "columns": [
+        "id",
+        "sentence1",
+        "sentence2",
+        "gold",
+        "prediction",
+        "model",
+        "condition",
+        "task",
+        "language",
+        "seed",
+        "split"
+      ],
+      "rows": 1378
+    },
+    {
+      "path": "results/english/encoder_provenance.json",
+      "bytes": 1589,
+      "sha256": "9ce127d1fd8c496ba9e70b868a38e70b460e2f4a92db24f4f6322dea8189cc16"
+    },
+    {
+      "path": "results/english/existing_encoder_metrics.csv",
+      "bytes": 1837,
+      "sha256": "707d09d136e3deba5de7f46d984ab8cd1786401c19ed92e3584ede648c04fc7b",
+      "columns": [
+        "model",
+        "task",
+        "pearson",
+        "spearman",
+        "kendall",
+        "rmse",
+        "mae",
+        "r2",
+        "threshold",
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "mcc",
+        "tn",
+        "fp",
+        "fn",
+        "tp",
+        "roc_auc",
+        "language",
+        "split",
+        "n"
+      ],
+      "rows": 10
+    },
+    {
+      "path": "results/english/finetuned_encoder_metrics.csv",
+      "bytes": 1338,
+      "sha256": "972dfb70d486f985ef6de22e8e8bc9e7f7e3119287b81e12589e843401d32752",
+      "columns": [
+        "model",
+        "task",
+        "pearson",
+        "spearman",
+        "kendall",
+        "rmse",
+        "mae",
+        "r2",
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "mcc",
+        "tn",
+        "fp",
+        "fn",
+        "tp",
+        "roc_auc",
+        "language",
+        "split",
+        "n"
+      ],
+      "rows": 8
+    },
+    {
+      "path": "results/english/labse_paws_existing_predictions.csv.gz",
+      "bytes": 391396,
+      "sha256": "7d6d4f710b5bb061f7fdd1d049056526bf64819407fb70116257cdd0b01c667e",
+      "columns": [
+        "id",
+        "sentence1",
+        "sentence2",
+        "gold",
+        "prediction",
+        "probability",
+        "model",
+        "condition",
+        "task",
+        "language",
+        "seed",
+        "split"
+      ],
+      "rows": 4980
+    },
+    {
+      "path": "results/english/labse_sts_existing_predictions.csv.gz",
+      "bytes": 66583,
+      "sha256": "4b7d7263dd2f0cfb1f2ca86d1c5919277a748f465618d7f393d9c546637670a1",
+      "columns": [
+        "id",
+        "sentence1",
+        "sentence2",
+        "gold",
+        "prediction",
+        "model",
+        "condition",
+        "task",
+        "language",
+        "seed",
+        "split"
+      ],
+      "rows": 1378
+    },
+    {
+      "path": "results/english/lexical_metrics.csv",
+      "bytes": 2940,
+      "sha256": "ac4b57dc6c5f284a4009327af736f6442b5bb8c64c2ba461aaaa2d650154bd5d",
+      "columns": [
+        "model",
+        "task",
+        "pearson",
+        "spearman",
+        "kendall",
+        "rmse",
+        "mae",
+        "r2",
+        "threshold",
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "mcc",
+        "tn",
+        "fp",
+        "fn",
+        "tp",
+        "roc_auc",
+        "language",
+        "split",
+        "n"
+      ],
+      "rows": 16
+    },
+    {
+      "path": "results/english/llm_metrics.csv",
+      "bytes": 1840,
+      "sha256": "0cca940a1f457999ef3e6ae531d7e3dc41a732dd342f616eec03cc0afa18cddd",
+      "columns": [
+        "model",
+        "model_id",
+        "language",
+        "task",
+        "condition",
+        "split",
+        "seed",
+        "n",
+        "pearson",
+        "spearman",
+        "kendall",
+        "rmse",
+        "mae",
+        "r2",
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "mcc",
+        "tn",
+        "fp",
+        "fn",
+        "tp",
+        "roc_auc"
+      ],
+      "rows": 12
+    },
+    {
+      "path": "results/english/llm_provenance.json",
+      "bytes": 1006,
+      "sha256": "ce48660a9436eecab52fb1c311bd0a0e7e0e712adf179414c473ce851ed3636f"
+    },
+    {
+      "path": "results/english/localdoc_minilm_paws_existing_predictions.csv.gz",
+      "bytes": 392698,
+      "sha256": "6be791f046d606b15868bedf7c9c14648ef31509d5708e228a24a8cff001fcc5",
+      "columns": [
+        "id",
+        "sentence1",
+        "sentence2",
+        "gold",
+        "prediction",
+        "probability",
+        "model",
+        "condition",
+        "task",
+        "language",
+        "seed",
+        "split"
+      ],
+      "rows": 4980
+    },
+    {
+      "path": "results/english/localdoc_minilm_sts_existing_predictions.csv.gz",
+      "bytes": 66620,
+      "sha256": "9255810dc74fe93fc1d88f336b1a88c5b9a6d0044c338576acb72f47ac8ed4dc",
+      "columns": [
+        "id",
+        "sentence1",
+        "sentence2",
+        "gold",
+        "prediction",
+        "model",
+        "condition",
+        "task",
+        "language",
+        "seed",
+        "split"
+      ],
+      "rows": 1378
+    },
+    {
+      "path": "results/english/mbert_paws_finetuned_predictions.csv.gz",
+      "bytes": 394925,
+      "sha256": "becd8db2468945466fdf59cd2bdf0ba55752de40387320297cfd074d210ad545",
+      "columns": [
+        "id",
+        "sentence1",
+        "sentence2",
+        "gold",
+        "prediction",
+        "probability",
+        "model",
+        "condition",
+        "task",
+        "language",
+        "seed",
+        "split"
+      ],
+      "rows": 4980
+    },
+    {
+      "path": "results/english/mbert_sts_finetuned_predictions.csv.gz",
+      "bytes": 66912,
+      "sha256": "4a30715642450fe4db3279a27dccd904027d27f174e34b91c17cb4378621ec14",
+      "columns": [
+        "id",
+        "sentence1",
+        "sentence2",
+        "gold",
+        "prediction",
+        "model",
+        "condition",
+        "task",
+        "language",
+        "seed",
+        "split"
+      ],
+      "rows": 1378
+    },
+    {
+      "path": "results/english/mdeberta_paws_finetuned_predictions.csv.gz",
+      "bytes": 394471,
+      "sha256": "bb620f434f4ba56e2ad9d055f84ff357ae5e3fdab6c611d0a96c4e8a2d833a95",
+      "columns": [
+        "id",
+        "sentence1",
+        "sentence2",
+        "gold",
+        "prediction",
+        "probability",
+        "model",
+        "condition",
+        "task",
+        "language",
+        "seed",
+        "split"
+      ],
+      "rows": 4980
+    },
+    {
+      "path": "results/english/mdeberta_sts_finetuned_predictions.csv.gz",
+      "bytes": 67029,
+      "sha256": "68000a42ccf018ac7ce54bb7c2b6e68328044f877639e7770bc1e6e7a5cc4bee",
+      "columns": [
+        "id",
+        "sentence1",
+        "sentence2",
+        "gold",
+        "prediction",
+        "model",
+        "condition",
+        "task",
+        "language",
+        "seed",
+        "split"
+      ],
+      "rows": 1378
+    },
+    {
+      "path": "results/english/minilm_l12_paws_existing_predictions.csv.gz",
+      "bytes": 392532,
+      "sha256": "2c3cf9d5ac1491ac90c2a9773612307f244fe8174d201eaa7483734c70fa5dad",
+      "columns": [
+        "id",
+        "sentence1",
+        "sentence2",
+        "gold",
+        "prediction",
+        "probability",
+        "model",
+        "condition",
+        "task",
+        "language",
+        "seed",
+        "split"
+      ],
+      "rows": 4980
+    },
+    {
+      "path": "results/english/minilm_l12_sts_existing_predictions.csv.gz",
+      "bytes": 66893,
+      "sha256": "7f4b21e2d272d6132fe2dbb19e8efeffa0397d6002ba8c41c3d33fcacac248ff",
+      "columns": [
+        "id",
+        "sentence1",
+        "sentence2",
+        "gold",
+        "prediction",
+        "model",
+        "condition",
+        "task",
+        "language",
+        "seed",
+        "split"
+      ],
+      "rows": 1378
+    },
+    {
+      "path": "results/english/multilingual_mpnet_paws_existing_predictions.csv.gz",
+      "bytes": 393515,
+      "sha256": "3edb8c89a2443d4137ef81465e54fc287c0aa34ca7803e41eafaabf394845496",
+      "columns": [
+        "id",
+        "sentence1",
+        "sentence2",
+        "gold",
+        "prediction",
+        "probability",
+        "model",
+        "condition",
+        "task",
+        "language",
+        "seed",
+        "split"
+      ],
+      "rows": 4980
+    },
+    {
+      "path": "results/english/multilingual_mpnet_sts_existing_predictions.csv.gz",
+      "bytes": 67028,
+      "sha256": "b489574bfca852ddfd0001db30b63967145ecb97a9280385c574f5e7366f1368",
+      "columns": [
+        "id",
+        "sentence1",
+        "sentence2",
+        "gold",
+        "prediction",
+        "model",
+        "condition",
+        "task",
+        "language",
+        "seed",
+        "split"
+      ],
+      "rows": 1378
+    },
+    {
+      "path": "results/english/xlmr_paws_finetuned_predictions.csv.gz",
+      "bytes": 372488,
+      "sha256": "3e2aac3c67fc8d8e15e3495af5ccee33f51060a55e06b143dcaa5442f01862bb",
+      "columns": [
+        "id",
+        "sentence1",
+        "sentence2",
+        "gold",
+        "prediction",
+        "probability",
+        "model",
+        "condition",
+        "task",
+        "language",
+        "seed",
+        "split"
+      ],
+      "rows": 4980
+    },
+    {
+      "path": "results/english/xlmr_sts_finetuned_predictions.csv.gz",
+      "bytes": 66919,
+      "sha256": "0efc0e8dfab7a6f6d514eceb9683576ba03ff909cffd4dc0a2f7b62a0af5f1f0",
+      "columns": [
+        "id",
+        "sentence1",
+        "sentence2",
+        "gold",
+        "prediction",
+        "model",
+        "condition",
+        "task",
+        "language",
+        "seed",
+        "split"
+      ],
+      "rows": 1378
+    },
+    {
       "path": "results/llm_gemma_paws/gemma_paws_metrics.csv",
       "bytes": 519,
       "sha256": "f48591d821e19973562a5b9f246c91e73e8546257a50faab815a491b281e1a05",
@@ -318,9 +800,38 @@
       "rows": 2
     },
     {
+      "path": "results/llm_llama_paws/llama_paws_rerun_metrics.csv",
+      "bytes": 402,
+      "sha256": "1025c8c9227b577782f7c20d7fd8ad855c4c08c8fec4334b21a6f7e2673157a4",
+      "columns": [
+        "n",
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "mcc",
+        "tn",
+        "fp",
+        "fn",
+        "tp",
+        "model",
+        "model_id",
+        "task",
+        "condition",
+        "seed",
+        "split"
+      ],
+      "rows": 2
+    },
+    {
       "path": "results/llm_llama_paws/provenance.json",
       "bytes": 399,
       "sha256": "74a39f33253c9f7569db5f558a3db9bc7292b7f5881ae76e73ff972a8641d0cf"
+    },
+    {
+      "path": "results/llm_llama_paws/rerun_provenance.json",
+      "bytes": 356,
+      "sha256": "bee7280c0d09b9d10e023d3957fefc03e8f05c5378ad5c57c15060fb1f0d164d"
     },
     {
       "path": "results/llm_llama_sts/llama_sts_metrics.csv",
@@ -462,6 +973,39 @@
         "dev_f1"
       ],
       "rows": 5
+    },
+    {
+      "path": "results/paraphrase_detection/paws_lexical_baseline_metrics.csv",
+      "bytes": 9660,
+      "sha256": "50e6322eca7b6c90a4101b016de103de2f97c86494990a0ba68a04cff9333a09",
+      "columns": [
+        "model",
+        "metric",
+        "split",
+        "n",
+        "threshold",
+        "accuracy",
+        "f1",
+        "precision",
+        "recall",
+        "balanced_accuracy",
+        "mcc",
+        "pearson",
+        "spearman",
+        "kendall_tau",
+        "tn",
+        "fp",
+        "fn",
+        "tp",
+        "roc_auc",
+        "average_precision"
+      ],
+      "rows": 32
+    },
+    {
+      "path": "results/paraphrase_detection/paws_lexical_provenance.json",
+      "bytes": 493,
+      "sha256": "f6778795bdb611cc457b4ace34ca2d74c30bcc3ff3bf5a6bee2487c89b381c1d"
     },
     {
       "path": "results/paws_finetuned/paws_finetuned_all_metrics.csv",
