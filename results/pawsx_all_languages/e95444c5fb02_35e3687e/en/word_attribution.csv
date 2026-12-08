@@ -1,0 +1,165 @@
+﻿pair_uid,label,sentence,word_position,word,perturbed_sentence,original_cosine,perturbed_cosine,delta_original_minus_perturbed
+paws-x:test:1023,0,1,7,1953,The team toured in Australia in and Asia in August 1959.,0.9923089742660522,0.921165406703949,0.07114356756210327
+paws-x:test:1023,0,1,12,1959,The team toured in Australia in 1953 and Asia in August.,0.9923089742660522,0.9452705383300781,0.04703843593597412
+paws-x:test:1023,0,2,13,1959,In 1953 the team toured in Asia and in Australia in August.,0.9923089742660522,0.9567224979400635,0.03558647632598877
+paws-x:test:1023,0,1,2,team,The toured in Australia in 1953 and Asia in August 1959.,0.9923089742660522,0.9588512778282166,0.03345769643783569
+paws-x:test:1023,0,1,9,Asia,The team toured in Australia in 1953 and in August 1959.,0.9923089742660522,0.9599177837371826,0.03239119052886963
+paws-x:test:1023,0,2,2,1953,In the team toured in Asia and in Australia in August 1959.,0.9923089742660522,0.9613984227180481,0.03091055154800415
+paws-x:test:1023,0,1,5,Australia,The team toured in in 1953 and Asia in August 1959.,0.9923089742660522,0.9621902704238892,0.030118703842163086
+paws-x:test:1023,0,1,11,August,The team toured in Australia in 1953 and Asia in 1959.,0.9923089742660522,0.9634876847267151,0.028821289539337158
+paws-x:test:1023,0,1,3,toured,The team in Australia in 1953 and Asia in August 1959.,0.9923089742660522,0.9639418125152588,0.028367161750793457
+paws-x:test:1023,0,1,4,in,The team toured Australia in 1953 and Asia in August 1959.,0.9923089742660522,0.9647923111915588,0.027516663074493408
+paws-x:test:1023,0,2,4,team,In 1953 the toured in Asia and in Australia in August 1959.,0.9923089742660522,0.9670432806015015,0.02526569366455078
+paws-x:test:1023,0,1,8,and,The team toured in Australia in 1953 Asia in August 1959.,0.9923089742660522,0.9693636894226074,0.022945284843444824
+paws-x:test:1023,0,1,6,in,The team toured in Australia 1953 and Asia in August 1959.,0.9923089742660522,0.9695466160774231,0.02276235818862915
+paws-x:test:1023,0,1,10,in,The team toured in Australia in 1953 and Asia August 1959.,0.9923089742660522,0.9711218476295471,0.021187126636505127
+paws-x:test:1023,0,1,1,The,team toured in Australia in 1953 and Asia in August 1959.,0.9923089742660522,0.9741657376289368,0.01814323663711548
+paws-x:test:1023,0,2,10,Australia,In 1953 the team toured in Asia and in in August 1959.,0.9923089742660522,0.9745505452156067,0.017758429050445557
+paws-x:test:1023,0,2,5,toured,In 1953 the team in Asia and in Australia in August 1959.,0.9923089742660522,0.9756892323493958,0.016619741916656494
+paws-x:test:1023,0,2,7,Asia,In 1953 the team toured in and in Australia in August 1959.,0.9923089742660522,0.979179859161377,0.013129115104675293
+paws-x:test:1023,0,2,12,August,In 1953 the team toured in Asia and in Australia in 1959.,0.9923089742660522,0.9807566404342651,0.01155233383178711
+paws-x:test:1023,0,2,8,and,In 1953 the team toured in Asia in Australia in August 1959.,0.9923089742660522,0.9852215647697449,0.007087409496307373
+paws-x:test:1023,0,2,3,the,In 1953 team toured in Asia and in Australia in August 1959.,0.9923089742660522,0.9854872226715088,0.006821751594543457
+paws-x:test:1023,0,2,9,in,In 1953 the team toured in Asia and Australia in August 1959.,0.9923089742660522,0.9865309000015259,0.005778074264526367
+paws-x:test:1023,0,2,1,In,1953 the team toured in Asia and in Australia in August 1959.,0.9923089742660522,0.9870548844337463,0.005254089832305908
+paws-x:test:1023,0,2,6,in,In 1953 the team toured Asia and in Australia in August 1959.,0.9923089742660522,0.9874211549758911,0.004887819290161133
+paws-x:test:1023,0,2,11,in,In 1953 the team toured in Asia and in Australia August 1959.,0.9923089742660522,0.9877089858055115,0.0045999884605407715
+paws-x:test:104,0,1,2,Townshend,Emma is represented by David Godwin at DGA Associates.,0.9863975644111633,0.9476730823516846,0.03872448205947876
+paws-x:test:104,0,1,9,DGA,Emma Townshend is represented by David Godwin at Associates.,0.9863975644111633,0.9478211998939514,0.038576364517211914
+paws-x:test:104,0,1,1,Emma,Townshend is represented by David Godwin at DGA Associates.,0.9863975644111633,0.9491877555847168,0.03720980882644653
+paws-x:test:104,0,1,7,Godwin,Emma Townshend is represented by David at DGA Associates.,0.9863975644111633,0.9531413316726685,0.03325623273849487
+paws-x:test:104,0,2,11,Townshend,David David Godwin is represented at DGA Associates by Emma.,0.9863975644111633,0.9537975788116455,0.03259998559951782
+paws-x:test:104,0,1,4,represented,Emma Townshend is by David Godwin at DGA Associates.,0.9863975644111633,0.9549660086631775,0.03143155574798584
+paws-x:test:104,0,1,10,Associates,Emma Townshend is represented by David Godwin at DGA.,0.9863975644111633,0.9572361707687378,0.029161393642425537
+paws-x:test:104,0,2,7,DGA,David David Godwin is represented at Associates by Emma Townshend.,0.9863975644111633,0.9585503339767456,0.027847230434417725
+paws-x:test:104,0,1,6,David,Emma Townshend is represented by Godwin at DGA Associates.,0.9863975644111633,0.9611568450927734,0.025240719318389893
+paws-x:test:104,0,2,3,Godwin,David David is represented at DGA Associates by Emma Townshend.,0.9863975644111633,0.9627372026443481,0.023660361766815186
+paws-x:test:104,0,1,8,at,Emma Townshend is represented by David Godwin DGA Associates.,0.9863975644111633,0.9631061553955078,0.023291409015655518
+paws-x:test:104,0,2,10,Emma,David David Godwin is represented at DGA Associates by Townshend.,0.9863975644111633,0.9677376747131348,0.018659889698028564
+paws-x:test:104,0,2,5,represented,David David Godwin is at DGA Associates by Emma Townshend.,0.9863975644111633,0.9691897630691528,0.017207801342010498
+paws-x:test:104,0,1,5,by,Emma Townshend is represented David Godwin at DGA Associates.,0.9863975644111633,0.9718427658081055,0.014554798603057861
+paws-x:test:104,0,1,3,is,Emma Townshend represented by David Godwin at DGA Associates.,0.9863975644111633,0.9746238589286804,0.01177370548248291
+paws-x:test:104,0,2,8,Associates,David David Godwin is represented at DGA by Emma Townshend.,0.9863975644111633,0.9769208431243896,0.009476721286773682
+paws-x:test:104,0,2,6,at,David David Godwin is represented DGA Associates by Emma Townshend.,0.9863975644111633,0.9819150567054749,0.0044825077056884766
+paws-x:test:104,0,2,1,David,David Godwin is represented at DGA Associates by Emma Townshend.,0.9863975644111633,0.9826787114143372,0.003718852996826172
+paws-x:test:104,0,2,2,David,David Godwin is represented at DGA Associates by Emma Townshend.,0.9863975644111633,0.9826787114143372,0.003718852996826172
+paws-x:test:104,0,2,4,is,David David Godwin represented at DGA Associates by Emma Townshend.,0.9863975644111633,0.9831832647323608,0.0032142996788024902
+paws-x:test:104,0,2,9,by,David David Godwin is represented at DGA Associates Emma Townshend.,0.9863975644111633,0.9850192666053772,0.0013782978057861328
+paws-x:test:1061,0,2,7,killed,"During the mission, 65 soldiers were: 34 Chadians, 28 Nigerians, 2 Togolese and 1 Burkinabé.",0.998313307762146,0.9643136262893677,0.03399968147277832
+paws-x:test:1061,0,2,11,Nigerians,"During the mission, 65 soldiers were killed: 34 Chadians, 28, 2 Togolese and 1 Burkinabé.",0.998313307762146,0.9659143090248108,0.032398998737335205
+paws-x:test:1061,0,1,7,killed,"During the mission, 65 soldiers were: 34 Nigerians, 28 Chadians, 2 Togolese and 1 Burkinabé.",0.998313307762146,0.9662344455718994,0.03207886219024658
+paws-x:test:1061,0,2,4,65,"During the mission, soldiers were killed: 34 Chadians, 28 Nigerians, 2 Togolese and 1 Burkinabé.",0.998313307762146,0.9669321775436401,0.03138113021850586
+paws-x:test:1061,0,1,4,65,"During the mission, soldiers were killed: 34 Nigerians, 28 Chadians, 2 Togolese and 1 Burkinabé.",0.998313307762146,0.9674139618873596,0.030899345874786377
+paws-x:test:1061,0,1,11,Chadians,"During the mission, 65 soldiers were killed: 34 Nigerians, 28, 2 Togolese and 1 Burkinabé.",0.998313307762146,0.967658519744873,0.03065478801727295
+paws-x:test:1061,0,2,9,Chadians,"During the mission, 65 soldiers were killed: 34, 28 Nigerians, 2 Togolese and 1 Burkinabé.",0.998313307762146,0.9699435234069824,0.028369784355163574
+paws-x:test:1061,0,1,9,Nigerians,"During the mission, 65 soldiers were killed: 34, 28 Chadians, 2 Togolese and 1 Burkinabé.",0.998313307762146,0.9710749983787537,0.027238309383392334
+paws-x:test:1061,0,2,3,mission,"During the, 65 soldiers were killed: 34 Chadians, 28 Nigerians, 2 Togolese and 1 Burkinabé.",0.998313307762146,0.9720543622970581,0.02625894546508789
+paws-x:test:1061,0,2,16,Burkinabé,"During the mission, 65 soldiers were killed: 34 Chadians, 28 Nigerians, 2 Togolese and 1.",0.998313307762146,0.973949670791626,0.02436363697052002
+paws-x:test:1061,0,1,3,mission,"During the, 65 soldiers were killed: 34 Nigerians, 28 Chadians, 2 Togolese and 1 Burkinabé.",0.998313307762146,0.974006712436676,0.02430659532546997
+paws-x:test:1061,0,2,5,soldiers,"During the mission, 65 were killed: 34 Chadians, 28 Nigerians, 2 Togolese and 1 Burkinabé.",0.998313307762146,0.9740191698074341,0.024294137954711914
+paws-x:test:1061,0,1,16,Burkinabé,"During the mission, 65 soldiers were killed: 34 Nigerians, 28 Chadians, 2 Togolese and 1.",0.998313307762146,0.9746778011322021,0.023635506629943848
+paws-x:test:1061,0,2,13,Togolese,"During the mission, 65 soldiers were killed: 34 Chadians, 28 Nigerians, 2 and 1 Burkinabé.",0.998313307762146,0.975857138633728,0.02245616912841797
+paws-x:test:1061,0,1,5,soldiers,"During the mission, 65 were killed: 34 Nigerians, 28 Chadians, 2 Togolese and 1 Burkinabé.",0.998313307762146,0.9761958122253418,0.0221174955368042
+paws-x:test:1061,0,1,13,Togolese,"During the mission, 65 soldiers were killed: 34 Nigerians, 28 Chadians, 2 and 1 Burkinabé.",0.998313307762146,0.9774938821792603,0.020819425582885742
+paws-x:test:1061,0,2,8,34,"During the mission, 65 soldiers were killed: Chadians, 28 Nigerians, 2 Togolese and 1 Burkinabé.",0.998313307762146,0.9775367975234985,0.02077651023864746
+paws-x:test:1061,0,2,10,28,"During the mission, 65 soldiers were killed: 34 Chadians, Nigerians, 2 Togolese and 1 Burkinabé.",0.998313307762146,0.9815941452980042,0.016719162464141846
+paws-x:test:1061,0,1,8,34,"During the mission, 65 soldiers were killed: Nigerians, 28 Chadians, 2 Togolese and 1 Burkinabé.",0.998313307762146,0.9818701148033142,0.016443192958831787
+paws-x:test:1061,0,2,15,1,"During the mission, 65 soldiers were killed: 34 Chadians, 28 Nigerians, 2 Togolese and Burkinabé.",0.998313307762146,0.982868492603302,0.015444815158843994
+paws-x:test:1061,0,1,10,28,"During the mission, 65 soldiers were killed: 34 Nigerians, Chadians, 2 Togolese and 1 Burkinabé.",0.998313307762146,0.9829076528549194,0.015405654907226562
+paws-x:test:1061,0,2,1,During,"the mission, 65 soldiers were killed: 34 Chadians, 28 Nigerians, 2 Togolese and 1 Burkinabé.",0.998313307762146,0.9830294251441956,0.01528388261795044
+paws-x:test:1061,0,2,12,2,"During the mission, 65 soldiers were killed: 34 Chadians, 28 Nigerians, Togolese and 1 Burkinabé.",0.998313307762146,0.9832953214645386,0.015017986297607422
+paws-x:test:1061,0,1,15,1,"During the mission, 65 soldiers were killed: 34 Nigerians, 28 Chadians, 2 Togolese and Burkinabé.",0.998313307762146,0.9842290878295898,0.014084219932556152
+paws-x:test:1061,0,2,2,the,"During mission, 65 soldiers were killed: 34 Chadians, 28 Nigerians, 2 Togolese and 1 Burkinabé.",0.998313307762146,0.9844737648963928,0.013839542865753174
+paws-x:test:1061,0,1,12,2,"During the mission, 65 soldiers were killed: 34 Nigerians, 28 Chadians, Togolese and 1 Burkinabé.",0.998313307762146,0.9845567941665649,0.013756513595581055
+paws-x:test:1061,0,1,1,During,"the mission, 65 soldiers were killed: 34 Nigerians, 28 Chadians, 2 Togolese and 1 Burkinabé.",0.998313307762146,0.9850371479988098,0.013276159763336182
+paws-x:test:1061,0,1,2,the,"During mission, 65 soldiers were killed: 34 Nigerians, 28 Chadians, 2 Togolese and 1 Burkinabé.",0.998313307762146,0.9861339330673218,0.012179374694824219
+paws-x:test:1061,0,2,14,and,"During the mission, 65 soldiers were killed: 34 Chadians, 28 Nigerians, 2 Togolese 1 Burkinabé.",0.998313307762146,0.9862198829650879,0.012093424797058105
+paws-x:test:1061,0,2,6,were,"During the mission, 65 soldiers killed: 34 Chadians, 28 Nigerians, 2 Togolese and 1 Burkinabé.",0.998313307762146,0.9870465993881226,0.011266708374023438
+paws-x:test:1061,0,1,14,and,"During the mission, 65 soldiers were killed: 34 Nigerians, 28 Chadians, 2 Togolese 1 Burkinabé.",0.998313307762146,0.9876407980918884,0.010672509670257568
+paws-x:test:1061,0,1,6,were,"During the mission, 65 soldiers killed: 34 Nigerians, 28 Chadians, 2 Togolese and 1 Burkinabé.",0.998313307762146,0.9885314106941223,0.009781897068023682
+paws-x:test:1192,1,2,12,Masonic,"Bunting died on September 19, 1891 in Gallatin. He received a funeral in Gallatin, Tennessee.",0.9332788586616516,0.8894326686859131,0.043846189975738525
+paws-x:test:1192,1,2,16,Tennessee,"Bunting died on September 19, 1891 in Gallatin. He received a Masonic funeral in Gallatin,.",0.9332788586616516,0.8923110365867615,0.04096782207489014
+paws-x:test:1192,1,2,6,1891,"Bunting died on September 19, in Gallatin. He received a Masonic funeral in Gallatin, Tennessee.",0.9332788586616516,0.8946409225463867,0.03863793611526489
+paws-x:test:1192,1,1,13,Masonic,"He died on 19 September 1891 in Gallatin, Tennessee, and received a in Gallatin.",0.9332788586616516,0.9036645293235779,0.02961432933807373
+paws-x:test:1192,1,2,9,He,"Bunting died on September 19, 1891 in Gallatin. received a Masonic funeral in Gallatin, Tennessee.",0.9332788586616516,0.9047473073005676,0.028531551361083984
+paws-x:test:1192,1,1,2,died,"He on 19 September 1891 in Gallatin, Tennessee, and received a Masonic in Gallatin.",0.9332788586616516,0.9051454067230225,0.02813345193862915
+paws-x:test:1192,1,1,9,Tennessee,"He died on 19 September 1891 in Gallatin,, and received a Masonic in Gallatin.",0.9332788586616516,0.905247151851654,0.02803170680999756
+paws-x:test:1192,1,1,6,1891,"He died on 19 September in Gallatin, Tennessee, and received a Masonic in Gallatin.",0.9332788586616516,0.9054319262504578,0.027846932411193848
+paws-x:test:1192,1,2,8,Gallatin,"Bunting died on September 19, 1891 in. He received a Masonic funeral in Gallatin, Tennessee.",0.9332788586616516,0.9070915579795837,0.02618730068206787
+paws-x:test:1192,1,2,11,a,"Bunting died on September 19, 1891 in Gallatin. He received Masonic funeral in Gallatin, Tennessee.",0.9332788586616516,0.9086520671844482,0.02462679147720337
+paws-x:test:1192,1,2,7,in,"Bunting died on September 19, 1891 Gallatin. He received a Masonic funeral in Gallatin, Tennessee.",0.9332788586616516,0.9087073802947998,0.024571478366851807
+paws-x:test:1192,1,1,1,He,"died on 19 September 1891 in Gallatin, Tennessee, and received a Masonic in Gallatin.",0.9332788586616516,0.9093024730682373,0.023976385593414307
+paws-x:test:1192,1,2,1,Bunting,"died on September 19, 1891 in Gallatin. He received a Masonic funeral in Gallatin, Tennessee.",0.9332788586616516,0.9567232728004456,-0.023444414138793945
+paws-x:test:1192,1,2,14,in,"Bunting died on September 19, 1891 in Gallatin. He received a Masonic funeral Gallatin, Tennessee.",0.9332788586616516,0.9099338054656982,0.02334505319595337
+paws-x:test:1192,1,2,10,received,"Bunting died on September 19, 1891 in Gallatin. He a Masonic funeral in Gallatin, Tennessee.",0.9332788586616516,0.9099990129470825,0.023279845714569092
+paws-x:test:1192,1,2,15,Gallatin,"Bunting died on September 19, 1891 in Gallatin. He received a Masonic funeral in, Tennessee.",0.9332788586616516,0.910049319267273,0.023229539394378662
+paws-x:test:1192,1,2,3,on,"Bunting died September 19, 1891 in Gallatin. He received a Masonic funeral in Gallatin, Tennessee.",0.9332788586616516,0.9112345576286316,0.02204430103302002
+paws-x:test:1192,1,2,5,19,"Bunting died on September, 1891 in Gallatin. He received a Masonic funeral in Gallatin, Tennessee.",0.9332788586616516,0.9112880825996399,0.02199077606201172
+paws-x:test:1192,1,1,15,Gallatin,"He died on 19 September 1891 in Gallatin, Tennessee, and received a Masonic in.",0.9332788586616516,0.9121701717376709,0.021108686923980713
+paws-x:test:1192,1,1,4,19,"He died on September 1891 in Gallatin, Tennessee, and received a Masonic in Gallatin.",0.9332788586616516,0.9122105836868286,0.021068274974822998
+paws-x:test:1192,1,1,8,Gallatin,"He died on 19 September 1891 in, Tennessee, and received a Masonic in Gallatin.",0.9332788586616516,0.914470911026001,0.018807947635650635
+paws-x:test:1192,1,1,14,in,"He died on 19 September 1891 in Gallatin, Tennessee, and received a Masonic Gallatin.",0.9332788586616516,0.9155260324478149,0.01775282621383667
+paws-x:test:1192,1,2,13,funeral,"Bunting died on September 19, 1891 in Gallatin. He received a Masonic in Gallatin, Tennessee.",0.9332788586616516,0.9155855178833008,0.01769334077835083
+paws-x:test:1192,1,2,4,September,"Bunting died on 19, 1891 in Gallatin. He received a Masonic funeral in Gallatin, Tennessee.",0.9332788586616516,0.9155893325805664,0.017689526081085205
+paws-x:test:1192,1,1,5,September,"He died on 19 1891 in Gallatin, Tennessee, and received a Masonic in Gallatin.",0.9332788586616516,0.9172838926315308,0.01599496603012085
+paws-x:test:1192,1,1,10,and,"He died on 19 September 1891 in Gallatin, Tennessee, received a Masonic in Gallatin.",0.9332788586616516,0.9175090193748474,0.0157698392868042
+paws-x:test:1192,1,1,7,in,"He died on 19 September 1891 Gallatin, Tennessee, and received a Masonic in Gallatin.",0.9332788586616516,0.9197567701339722,0.013522088527679443
+paws-x:test:1192,1,1,11,received,"He died on 19 September 1891 in Gallatin, Tennessee, and a Masonic in Gallatin.",0.9332788586616516,0.9199243783950806,0.013354480266571045
+paws-x:test:1192,1,1,3,on,"He died 19 September 1891 in Gallatin, Tennessee, and received a Masonic in Gallatin.",0.9332788586616516,0.920306921005249,0.012971937656402588
+paws-x:test:1192,1,1,12,a,"He died on 19 September 1891 in Gallatin, Tennessee, and received Masonic in Gallatin.",0.9332788586616516,0.9205694198608398,0.012709438800811768
+paws-x:test:1192,1,2,2,died,"Bunting on September 19, 1891 in Gallatin. He received a Masonic funeral in Gallatin, Tennessee.",0.9332788586616516,0.9370744824409485,-0.003795623779296875
+paws-x:test:3153,1,1,13,Masonic,"Bunting died on September 19, 1891 in Gallatin, Tennessee. He received a funeral in Gallatin.",0.9344319105148315,0.8884755373001099,0.04595637321472168
+paws-x:test:3153,1,1,6,1891,"Bunting died on September 19, in Gallatin, Tennessee. He received a Masonic funeral in Gallatin.",0.9344319105148315,0.8961584568023682,0.03827345371246338
+paws-x:test:3153,1,1,9,Tennessee,"Bunting died on September 19, 1891 in Gallatin,. He received a Masonic funeral in Gallatin.",0.9344319105148315,0.8972653150558472,0.037166595458984375
+paws-x:test:3153,1,2,9,Tennessee,"He died on September 19, 1891 in Gallatin,, and received a Masonic in Gallatin.",0.9344319105148315,0.9017428159713745,0.03268909454345703
+paws-x:test:3153,1,2,13,Masonic,"He died on September 19, 1891 in Gallatin, Tennessee, and received a in Gallatin.",0.9344319105148315,0.9017493724822998,0.03268253803253174
+paws-x:test:3153,1,2,6,1891,"He died on September 19, in Gallatin, Tennessee, and received a Masonic in Gallatin.",0.9344319105148315,0.9027791619300842,0.031652748584747314
+paws-x:test:3153,1,2,2,died,"He on September 19, 1891 in Gallatin, Tennessee, and received a Masonic in Gallatin.",0.9344319105148315,0.9033904671669006,0.031041443347930908
+paws-x:test:3153,1,1,10,He,"Bunting died on September 19, 1891 in Gallatin, Tennessee. received a Masonic funeral in Gallatin.",0.9344319105148315,0.9046068787574768,0.029825031757354736
+paws-x:test:3153,1,1,16,Gallatin,"Bunting died on September 19, 1891 in Gallatin, Tennessee. He received a Masonic funeral in.",0.9344319105148315,0.9051861763000488,0.029245734214782715
+paws-x:test:3153,1,1,7,in,"Bunting died on September 19, 1891 Gallatin, Tennessee. He received a Masonic funeral in Gallatin.",0.9344319105148315,0.9069487452507019,0.02748316526412964
+paws-x:test:3153,1,2,1,He,"died on September 19, 1891 in Gallatin, Tennessee, and received a Masonic in Gallatin.",0.9344319105148315,0.9070210456848145,0.02741086483001709
+paws-x:test:3153,1,1,12,a,"Bunting died on September 19, 1891 in Gallatin, Tennessee. He received Masonic funeral in Gallatin.",0.9344319105148315,0.9074005484580994,0.027031362056732178
+paws-x:test:3153,1,1,15,in,"Bunting died on September 19, 1891 in Gallatin, Tennessee. He received a Masonic funeral Gallatin.",0.9344319105148315,0.9081696271896362,0.026262283325195312
+paws-x:test:3153,1,2,15,Gallatin,"He died on September 19, 1891 in Gallatin, Tennessee, and received a Masonic in.",0.9344319105148315,0.908586859703064,0.025845050811767578
+paws-x:test:3153,1,1,11,received,"Bunting died on September 19, 1891 in Gallatin, Tennessee. He a Masonic funeral in Gallatin.",0.9344319105148315,0.9086703062057495,0.02576160430908203
+paws-x:test:3153,1,1,8,Gallatin,"Bunting died on September 19, 1891 in, Tennessee. He received a Masonic funeral in Gallatin.",0.9344319105148315,0.9093546867370605,0.025077223777770996
+paws-x:test:3153,1,1,3,on,"Bunting died September 19, 1891 in Gallatin, Tennessee. He received a Masonic funeral in Gallatin.",0.9344319105148315,0.9106742739677429,0.023757636547088623
+paws-x:test:3153,1,1,1,Bunting,"died on September 19, 1891 in Gallatin, Tennessee. He received a Masonic funeral in Gallatin.",0.9344319105148315,0.957615852355957,-0.02318394184112549
+paws-x:test:3153,1,2,8,Gallatin,"He died on September 19, 1891 in, Tennessee, and received a Masonic in Gallatin.",0.9344319105148315,0.9113261103630066,0.02310580015182495
+paws-x:test:3153,1,1,5,19,"Bunting died on September, 1891 in Gallatin, Tennessee. He received a Masonic funeral in Gallatin.",0.9344319105148315,0.9121791124343872,0.022252798080444336
+paws-x:test:3153,1,2,14,in,"He died on September 19, 1891 in Gallatin, Tennessee, and received a Masonic Gallatin.",0.9344319105148315,0.9124600291252136,0.02197188138961792
+paws-x:test:3153,1,1,14,funeral,"Bunting died on September 19, 1891 in Gallatin, Tennessee. He received a Masonic in Gallatin.",0.9344319105148315,0.9124771356582642,0.021954774856567383
+paws-x:test:3153,1,2,10,and,"He died on September 19, 1891 in Gallatin, Tennessee, received a Masonic in Gallatin.",0.9344319105148315,0.9132506847381592,0.021181225776672363
+paws-x:test:3153,1,1,4,September,"Bunting died on 19, 1891 in Gallatin, Tennessee. He received a Masonic funeral in Gallatin.",0.9344319105148315,0.9140488505363464,0.020383059978485107
+paws-x:test:3153,1,2,4,September,"He died on 19, 1891 in Gallatin, Tennessee, and received a Masonic in Gallatin.",0.9344319105148315,0.9142516851425171,0.020180225372314453
+paws-x:test:3153,1,2,7,in,"He died on September 19, 1891 Gallatin, Tennessee, and received a Masonic in Gallatin.",0.9344319105148315,0.9167282581329346,0.017703652381896973
+paws-x:test:3153,1,2,5,19,"He died on September, 1891 in Gallatin, Tennessee, and received a Masonic in Gallatin.",0.9344319105148315,0.9169518947601318,0.017480015754699707
+paws-x:test:3153,1,2,11,received,"He died on September 19, 1891 in Gallatin, Tennessee, and a Masonic in Gallatin.",0.9344319105148315,0.9173099994659424,0.01712191104888916
+paws-x:test:3153,1,2,12,a,"He died on September 19, 1891 in Gallatin, Tennessee, and received Masonic in Gallatin.",0.9344319105148315,0.9173707962036133,0.01706111431121826
+paws-x:test:3153,1,2,3,on,"He died September 19, 1891 in Gallatin, Tennessee, and received a Masonic in Gallatin.",0.9344319105148315,0.918607771396637,0.01582413911819458
+paws-x:test:3153,1,1,2,died,"Bunting on September 19, 1891 in Gallatin, Tennessee. He received a Masonic funeral in Gallatin.",0.9344319105148315,0.9377427697181702,-0.003310859203338623
+paws-x:test:3244,1,1,7,blessing,A biblical doom is a formal in its most negative sense.,0.9496991634368896,0.8806185722351074,0.06908059120178223
+paws-x:test:3244,1,1,2,biblical,A doom is a formal blessing in its most negative sense.,0.9496991634368896,0.8872104287147522,0.06248873472213745
+paws-x:test:3244,1,1,11,negative,A biblical doom is a formal blessing in its most sense.,0.9496991634368896,0.8932936191558838,0.05640554428100586
+paws-x:test:3244,1,1,12,sense,A biblical doom is a formal blessing in its most negative.,0.9496991634368896,0.9000839591026306,0.04961520433425903
+paws-x:test:3244,1,1,6,formal,A biblical doom is a blessing in its most negative sense.,0.9496991634368896,0.9035088419914246,0.04619032144546509
+paws-x:test:3244,1,1,10,most,A biblical doom is a formal blessing in its negative sense.,0.9496991634368896,0.9081411361694336,0.041558027267456055
+paws-x:test:3244,1,1,8,in,A biblical doom is a formal blessing its most negative sense.,0.9496991634368896,0.9096850156784058,0.04001414775848389
+paws-x:test:3244,1,1,9,its,A biblical doom is a formal blessing in most negative sense.,0.9496991634368896,0.913113534450531,0.03658562898635864
+paws-x:test:3244,1,1,1,A,biblical doom is a formal blessing in its most negative sense.,0.9496991634368896,0.9167397022247314,0.0329594612121582
+paws-x:test:3244,1,1,5,a,A biblical doom is formal blessing in its most negative sense.,0.9496991634368896,0.9170302748680115,0.032668888568878174
+paws-x:test:3244,1,2,7,negative,"A biblical damnation, in its most sense, is a formal blessing.",0.9496991634368896,0.9195395112037659,0.03015965223312378
+paws-x:test:3244,1,2,2,biblical,"A damnation, in its most negative sense, is a formal blessing.",0.9496991634368896,0.922064483165741,0.02763468027114868
+paws-x:test:3244,1,1,3,doom,A biblical is a formal blessing in its most negative sense.,0.9496991634368896,0.9253144264221191,0.024384737014770508
+paws-x:test:3244,1,2,12,blessing,"A biblical damnation, in its most negative sense, is a formal.",0.9496991634368896,0.928485095500946,0.021214067935943604
+paws-x:test:3244,1,1,4,is,A biblical doom a formal blessing in its most negative sense.,0.9496991634368896,0.9366413950920105,0.01305776834487915
+paws-x:test:3244,1,2,3,damnation,"A biblical, in its most negative sense, is a formal blessing.",0.9496991634368896,0.938683271408081,0.011015892028808594
+paws-x:test:3244,1,2,11,formal,"A biblical damnation, in its most negative sense, is a blessing.",0.9496991634368896,0.9394263029098511,0.010272860527038574
+paws-x:test:3244,1,2,4,in,"A biblical damnation, its most negative sense, is a formal blessing.",0.9496991634368896,0.9557714462280273,-0.006072282791137695
+paws-x:test:3244,1,2,9,is,"A biblical damnation, in its most negative sense, a formal blessing.",0.9496991634368896,0.9557315111160278,-0.006032347679138184
+paws-x:test:3244,1,2,6,most,"A biblical damnation, in its negative sense, is a formal blessing.",0.9496991634368896,0.9440333843231201,0.005665779113769531
+paws-x:test:3244,1,2,5,its,"A biblical damnation, in most negative sense, is a formal blessing.",0.9496991634368896,0.9449941515922546,0.00470501184463501
+paws-x:test:3244,1,2,8,sense,"A biblical damnation, in its most negative, is a formal blessing.",0.9496991634368896,0.9450473785400391,0.004651784896850586
+paws-x:test:3244,1,2,1,A,"biblical damnation, in its most negative sense, is a formal blessing.",0.9496991634368896,0.9450793266296387,0.0046198368072509766
+paws-x:test:3244,1,2,10,a,"A biblical damnation, in its most negative sense, is formal blessing.",0.9496991634368896,0.9512808322906494,-0.0015816688537597656

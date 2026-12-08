@@ -1,0 +1,209 @@
+﻿pair_uid,label,sentence,word_position,word,perturbed_sentence,original_cosine,perturbed_cosine,delta_original_minus_perturbed
+paws-x:test:1105,0,2,4,venció,"6 Alberto Martín a Guillermo Coria 6 -- 3, 3 -- 6, 6 -- 2",0.953047513961792,0.9300535321235657,0.02299398183822632
+paws-x:test:1105,0,2,1,6,"Alberto Martín venció a Guillermo Coria 6 -- 3, 3 -- 6, 6 -- 2",0.953047513961792,0.9738200306892395,-0.02077251672744751
+paws-x:test:1105,0,2,7,Coria,"6 Alberto Martín venció a Guillermo 6 -- 3, 3 -- 6, 6 -- 2",0.953047513961792,0.9337000846862793,0.019347429275512695
+paws-x:test:1105,0,1,3,venció,"Guillermo Coria a Alberto Martín 6-3, 3-6, 6-2",0.953047513961792,0.9705821871757507,-0.01753467321395874
+paws-x:test:1105,0,2,6,Guillermo,"6 Alberto Martín venció a Coria 6 -- 3, 3 -- 6, 6 -- 2",0.953047513961792,0.9379019141197205,0.015145599842071533
+paws-x:test:1105,0,1,11,6,"Guillermo Coria venció a Alberto Martín 6-3, 3-6, -2",0.953047513961792,0.9666698575019836,-0.01362234354019165
+paws-x:test:1105,0,1,12,2,"Guillermo Coria venció a Alberto Martín 6-3, 3-6, 6-",0.953047513961792,0.9665944576263428,-0.013546943664550781
+paws-x:test:1105,0,2,3,Martín,"6 Alberto venció a Guillermo Coria 6 -- 3, 3 -- 6, 6 -- 2",0.953047513961792,0.9402440786361694,0.012803435325622559
+paws-x:test:1105,0,2,2,Alberto,"6 Martín venció a Guillermo Coria 6 -- 3, 3 -- 6, 6 -- 2",0.953047513961792,0.9403660893440247,0.012681424617767334
+paws-x:test:1105,0,1,9,3,"Guillermo Coria venció a Alberto Martín 6-3, -6, 6-2",0.953047513961792,0.9640423059463501,-0.010994791984558105
+paws-x:test:1105,0,2,13,2,"6 Alberto Martín venció a Guillermo Coria 6 -- 3, 3 -- 6, 6 --",0.953047513961792,0.9433234930038452,0.009724020957946777
+paws-x:test:1105,0,1,10,6,"Guillermo Coria venció a Alberto Martín 6-3, 3-, 6-2",0.953047513961792,0.9619781374931335,-0.008930623531341553
+paws-x:test:1105,0,1,8,3,"Guillermo Coria venció a Alberto Martín 6-, 3-6, 6-2",0.953047513961792,0.9602863192558289,-0.007238805294036865
+paws-x:test:1105,0,1,6,Martín,"Guillermo Coria venció a Alberto 6-3, 3-6, 6-2",0.953047513961792,0.9463598728179932,0.006687641143798828
+paws-x:test:1105,0,1,1,Guillermo,"Coria venció a Alberto Martín 6-3, 3-6, 6-2",0.953047513961792,0.9595656991004944,-0.006518185138702393
+paws-x:test:1105,0,1,2,Coria,"Guillermo venció a Alberto Martín 6-3, 3-6, 6-2",0.953047513961792,0.9583590030670166,-0.005311489105224609
+paws-x:test:1105,0,2,12,6,"6 Alberto Martín venció a Guillermo Coria 6 -- 3, 3 -- 6, -- 2",0.953047513961792,0.9479622840881348,0.0050852298736572266
+paws-x:test:1105,0,1,7,6,"Guillermo Coria venció a Alberto Martín -3, 3-6, 6-2",0.953047513961792,0.9574779272079468,-0.004430413246154785
+paws-x:test:1105,0,1,4,a,"Guillermo Coria venció Alberto Martín 6-3, 3-6, 6-2",0.953047513961792,0.9556655287742615,-0.0026180148124694824
+paws-x:test:1105,0,1,5,Alberto,"Guillermo Coria venció a Martín 6-3, 3-6, 6-2",0.953047513961792,0.9555901288986206,-0.0025426149368286133
+paws-x:test:1105,0,2,10,3,"6 Alberto Martín venció a Guillermo Coria 6 -- 3, -- 6, 6 -- 2",0.953047513961792,0.950747549533844,0.002299964427947998
+paws-x:test:1105,0,2,11,6,"6 Alberto Martín venció a Guillermo Coria 6 -- 3, 3 --, 6 -- 2",0.953047513961792,0.951845109462738,0.001202404499053955
+paws-x:test:1105,0,2,5,a,"6 Alberto Martín venció Guillermo Coria 6 -- 3, 3 -- 6, 6 -- 2",0.953047513961792,0.9519744515419006,0.0010730624198913574
+paws-x:test:1105,0,2,8,6,"6 Alberto Martín venció a Guillermo Coria -- 3, 3 -- 6, 6 -- 2",0.953047513961792,0.9535013437271118,-0.0004538297653198242
+paws-x:test:1105,0,2,9,3,"6 Alberto Martín venció a Guillermo Coria 6 --, 3 -- 6, 6 -- 2",0.953047513961792,0.953376054763794,-0.0003285408020019531
+paws-x:test:1483,0,1,1,Finale,"es una ciudad de Sudáfrica en la provincia de la municipalidad del distrito de Mopani, Limpopo.",0.9961182475090027,0.9417106509208679,0.054407596588134766
+paws-x:test:1483,0,2,1,Finale,"es una ciudad de la Municipalidad del Distrito de Mopani, en la provincia de Limpopo de Sudáfrica.",0.9961182475090027,0.9548019170761108,0.041316330432891846
+paws-x:test:1483,0,1,2,es,"Finale una ciudad de Sudáfrica en la provincia de la municipalidad del distrito de Mopani, Limpopo.",0.9961182475090027,0.9695781469345093,0.026540100574493408
+paws-x:test:1483,0,2,2,es,"Finale una ciudad de la Municipalidad del Distrito de Mopani, en la provincia de Limpopo de Sudáfrica.",0.9961182475090027,0.9744257926940918,0.02169245481491089
+paws-x:test:1483,0,1,16,Mopani,"Finale es una ciudad de Sudáfrica en la provincia de la municipalidad del distrito de, Limpopo.",0.9961182475090027,0.9806951880455017,0.015423059463500977
+paws-x:test:1483,0,2,11,Mopani,"Finale es una ciudad de la Municipalidad del Distrito de, en la provincia de Limpopo de Sudáfrica.",0.9961182475090027,0.9821552634239197,0.013962984085083008
+paws-x:test:1483,0,2,4,ciudad,"Finale es una de la Municipalidad del Distrito de Mopani, en la provincia de Limpopo de Sudáfrica.",0.9961182475090027,0.9844313859939575,0.011686861515045166
+paws-x:test:1483,0,2,16,Limpopo,"Finale es una ciudad de la Municipalidad del Distrito de Mopani, en la provincia de de Sudáfrica.",0.9961182475090027,0.9846060276031494,0.011512219905853271
+paws-x:test:1483,0,1,17,Limpopo,"Finale es una ciudad de Sudáfrica en la provincia de la municipalidad del distrito de Mopani,.",0.9961182475090027,0.9848160743713379,0.011302173137664795
+paws-x:test:1483,0,2,18,Sudáfrica,"Finale es una ciudad de la Municipalidad del Distrito de Mopani, en la provincia de Limpopo de.",0.9961182475090027,0.986063539981842,0.010054707527160645
+paws-x:test:1483,0,1,6,Sudáfrica,"Finale es una ciudad de en la provincia de la municipalidad del distrito de Mopani, Limpopo.",0.9961182475090027,0.9872541427612305,0.008864104747772217
+paws-x:test:1483,0,2,3,una,"Finale es ciudad de la Municipalidad del Distrito de Mopani, en la provincia de Limpopo de Sudáfrica.",0.9961182475090027,0.9894212484359741,0.0066969990730285645
+paws-x:test:1483,0,2,14,provincia,"Finale es una ciudad de la Municipalidad del Distrito de Mopani, en la de Limpopo de Sudáfrica.",0.9961182475090027,0.9903587102890015,0.005759537220001221
+paws-x:test:1483,0,1,4,ciudad,"Finale es una de Sudáfrica en la provincia de la municipalidad del distrito de Mopani, Limpopo.",0.9961182475090027,0.9923886060714722,0.0037296414375305176
+paws-x:test:1483,0,2,5,de,"Finale es una ciudad la Municipalidad del Distrito de Mopani, en la provincia de Limpopo de Sudáfrica.",0.9961182475090027,0.9925740957260132,0.003544151782989502
+paws-x:test:1483,0,2,9,Distrito,"Finale es una ciudad de la Municipalidad del de Mopani, en la provincia de Limpopo de Sudáfrica.",0.9961182475090027,0.9938892126083374,0.002229034900665283
+paws-x:test:1483,0,2,7,Municipalidad,"Finale es una ciudad de la del Distrito de Mopani, en la provincia de Limpopo de Sudáfrica.",0.9961182475090027,0.9938980937004089,0.00222015380859375
+paws-x:test:1483,0,1,12,municipalidad,"Finale es una ciudad de Sudáfrica en la provincia de la del distrito de Mopani, Limpopo.",0.9961182475090027,0.9942067861557007,0.001911461353302002
+paws-x:test:1483,0,2,12,en,"Finale es una ciudad de la Municipalidad del Distrito de Mopani, la provincia de Limpopo de Sudáfrica.",0.9961182475090027,0.9949261546134949,0.0011920928955078125
+paws-x:test:1483,0,1,3,una,"Finale es ciudad de Sudáfrica en la provincia de la municipalidad del distrito de Mopani, Limpopo.",0.9961182475090027,0.9950538873672485,0.0010643601417541504
+paws-x:test:1483,0,1,14,distrito,"Finale es una ciudad de Sudáfrica en la provincia de la municipalidad del de Mopani, Limpopo.",0.9961182475090027,0.9954062104225159,0.0007120370864868164
+paws-x:test:1483,0,1,5,de,"Finale es una ciudad Sudáfrica en la provincia de la municipalidad del distrito de Mopani, Limpopo.",0.9961182475090027,0.9956149458885193,0.0005033016204833984
+paws-x:test:1483,0,2,13,la,"Finale es una ciudad de la Municipalidad del Distrito de Mopani, en provincia de Limpopo de Sudáfrica.",0.9961182475090027,0.9957244396209717,0.00039380788803100586
+paws-x:test:1483,0,1,10,de,"Finale es una ciudad de Sudáfrica en la provincia la municipalidad del distrito de Mopani, Limpopo.",0.9961182475090027,0.9957911968231201,0.00032705068588256836
+paws-x:test:1483,0,2,6,la,"Finale es una ciudad de Municipalidad del Distrito de Mopani, en la provincia de Limpopo de Sudáfrica.",0.9961182475090027,0.9964234828948975,-0.0003052353858947754
+paws-x:test:1483,0,2,17,de,"Finale es una ciudad de la Municipalidad del Distrito de Mopani, en la provincia de Limpopo Sudáfrica.",0.9961182475090027,0.9958246350288391,0.0002936124801635742
+paws-x:test:1483,0,1,9,provincia,"Finale es una ciudad de Sudáfrica en la de la municipalidad del distrito de Mopani, Limpopo.",0.9961182475090027,0.9964028596878052,-0.00028461217880249023
+paws-x:test:1483,0,1,7,en,"Finale es una ciudad de Sudáfrica la provincia de la municipalidad del distrito de Mopani, Limpopo.",0.9961182475090027,0.9958977699279785,0.00022047758102416992
+paws-x:test:1483,0,1,13,del,"Finale es una ciudad de Sudáfrica en la provincia de la municipalidad distrito de Mopani, Limpopo.",0.9961182475090027,0.9959447979927063,0.00017344951629638672
+paws-x:test:1483,0,1,8,la,"Finale es una ciudad de Sudáfrica en provincia de la municipalidad del distrito de Mopani, Limpopo.",0.9961182475090027,0.9962795972824097,-0.00016134977340698242
+paws-x:test:1483,0,2,10,de,"Finale es una ciudad de la Municipalidad del Distrito Mopani, en la provincia de Limpopo de Sudáfrica.",0.9961182475090027,0.9962755441665649,-0.00015729665756225586
+paws-x:test:1483,0,2,8,del,"Finale es una ciudad de la Municipalidad Distrito de Mopani, en la provincia de Limpopo de Sudáfrica.",0.9961182475090027,0.9959713220596313,0.0001469254493713379
+paws-x:test:1483,0,2,15,de,"Finale es una ciudad de la Municipalidad del Distrito de Mopani, en la provincia Limpopo de Sudáfrica.",0.9961182475090027,0.9961303472518921,-1.2099742889404297e-05
+paws-x:test:1483,0,1,11,la,"Finale es una ciudad de Sudáfrica en la provincia de municipalidad del distrito de Mopani, Limpopo.",0.9961182475090027,0.9961215257644653,-3.2782554626464844e-06
+paws-x:test:1483,0,1,15,de,"Finale es una ciudad de Sudáfrica en la provincia de la municipalidad del distrito Mopani, Limpopo.",0.9961182475090027,0.9961178302764893,4.172325134277344e-07
+paws-x:test:1812,0,2,10,1946,Tocó con la banda de Lionel Hampton y en grabó con la banda Billy Eckstine.,0.9947572350502014,0.9705123901367188,0.024244844913482666
+paws-x:test:1812,0,1,7,Eckstine,Grabó con la banda de Billy y en 1946 tocó con la banda de Lionel Hampton.,0.9947572350502014,0.9724094867706299,0.022347748279571533
+paws-x:test:1812,0,2,16,Eckstine,Tocó con la banda de Lionel Hampton y en 1946 grabó con la banda Billy.,0.9947572350502014,0.9730239510536194,0.02173328399658203
+paws-x:test:1812,0,1,10,1946,Grabó con la banda de Billy Eckstine y en tocó con la banda de Lionel Hampton.,0.9947572350502014,0.9733895063400269,0.02136772871017456
+paws-x:test:1812,0,2,7,Hampton,Tocó con la banda de Lionel y en 1946 grabó con la banda Billy Eckstine.,0.9947572350502014,0.9759907722473145,0.018766462802886963
+paws-x:test:1812,0,1,17,Hampton,Grabó con la banda de Billy Eckstine y en 1946 tocó con la banda de Lionel.,0.9947572350502014,0.9785683155059814,0.01618891954421997
+paws-x:test:1812,0,2,15,Billy,Tocó con la banda de Lionel Hampton y en 1946 grabó con la banda Eckstine.,0.9947572350502014,0.9876663684844971,0.007090866565704346
+paws-x:test:1812,0,1,6,Billy,Grabó con la banda de Eckstine y en 1946 tocó con la banda de Lionel Hampton.,0.9947572350502014,0.9880077838897705,0.006749451160430908
+paws-x:test:1812,0,2,1,Tocó,con la banda de Lionel Hampton y en 1946 grabó con la banda Billy Eckstine.,0.9947572350502014,0.9883113503456116,0.006445884704589844
+paws-x:test:1812,0,2,6,Lionel,Tocó con la banda de Hampton y en 1946 grabó con la banda Billy Eckstine.,0.9947572350502014,0.9885684251785278,0.006188809871673584
+paws-x:test:1812,0,1,11,tocó,Grabó con la banda de Billy Eckstine y en 1946 con la banda de Lionel Hampton.,0.9947572350502014,0.9890992641448975,0.005657970905303955
+paws-x:test:1812,0,2,8,y,Tocó con la banda de Lionel Hampton en 1946 grabó con la banda Billy Eckstine.,0.9947572350502014,0.9900707602500916,0.004686474800109863
+paws-x:test:1812,0,1,1,Grabó,con la banda de Billy Eckstine y en 1946 tocó con la banda de Lionel Hampton.,0.9947572350502014,0.9902824759483337,0.004474759101867676
+paws-x:test:1812,0,1,16,Lionel,Grabó con la banda de Billy Eckstine y en 1946 tocó con la banda de Hampton.,0.9947572350502014,0.9903944730758667,0.004362761974334717
+paws-x:test:1812,0,2,14,banda,Tocó con la banda de Lionel Hampton y en 1946 grabó con la Billy Eckstine.,0.9947572350502014,0.9914095401763916,0.0033476948738098145
+paws-x:test:1812,0,2,11,grabó,Tocó con la banda de Lionel Hampton y en 1946 con la banda Billy Eckstine.,0.9947572350502014,0.9914718866348267,0.003285348415374756
+paws-x:test:1812,0,2,12,con,Tocó con la banda de Lionel Hampton y en 1946 grabó la banda Billy Eckstine.,0.9947572350502014,0.9915409088134766,0.0032163262367248535
+paws-x:test:1812,0,2,9,en,Tocó con la banda de Lionel Hampton y 1946 grabó con la banda Billy Eckstine.,0.9947572350502014,0.9916067123413086,0.0031505227088928223
+paws-x:test:1812,0,2,2,con,Tocó la banda de Lionel Hampton y en 1946 grabó con la banda Billy Eckstine.,0.9947572350502014,0.9922432899475098,0.0025139451026916504
+paws-x:test:1812,0,1,14,banda,Grabó con la banda de Billy Eckstine y en 1946 tocó con la de Lionel Hampton.,0.9947572350502014,0.9929854273796082,0.0017718076705932617
+paws-x:test:1812,0,1,4,banda,Grabó con la de Billy Eckstine y en 1946 tocó con la banda de Lionel Hampton.,0.9947572350502014,0.9935183525085449,0.0012388825416564941
+paws-x:test:1812,0,2,4,banda,Tocó con la de Lionel Hampton y en 1946 grabó con la banda Billy Eckstine.,0.9947572350502014,0.993593692779541,0.0011635422706604004
+paws-x:test:1812,0,2,3,la,Tocó con banda de Lionel Hampton y en 1946 grabó con la banda Billy Eckstine.,0.9947572350502014,0.9937147498130798,0.001042485237121582
+paws-x:test:1812,0,1,8,y,Grabó con la banda de Billy Eckstine en 1946 tocó con la banda de Lionel Hampton.,0.9947572350502014,0.994071364402771,0.0006858706474304199
+paws-x:test:1812,0,1,9,en,Grabó con la banda de Billy Eckstine y 1946 tocó con la banda de Lionel Hampton.,0.9947572350502014,0.9940879940986633,0.0006692409515380859
+paws-x:test:1812,0,1,2,con,Grabó la banda de Billy Eckstine y en 1946 tocó con la banda de Lionel Hampton.,0.9947572350502014,0.9941015243530273,0.0006557106971740723
+paws-x:test:1812,0,1,12,con,Grabó con la banda de Billy Eckstine y en 1946 tocó la banda de Lionel Hampton.,0.9947572350502014,0.9941422939300537,0.0006149411201477051
+paws-x:test:1812,0,1,5,de,Grabó con la banda Billy Eckstine y en 1946 tocó con la banda de Lionel Hampton.,0.9947572350502014,0.995299220085144,-0.000541985034942627
+paws-x:test:1812,0,2,5,de,Tocó con la banda Lionel Hampton y en 1946 grabó con la banda Billy Eckstine.,0.9947572350502014,0.9942278861999512,0.0005293488502502441
+paws-x:test:1812,0,2,13,la,Tocó con la banda de Lionel Hampton y en 1946 grabó con banda Billy Eckstine.,0.9947572350502014,0.9942368865013123,0.0005203485488891602
+paws-x:test:1812,0,1,15,de,Grabó con la banda de Billy Eckstine y en 1946 tocó con la banda Lionel Hampton.,0.9947572350502014,0.9950696229934692,-0.00031238794326782227
+paws-x:test:1812,0,1,3,la,Grabó con banda de Billy Eckstine y en 1946 tocó con la banda de Lionel Hampton.,0.9947572350502014,0.9949024319648743,-0.00014519691467285156
+paws-x:test:1812,0,1,13,la,Grabó con la banda de Billy Eckstine y en 1946 tocó con banda de Lionel Hampton.,0.9947572350502014,0.9947077035903931,4.953145980834961e-05
+paws-x:test:4298,1,2,1,El,"sedan fue lanzado el 5 de julio de 2003 en Europa y en octubre de 2003 en Norteamérica. A finales de 2004, se introdujo la camioneta.",0.9020265936851501,0.8829150199890137,0.019111573696136475
+paws-x:test:4298,1,1,2,limusina,"La se presentó el 5 de julio de 2003 en Europa y en octubre de 2003 en Norte América, y el estado se introdujo a finales de 2004.",0.9020265936851501,0.9198240041732788,-0.017797410488128662
+paws-x:test:4298,1,2,2,sedan,"El fue lanzado el 5 de julio de 2003 en Europa y en octubre de 2003 en Norteamérica. A finales de 2004, se introdujo la camioneta.",0.9020265936851501,0.9147029519081116,-0.012676358222961426
+paws-x:test:4298,1,2,12,Europa,"El sedan fue lanzado el 5 de julio de 2003 en y en octubre de 2003 en Norteamérica. A finales de 2004, se introdujo la camioneta.",0.9020265936851501,0.890666127204895,0.011360466480255127
+paws-x:test:4298,1,2,19,Norteamérica,"El sedan fue lanzado el 5 de julio de 2003 en Europa y en octubre de 2003 en. A finales de 2004, se introdujo la camioneta.",0.9020265936851501,0.8938735723495483,0.008153021335601807
+paws-x:test:4298,1,1,12,Europa,"La limusina se presentó el 5 de julio de 2003 en y en octubre de 2003 en Norte América, y el estado se introdujo a finales de 2004.",0.9020265936851501,0.8950741291046143,0.006952464580535889
+paws-x:test:4298,1,2,27,camioneta,"El sedan fue lanzado el 5 de julio de 2003 en Europa y en octubre de 2003 en Norteamérica. A finales de 2004, se introdujo la.",0.9020265936851501,0.9087136387825012,-0.006687045097351074
+paws-x:test:4298,1,2,20,A,"El sedan fue lanzado el 5 de julio de 2003 en Europa y en octubre de 2003 en Norteamérica. finales de 2004, se introdujo la camioneta.",0.9020265936851501,0.9067587852478027,-0.004732191562652588
+paws-x:test:4298,1,1,25,introdujo,"La limusina se presentó el 5 de julio de 2003 en Europa y en octubre de 2003 en Norte América, y el estado se a finales de 2004.",0.9020265936851501,0.897576093673706,0.004450500011444092
+paws-x:test:4298,1,1,19,Norte,"La limusina se presentó el 5 de julio de 2003 en Europa y en octubre de 2003 en América, y el estado se introdujo a finales de 2004.",0.9020265936851501,0.8977618217468262,0.004264771938323975
+paws-x:test:4298,1,2,23,2004,"El sedan fue lanzado el 5 de julio de 2003 en Europa y en octubre de 2003 en Norteamérica. A finales de, se introdujo la camioneta.",0.9020265936851501,0.897860050201416,0.004166543483734131
+paws-x:test:4298,1,1,29,2004,"La limusina se presentó el 5 de julio de 2003 en Europa y en octubre de 2003 en Norte América, y el estado se introdujo a finales de.",0.9020265936851501,0.8978977203369141,0.004128873348236084
+paws-x:test:4298,1,1,1,La,"limusina se presentó el 5 de julio de 2003 en Europa y en octubre de 2003 en Norte América, y el estado se introdujo a finales de 2004.",0.9020265936851501,0.8987008333206177,0.0033257603645324707
+paws-x:test:4298,1,2,4,lanzado,"El sedan fue el 5 de julio de 2003 en Europa y en octubre de 2003 en Norteamérica. A finales de 2004, se introdujo la camioneta.",0.9020265936851501,0.9052751064300537,-0.0032485127449035645
+paws-x:test:4298,1,2,8,julio,"El sedan fue lanzado el 5 de de 2003 en Europa y en octubre de 2003 en Norteamérica. A finales de 2004, se introdujo la camioneta.",0.9020265936851501,0.8990465402603149,0.002980053424835205
+paws-x:test:4298,1,2,6,5,"El sedan fue lanzado el de julio de 2003 en Europa y en octubre de 2003 en Norteamérica. A finales de 2004, se introdujo la camioneta.",0.9020265936851501,0.8993895053863525,0.0026370882987976074
+paws-x:test:4298,1,1,15,octubre,"La limusina se presentó el 5 de julio de 2003 en Europa y en de 2003 en Norte América, y el estado se introdujo a finales de 2004.",0.9020265936851501,0.8993902206420898,0.0026363730430603027
+paws-x:test:4298,1,1,10,2003,"La limusina se presentó el 5 de julio de en Europa y en octubre de 2003 en Norte América, y el estado se introdujo a finales de 2004.",0.9020265936851501,0.8997769355773926,0.0022496581077575684
+paws-x:test:4298,1,1,3,se,"La limusina presentó el 5 de julio de 2003 en Europa y en octubre de 2003 en Norte América, y el estado se introdujo a finales de 2004.",0.9020265936851501,0.9042046070098877,-0.002178013324737549
+paws-x:test:4298,1,1,6,5,"La limusina se presentó el de julio de 2003 en Europa y en octubre de 2003 en Norte América, y el estado se introdujo a finales de 2004.",0.9020265936851501,0.8999725580215454,0.0020540356636047363
+paws-x:test:4298,1,2,17,2003,"El sedan fue lanzado el 5 de julio de 2003 en Europa y en octubre de en Norteamérica. A finales de 2004, se introdujo la camioneta.",0.9020265936851501,0.9001940488815308,0.0018325448036193848
+paws-x:test:4298,1,2,15,octubre,"El sedan fue lanzado el 5 de julio de 2003 en Europa y en de 2003 en Norteamérica. A finales de 2004, se introdujo la camioneta.",0.9020265936851501,0.9003099799156189,0.00171661376953125
+paws-x:test:4298,1,1,17,2003,"La limusina se presentó el 5 de julio de 2003 en Europa y en octubre de en Norte América, y el estado se introdujo a finales de 2004.",0.9020265936851501,0.9003224968910217,0.001704096794128418
+paws-x:test:4298,1,1,20,América,"La limusina se presentó el 5 de julio de 2003 en Europa y en octubre de 2003 en Norte, y el estado se introdujo a finales de 2004.",0.9020265936851501,0.9003487229347229,0.001677870750427246
+paws-x:test:4298,1,2,14,en,"El sedan fue lanzado el 5 de julio de 2003 en Europa y octubre de 2003 en Norteamérica. A finales de 2004, se introdujo la camioneta.",0.9020265936851501,0.9006854891777039,0.001341104507446289
+paws-x:test:4298,1,2,13,y,"El sedan fue lanzado el 5 de julio de 2003 en Europa en octubre de 2003 en Norteamérica. A finales de 2004, se introdujo la camioneta.",0.9020265936851501,0.9007251262664795,0.0013014674186706543
+paws-x:test:4298,1,1,11,en,"La limusina se presentó el 5 de julio de 2003 Europa y en octubre de 2003 en Norte América, y el estado se introdujo a finales de 2004.",0.9020265936851501,0.9032964110374451,-0.0012698173522949219
+paws-x:test:4298,1,2,26,la,"El sedan fue lanzado el 5 de julio de 2003 en Europa y en octubre de 2003 en Norteamérica. A finales de 2004, se introdujo camioneta.",0.9020265936851501,0.9008375406265259,0.0011890530586242676
+paws-x:test:4298,1,1,26,a,"La limusina se presentó el 5 de julio de 2003 en Europa y en octubre de 2003 en Norte América, y el estado se introdujo finales de 2004.",0.9020265936851501,0.9009643793106079,0.0010622143745422363
+paws-x:test:4298,1,1,23,estado,"La limusina se presentó el 5 de julio de 2003 en Europa y en octubre de 2003 en Norte América, y el se introdujo a finales de 2004.",0.9020265936851501,0.9030232429504395,-0.0009966492652893066
+paws-x:test:4298,1,1,22,el,"La limusina se presentó el 5 de julio de 2003 en Europa y en octubre de 2003 en Norte América, y estado se introdujo a finales de 2004.",0.9020265936851501,0.9030057191848755,-0.0009791254997253418
+paws-x:test:4298,1,2,25,introdujo,"El sedan fue lanzado el 5 de julio de 2003 en Europa y en octubre de 2003 en Norteamérica. A finales de 2004, se la camioneta.",0.9020265936851501,0.9010692834854126,0.0009573101997375488
+paws-x:test:4298,1,1,14,en,"La limusina se presentó el 5 de julio de 2003 en Europa y octubre de 2003 en Norte América, y el estado se introdujo a finales de 2004.",0.9020265936851501,0.9010825157165527,0.0009440779685974121
+paws-x:test:4298,1,2,3,fue,"El sedan lanzado el 5 de julio de 2003 en Europa y en octubre de 2003 en Norteamérica. A finales de 2004, se introdujo la camioneta.",0.9020265936851501,0.9011398553848267,0.0008867383003234863
+paws-x:test:4298,1,1,8,julio,"La limusina se presentó el 5 de de 2003 en Europa y en octubre de 2003 en Norte América, y el estado se introdujo a finales de 2004.",0.9020265936851501,0.9011693000793457,0.0008572936058044434
+paws-x:test:4298,1,1,24,se,"La limusina se presentó el 5 de julio de 2003 en Europa y en octubre de 2003 en Norte América, y el estado introdujo a finales de 2004.",0.9020265936851501,0.902808427810669,-0.0007818341255187988
+paws-x:test:4298,1,1,21,y,"La limusina se presentó el 5 de julio de 2003 en Europa y en octubre de 2003 en Norte América, el estado se introdujo a finales de 2004.",0.9020265936851501,0.9027908444404602,-0.0007642507553100586
+paws-x:test:4298,1,2,11,en,"El sedan fue lanzado el 5 de julio de 2003 Europa y en octubre de 2003 en Norteamérica. A finales de 2004, se introdujo la camioneta.",0.9020265936851501,0.9012881517410278,0.0007384419441223145
+paws-x:test:4298,1,2,24,se,"El sedan fue lanzado el 5 de julio de 2003 en Europa y en octubre de 2003 en Norteamérica. A finales de 2004, introdujo la camioneta.",0.9020265936851501,0.9013974666595459,0.000629127025604248
+paws-x:test:4298,1,1,16,de,"La limusina se presentó el 5 de julio de 2003 en Europa y en octubre 2003 en Norte América, y el estado se introdujo a finales de 2004.",0.9020265936851501,0.9015212655067444,0.0005053281784057617
+paws-x:test:4298,1,2,9,de,"El sedan fue lanzado el 5 de julio 2003 en Europa y en octubre de 2003 en Norteamérica. A finales de 2004, se introdujo la camioneta.",0.9020265936851501,0.9025313258171082,-0.0005047321319580078
+paws-x:test:4298,1,2,7,de,"El sedan fue lanzado el 5 julio de 2003 en Europa y en octubre de 2003 en Norteamérica. A finales de 2004, se introdujo la camioneta.",0.9020265936851501,0.9025256633758545,-0.0004990696907043457
+paws-x:test:4298,1,1,4,presentó,"La limusina se el 5 de julio de 2003 en Europa y en octubre de 2003 en Norte América, y el estado se introdujo a finales de 2004.",0.9020265936851501,0.9015780687332153,0.00044852495193481445
+paws-x:test:4298,1,1,27,finales,"La limusina se presentó el 5 de julio de 2003 en Europa y en octubre de 2003 en Norte América, y el estado se introdujo a de 2004.",0.9020265936851501,0.9016127586364746,0.0004138350486755371
+paws-x:test:4298,1,1,18,en,"La limusina se presentó el 5 de julio de 2003 en Europa y en octubre de 2003 Norte América, y el estado se introdujo a finales de 2004.",0.9020265936851501,0.9023764729499817,-0.00034987926483154297
+paws-x:test:4298,1,2,10,2003,"El sedan fue lanzado el 5 de julio de en Europa y en octubre de 2003 en Norteamérica. A finales de 2004, se introdujo la camioneta.",0.9020265936851501,0.9023764133453369,-0.0003498196601867676
+paws-x:test:4298,1,2,16,de,"El sedan fue lanzado el 5 de julio de 2003 en Europa y en octubre 2003 en Norteamérica. A finales de 2004, se introdujo la camioneta.",0.9020265936851501,0.902324378490448,-0.00029778480529785156
+paws-x:test:4298,1,2,5,el,"El sedan fue lanzado 5 de julio de 2003 en Europa y en octubre de 2003 en Norteamérica. A finales de 2004, se introdujo la camioneta.",0.9020265936851501,0.9023095369338989,-0.0002829432487487793
+paws-x:test:4298,1,1,9,de,"La limusina se presentó el 5 de julio 2003 en Europa y en octubre de 2003 en Norte América, y el estado se introdujo a finales de 2004.",0.9020265936851501,0.9022567272186279,-0.0002301335334777832
+paws-x:test:4298,1,2,22,de,"El sedan fue lanzado el 5 de julio de 2003 en Europa y en octubre de 2003 en Norteamérica. A finales 2004, se introdujo la camioneta.",0.9020265936851501,0.9022037982940674,-0.00017720460891723633
+paws-x:test:4298,1,1,5,el,"La limusina se presentó 5 de julio de 2003 en Europa y en octubre de 2003 en Norte América, y el estado se introdujo a finales de 2004.",0.9020265936851501,0.9021933078765869,-0.00016671419143676758
+paws-x:test:4298,1,1,13,y,"La limusina se presentó el 5 de julio de 2003 en Europa en octubre de 2003 en Norte América, y el estado se introdujo a finales de 2004.",0.9020265936851501,0.9021167755126953,-9.018182754516602e-05
+paws-x:test:4298,1,2,18,en,"El sedan fue lanzado el 5 de julio de 2003 en Europa y en octubre de 2003 Norteamérica. A finales de 2004, se introdujo la camioneta.",0.9020265936851501,0.9021055698394775,-7.897615432739258e-05
+paws-x:test:4298,1,1,28,de,"La limusina se presentó el 5 de julio de 2003 en Europa y en octubre de 2003 en Norte América, y el estado se introdujo a finales 2004.",0.9020265936851501,0.9019938111305237,3.2782554626464844e-05
+paws-x:test:4298,1,1,7,de,"La limusina se presentó el 5 julio de 2003 en Europa y en octubre de 2003 en Norte América, y el estado se introdujo a finales de 2004.",0.9020265936851501,0.902051568031311,-2.4974346160888672e-05
+paws-x:test:4298,1,2,21,finales,"El sedan fue lanzado el 5 de julio de 2003 en Europa y en octubre de 2003 en Norteamérica. A de 2004, se introdujo la camioneta.",0.9020265936851501,0.9020025730133057,2.4020671844482422e-05
+paws-x:test:48,1,2,2,guillotina,"La ``'' se usó por última vez en Alemania occidental en 1949, en 1966 se usó en Alemania oriental.",0.9237343072891235,0.9480292797088623,-0.02429497241973877
+paws-x:test:48,1,1,2,Fallbeil,"El """" se usó por última vez en Alemania occidental en 1949, en Alemania oriental en 1966.",0.9237343072891235,0.9465287923812866,-0.022794485092163086
+paws-x:test:48,1,2,12,1949,"La ``guillotina'' se usó por última vez en Alemania occidental en, en 1966 se usó en Alemania oriental.",0.9237343072891235,0.9141669869422913,0.009567320346832275
+paws-x:test:48,1,2,6,última,"La ``guillotina'' se usó por vez en Alemania occidental en 1949, en 1966 se usó en Alemania oriental.",0.9237343072891235,0.9142813682556152,0.0094529390335083
+paws-x:test:48,1,1,12,1949,"El ""Fallbeil"" se usó por última vez en Alemania occidental en, en Alemania oriental en 1966.",0.9237343072891235,0.9166919589042664,0.007042348384857178
+paws-x:test:48,1,1,6,última,"El ""Fallbeil"" se usó por vez en Alemania occidental en 1949, en Alemania oriental en 1966.",0.9237343072891235,0.9180485010147095,0.0056858062744140625
+paws-x:test:48,1,1,10,occidental,"El ""Fallbeil"" se usó por última vez en Alemania en 1949, en Alemania oriental en 1966.",0.9237343072891235,0.9183495044708252,0.00538480281829834
+paws-x:test:48,1,1,17,1966,"El ""Fallbeil"" se usó por última vez en Alemania occidental en 1949, en Alemania oriental en.",0.9237343072891235,0.9185977578163147,0.005136549472808838
+paws-x:test:48,1,2,7,vez,"La ``guillotina'' se usó por última en Alemania occidental en 1949, en 1966 se usó en Alemania oriental.",0.9237343072891235,0.9190383553504944,0.00469595193862915
+paws-x:test:48,1,1,1,El,"""Fallbeil"" se usó por última vez en Alemania occidental en 1949, en Alemania oriental en 1966.",0.9237343072891235,0.9281560778617859,-0.0044217705726623535
+paws-x:test:48,1,1,15,oriental,"El ""Fallbeil"" se usó por última vez en Alemania occidental en 1949, en Alemania en 1966.",0.9237343072891235,0.9198394417762756,0.0038948655128479004
+paws-x:test:48,1,1,3,se,"El ""Fallbeil"" usó por última vez en Alemania occidental en 1949, en Alemania oriental en 1966.",0.9237343072891235,0.9269921779632568,-0.0032578706741333008
+paws-x:test:48,1,2,1,La,"``guillotina'' se usó por última vez en Alemania occidental en 1949, en 1966 se usó en Alemania oriental.",0.9237343072891235,0.9209079742431641,0.0028263330459594727
+paws-x:test:48,1,1,4,usó,"El ""Fallbeil"" se por última vez en Alemania occidental en 1949, en Alemania oriental en 1966.",0.9237343072891235,0.9209208488464355,0.0028134584426879883
+paws-x:test:48,1,1,7,vez,"El ""Fallbeil"" se usó por última en Alemania occidental en 1949, en Alemania oriental en 1966.",0.9237343072891235,0.921144962310791,0.0025893449783325195
+paws-x:test:48,1,2,9,Alemania,"La ``guillotina'' se usó por última vez en occidental en 1949, en 1966 se usó en Alemania oriental.",0.9237343072891235,0.921734094619751,0.0020002126693725586
+paws-x:test:48,1,2,14,1966,"La ``guillotina'' se usó por última vez en Alemania occidental en 1949, en se usó en Alemania oriental.",0.9237343072891235,0.9219446182250977,0.001789689064025879
+paws-x:test:48,1,2,8,en,"La ``guillotina'' se usó por última vez Alemania occidental en 1949, en 1966 se usó en Alemania oriental.",0.9237343072891235,0.9223827123641968,0.0013515949249267578
+paws-x:test:48,1,2,13,en,"La ``guillotina'' se usó por última vez en Alemania occidental en 1949, 1966 se usó en Alemania oriental.",0.9237343072891235,0.9223980903625488,0.001336216926574707
+paws-x:test:48,1,1,13,en,"El ""Fallbeil"" se usó por última vez en Alemania occidental en 1949, Alemania oriental en 1966.",0.9237343072891235,0.9224122166633606,0.0013220906257629395
+paws-x:test:48,1,1,11,en,"El ""Fallbeil"" se usó por última vez en Alemania occidental 1949, en Alemania oriental en 1966.",0.9237343072891235,0.9226744174957275,0.001059889793395996
+paws-x:test:48,1,2,5,por,"La ``guillotina'' se usó última vez en Alemania occidental en 1949, en 1966 se usó en Alemania oriental.",0.9237343072891235,0.9247684478759766,-0.0010341405868530273
+paws-x:test:48,1,2,4,usó,"La ``guillotina'' se por última vez en Alemania occidental en 1949, en 1966 se usó en Alemania oriental.",0.9237343072891235,0.9227592945098877,0.0009750127792358398
+paws-x:test:48,1,2,3,se,"La ``guillotina'' usó por última vez en Alemania occidental en 1949, en 1966 se usó en Alemania oriental.",0.9237343072891235,0.9229142069816589,0.0008201003074645996
+paws-x:test:48,1,1,5,por,"El ""Fallbeil"" se usó última vez en Alemania occidental en 1949, en Alemania oriental en 1966.",0.9237343072891235,0.9245530366897583,-0.0008187294006347656
+paws-x:test:48,1,1,16,en,"El ""Fallbeil"" se usó por última vez en Alemania occidental en 1949, en Alemania oriental 1966.",0.9237343072891235,0.922924280166626,0.0008100271224975586
+paws-x:test:48,1,1,14,Alemania,"El ""Fallbeil"" se usó por última vez en Alemania occidental en 1949, en oriental en 1966.",0.9237343072891235,0.9244352579116821,-0.0007009506225585938
+paws-x:test:48,1,2,10,occidental,"La ``guillotina'' se usó por última vez en Alemania en 1949, en 1966 se usó en Alemania oriental.",0.9237343072891235,0.9243037700653076,-0.000569462776184082
+paws-x:test:48,1,2,16,usó,"La ``guillotina'' se usó por última vez en Alemania occidental en 1949, en 1966 se en Alemania oriental.",0.9237343072891235,0.9233106970787048,0.00042361021041870117
+paws-x:test:48,1,2,18,Alemania,"La ``guillotina'' se usó por última vez en Alemania occidental en 1949, en 1966 se usó en oriental.",0.9237343072891235,0.9233677387237549,0.00036656856536865234
+paws-x:test:48,1,2,19,oriental,"La ``guillotina'' se usó por última vez en Alemania occidental en 1949, en 1966 se usó en Alemania.",0.9237343072891235,0.9234833121299744,0.0002509951591491699
+paws-x:test:48,1,1,9,Alemania,"El ""Fallbeil"" se usó por última vez en occidental en 1949, en Alemania oriental en 1966.",0.9237343072891235,0.9239386916160583,-0.00020438432693481445
+paws-x:test:48,1,2,11,en,"La ``guillotina'' se usó por última vez en Alemania occidental 1949, en 1966 se usó en Alemania oriental.",0.9237343072891235,0.9238823652267456,-0.0001480579376220703
+paws-x:test:48,1,2,15,se,"La ``guillotina'' se usó por última vez en Alemania occidental en 1949, en 1966 usó en Alemania oriental.",0.9237343072891235,0.9236119389533997,0.00012236833572387695
+paws-x:test:48,1,2,17,en,"La ``guillotina'' se usó por última vez en Alemania occidental en 1949, en 1966 se usó Alemania oriental.",0.9237343072891235,0.9238169193267822,-8.26120376586914e-05
+paws-x:test:48,1,1,8,en,"El ""Fallbeil"" se usó por última vez Alemania occidental en 1949, en Alemania oriental en 1966.",0.9237343072891235,0.9236800670623779,5.424022674560547e-05
+paws-x:test:6397,1,2,1,Zion,"Square ha sido descrita como ""siempre loca, siempre llena de gente"".",0.9262446165084839,0.8974876999855042,0.028756916522979736
+paws-x:test:6397,1,1,11,loca,"La plaza Sion ha sido descrita como ""siempre repleta, siempre "".",0.9262446165084839,0.8992006778717041,0.027043938636779785
+paws-x:test:6397,1,2,8,loca,"Zion Square ha sido descrita como ""siempre, siempre llena de gente"".",0.9262446165084839,0.9046655893325806,0.02157902717590332
+paws-x:test:6397,1,1,9,repleta,"La plaza Sion ha sido descrita como ""siempre, siempre loca"".",0.9262446165084839,0.9353463649749756,-0.0091017484664917
+paws-x:test:6397,1,2,9,siempre,"Zion Square ha sido descrita como ""siempre loca, llena de gente"".",0.9262446165084839,0.9190011024475098,0.007243514060974121
+paws-x:test:6397,1,1,3,Sion,"La plaza ha sido descrita como ""siempre repleta, siempre loca"".",0.9262446165084839,0.919147253036499,0.007097363471984863
+paws-x:test:6397,1,2,4,sido,"Zion Square ha descrita como ""siempre loca, siempre llena de gente"".",0.9262446165084839,0.9194517135620117,0.006792902946472168
+paws-x:test:6397,1,1,7,como,"La plaza Sion ha sido descrita ""siempre repleta, siempre loca"".",0.9262446165084839,0.9204423427581787,0.005802273750305176
+paws-x:test:6397,1,2,2,Square,"Zion ha sido descrita como ""siempre loca, siempre llena de gente"".",0.9262446165084839,0.9209504723548889,0.005294144153594971
+paws-x:test:6397,1,2,5,descrita,"Zion Square ha sido como ""siempre loca, siempre llena de gente"".",0.9262446165084839,0.9211844801902771,0.005060136318206787
+paws-x:test:6397,1,1,2,plaza,"La Sion ha sido descrita como ""siempre repleta, siempre loca"".",0.9262446165084839,0.9219278693199158,0.004316747188568115
+paws-x:test:6397,1,1,10,siempre,"La plaza Sion ha sido descrita como ""siempre repleta, loca"".",0.9262446165084839,0.9225731492042542,0.0036714673042297363
+paws-x:test:6397,1,2,7,siempre,"Zion Square ha sido descrita como "" loca, siempre llena de gente"".",0.9262446165084839,0.9226763844490051,0.0035682320594787598
+paws-x:test:6397,1,1,6,descrita,"La plaza Sion ha sido como ""siempre repleta, siempre loca"".",0.9262446165084839,0.9230872392654419,0.003157377243041992
+paws-x:test:6397,1,1,4,ha,"La plaza Sion sido descrita como ""siempre repleta, siempre loca"".",0.9262446165084839,0.9231438636779785,0.003100752830505371
+paws-x:test:6397,1,1,8,siempre,"La plaza Sion ha sido descrita como "" repleta, siempre loca"".",0.9262446165084839,0.9231632947921753,0.0030813217163085938
+paws-x:test:6397,1,2,10,llena,"Zion Square ha sido descrita como ""siempre loca, siempre de gente"".",0.9262446165084839,0.9280280470848083,-0.0017834305763244629
+paws-x:test:6397,1,2,12,gente,"Zion Square ha sido descrita como ""siempre loca, siempre llena de "".",0.9262446165084839,0.9280047416687012,-0.0017601251602172852
+paws-x:test:6397,1,2,11,de,"Zion Square ha sido descrita como ""siempre loca, siempre llena gente"".",0.9262446165084839,0.9249292612075806,0.0013153553009033203
+paws-x:test:6397,1,1,5,sido,"La plaza Sion ha descrita como ""siempre repleta, siempre loca"".",0.9262446165084839,0.9274532794952393,-0.001208662986755371
+paws-x:test:6397,1,1,1,La,"plaza Sion ha sido descrita como ""siempre repleta, siempre loca"".",0.9262446165084839,0.9251387119293213,0.0011059045791625977
+paws-x:test:6397,1,2,6,como,"Zion Square ha sido descrita ""siempre loca, siempre llena de gente"".",0.9262446165084839,0.9273410439491272,-0.0010964274406433105
+paws-x:test:6397,1,2,3,ha,"Zion Square sido descrita como ""siempre loca, siempre llena de gente"".",0.9262446165084839,0.9261831045150757,6.151199340820312e-05

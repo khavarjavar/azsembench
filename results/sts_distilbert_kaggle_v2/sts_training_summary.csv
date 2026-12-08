@@ -1,0 +1,2 @@
+model,best_dev_pearson,best_checkpoint,train_seconds,train_loss
+distilbert/distilbert-base-multilingual-cased,0.8397579813845646,/kaggle/working/sts_finetuned/distilbert__distilbert-base-multilingual-cased/checkpoint-900,367.9882102012634,0.7364201270209418

@@ -1,0 +1,168 @@
+﻿pair_uid,label,sentence,word_position,word,perturbed_sentence,original_cosine,perturbed_cosine,delta_original_minus_perturbed
+paws-x:test:1022,0,2,12,fibrinoid,Bədxassəli hipertenziyada bu hiperplastik dəyişikliklər çox vaxt arterial intima və medianın nekrozu ilə müşayiət olunur.,0.9996213912963867,0.9877065420150757,0.011914849281311035
+paws-x:test:1022,0,1,5,dəyişikliklər,Bədxassəli hipertenziyada bu hiperplastik çox vaxt fibrinoid intima və medianın arterial nekrozu ilə müşayiət olunur.,0.9996213912963867,0.9883142113685608,0.011307179927825928
+paws-x:test:1022,0,1,8,fibrinoid,Bədxassəli hipertenziyada bu hiperplastik dəyişikliklər çox vaxt intima və medianın arterial nekrozu ilə müşayiət olunur.,0.9996213912963867,0.9884177446365356,0.011203646659851074
+paws-x:test:1022,0,2,5,dəyişikliklər,Bədxassəli hipertenziyada bu hiperplastik çox vaxt arterial intima və medianın fibrinoid nekrozu ilə müşayiət olunur.,0.9996213912963867,0.9888123273849487,0.010809063911437988
+paws-x:test:1022,0,2,6,çox,Bədxassəli hipertenziyada bu hiperplastik dəyişikliklər vaxt arterial intima və medianın fibrinoid nekrozu ilə müşayiət olunur.,0.9996213912963867,0.9915746450424194,0.008046746253967285
+paws-x:test:1022,0,1,6,çox,Bədxassəli hipertenziyada bu hiperplastik dəyişikliklər vaxt fibrinoid intima və medianın arterial nekrozu ilə müşayiət olunur.,0.9996213912963867,0.9917193651199341,0.007902026176452637
+paws-x:test:1022,0,1,7,vaxt,Bədxassəli hipertenziyada bu hiperplastik dəyişikliklər çox fibrinoid intima və medianın arterial nekrozu ilə müşayiət olunur.,0.9996213912963867,0.9920694231987,0.007551968097686768
+paws-x:test:1022,0,2,7,vaxt,Bədxassəli hipertenziyada bu hiperplastik dəyişikliklər çox arterial intima və medianın fibrinoid nekrozu ilə müşayiət olunur.,0.9996213912963867,0.9923969507217407,0.007224440574645996
+paws-x:test:1022,0,1,4,hiperplastik,Bədxassəli hipertenziyada bu dəyişikliklər çox vaxt fibrinoid intima və medianın arterial nekrozu ilə müşayiət olunur.,0.9996213912963867,0.9924490451812744,0.007172346115112305
+paws-x:test:1022,0,2,4,hiperplastik,Bədxassəli hipertenziyada bu dəyişikliklər çox vaxt arterial intima və medianın fibrinoid nekrozu ilə müşayiət olunur.,0.9996213912963867,0.9924548268318176,0.007166564464569092
+paws-x:test:1022,0,2,2,hipertenziyada,Bədxassəli bu hiperplastik dəyişikliklər çox vaxt arterial intima və medianın fibrinoid nekrozu ilə müşayiət olunur.,0.9996213912963867,0.9941495656967163,0.00547182559967041
+paws-x:test:1022,0,1,2,hipertenziyada,Bədxassəli bu hiperplastik dəyişikliklər çox vaxt fibrinoid intima və medianın arterial nekrozu ilə müşayiət olunur.,0.9996213912963867,0.9941874742507935,0.005433917045593262
+paws-x:test:1022,0,1,12,arterial,Bədxassəli hipertenziyada bu hiperplastik dəyişikliklər çox vaxt fibrinoid intima və medianın nekrozu ilə müşayiət olunur.,0.9996213912963867,0.994711697101593,0.004909694194793701
+paws-x:test:1022,0,1,10,və,Bədxassəli hipertenziyada bu hiperplastik dəyişikliklər çox vaxt fibrinoid intima medianın arterial nekrozu ilə müşayiət olunur.,0.9996213912963867,0.995124340057373,0.004497051239013672
+paws-x:test:1022,0,1,13,nekrozu,Bədxassəli hipertenziyada bu hiperplastik dəyişikliklər çox vaxt fibrinoid intima və medianın arterial ilə müşayiət olunur.,0.9996213912963867,0.9953542947769165,0.004267096519470215
+paws-x:test:1022,0,2,10,və,Bədxassəli hipertenziyada bu hiperplastik dəyişikliklər çox vaxt arterial intima medianın fibrinoid nekrozu ilə müşayiət olunur.,0.9996213912963867,0.9954097270965576,0.0042116641998291016
+paws-x:test:1022,0,1,3,bu,Bədxassəli hipertenziyada hiperplastik dəyişikliklər çox vaxt fibrinoid intima və medianın arterial nekrozu ilə müşayiət olunur.,0.9996213912963867,0.9955487251281738,0.004072666168212891
+paws-x:test:1022,0,2,8,arterial,Bədxassəli hipertenziyada bu hiperplastik dəyişikliklər çox vaxt intima və medianın fibrinoid nekrozu ilə müşayiət olunur.,0.9996213912963867,0.9955494403839111,0.004071950912475586
+paws-x:test:1022,0,2,3,bu,Bədxassəli hipertenziyada hiperplastik dəyişikliklər çox vaxt arterial intima və medianın fibrinoid nekrozu ilə müşayiət olunur.,0.9996213912963867,0.9955770969390869,0.004044294357299805
+paws-x:test:1022,0,2,13,nekrozu,Bədxassəli hipertenziyada bu hiperplastik dəyişikliklər çox vaxt arterial intima və medianın fibrinoid ilə müşayiət olunur.,0.9996213912963867,0.9957292079925537,0.003892183303833008
+paws-x:test:1022,0,2,11,medianın,Bədxassəli hipertenziyada bu hiperplastik dəyişikliklər çox vaxt arterial intima və fibrinoid nekrozu ilə müşayiət olunur.,0.9996213912963867,0.996361494064331,0.003259897232055664
+paws-x:test:1022,0,1,11,medianın,Bədxassəli hipertenziyada bu hiperplastik dəyişikliklər çox vaxt fibrinoid intima və arterial nekrozu ilə müşayiət olunur.,0.9996213912963867,0.9968130588531494,0.0028083324432373047
+paws-x:test:1022,0,1,15,müşayiət,Bədxassəli hipertenziyada bu hiperplastik dəyişikliklər çox vaxt fibrinoid intima və medianın arterial nekrozu ilə olunur.,0.9996213912963867,0.997449517250061,0.0021718740463256836
+paws-x:test:1022,0,2,9,intima,Bədxassəli hipertenziyada bu hiperplastik dəyişikliklər çox vaxt arterial və medianın fibrinoid nekrozu ilə müşayiət olunur.,0.9996213912963867,0.9975526928901672,0.0020686984062194824
+paws-x:test:1022,0,1,9,intima,Bədxassəli hipertenziyada bu hiperplastik dəyişikliklər çox vaxt fibrinoid və medianın arterial nekrozu ilə müşayiət olunur.,0.9996213912963867,0.9975982904434204,0.0020231008529663086
+paws-x:test:1022,0,2,15,müşayiət,Bədxassəli hipertenziyada bu hiperplastik dəyişikliklər çox vaxt arterial intima və medianın fibrinoid nekrozu ilə olunur.,0.9996213912963867,0.9976169466972351,0.0020044445991516113
+paws-x:test:1022,0,2,1,Bədxassəli,hipertenziyada bu hiperplastik dəyişikliklər çox vaxt arterial intima və medianın fibrinoid nekrozu ilə müşayiət olunur.,0.9996213912963867,0.9977406859397888,0.0018807053565979004
+paws-x:test:1022,0,1,1,Bədxassəli,hipertenziyada bu hiperplastik dəyişikliklər çox vaxt fibrinoid intima və medianın arterial nekrozu ilə müşayiət olunur.,0.9996213912963867,0.997843861579895,0.0017775297164916992
+paws-x:test:1022,0,1,16,olunur,Bədxassəli hipertenziyada bu hiperplastik dəyişikliklər çox vaxt fibrinoid intima və medianın arterial nekrozu ilə müşayiət.,0.9996213912963867,0.9982253313064575,0.0013960599899291992
+paws-x:test:1022,0,2,16,olunur,Bədxassəli hipertenziyada bu hiperplastik dəyişikliklər çox vaxt arterial intima və medianın fibrinoid nekrozu ilə müşayiət.,0.9996213912963867,0.9985437393188477,0.0010776519775390625
+paws-x:test:1022,0,1,14,ilə,Bədxassəli hipertenziyada bu hiperplastik dəyişikliklər çox vaxt fibrinoid intima və medianın arterial nekrozu müşayiət olunur.,0.9996213912963867,0.9986186027526855,0.0010027885437011719
+paws-x:test:1022,0,2,14,ilə,Bədxassəli hipertenziyada bu hiperplastik dəyişikliklər çox vaxt arterial intima və medianın fibrinoid nekrozu müşayiət olunur.,0.9996213912963867,0.9990293383598328,0.0005920529365539551
+paws-x:test:1023,0,2,1,1953,"-cü ildə komanda Asiyaya, 1959-cu ilin avqustunda isə Avstraliyaya qastrol səfəri etdi.",0.9926697611808777,0.9694147706031799,0.023254990577697754
+paws-x:test:1023,0,1,2,1953,"Komanda -cü ildə Avstraliyaya, 1959-cu ilin avqustunda isə Asiyaya qastrol səfəri etdi.",0.9926697611808777,0.9701434373855591,0.022526323795318604
+paws-x:test:1023,0,1,5,Avstraliyaya,"Komanda 1953-cü ildə, 1959-cu ilin avqustunda isə Asiyaya qastrol səfəri etdi.",0.9926697611808777,0.9760221242904663,0.016647636890411377
+paws-x:test:1023,0,2,11,Avstraliyaya,"1953-cü ildə komanda Asiyaya, 1959-cu ilin avqustunda isə qastrol səfəri etdi.",0.9926697611808777,0.976253867149353,0.016415894031524658
+paws-x:test:1023,0,1,13,səfəri,"Komanda 1953-cü ildə Avstraliyaya, 1959-cu ilin avqustunda isə Asiyaya qastrol etdi.",0.9926697611808777,0.9778233766555786,0.014846384525299072
+paws-x:test:1023,0,2,13,səfəri,"1953-cü ildə komanda Asiyaya, 1959-cu ilin avqustunda isə Avstraliyaya qastrol etdi.",0.9926697611808777,0.9796398878097534,0.013029873371124268
+paws-x:test:1023,0,2,6,1959,"1953-cü ildə komanda Asiyaya, -cu ilin avqustunda isə Avstraliyaya qastrol səfəri etdi.",0.9926697611808777,0.9796550869941711,0.013014674186706543
+paws-x:test:1023,0,1,11,Asiyaya,"Komanda 1953-cü ildə Avstraliyaya, 1959-cu ilin avqustunda isə qastrol səfəri etdi.",0.9926697611808777,0.9801023602485657,0.012567400932312012
+paws-x:test:1023,0,2,4,komanda,"1953-cü ildə Asiyaya, 1959-cu ilin avqustunda isə Avstraliyaya qastrol səfəri etdi.",0.9926697611808777,0.9812562465667725,0.011413514614105225
+paws-x:test:1023,0,1,6,1959,"Komanda 1953-cü ildə Avstraliyaya, -cu ilin avqustunda isə Asiyaya qastrol səfəri etdi.",0.9926697611808777,0.9817590117454529,0.010910749435424805
+paws-x:test:1023,0,2,5,Asiyaya,"1953-cü ildə komanda, 1959-cu ilin avqustunda isə Avstraliyaya qastrol səfəri etdi.",0.9926697611808777,0.9835318922996521,0.009137868881225586
+paws-x:test:1023,0,1,1,Komanda,"1953-cü ildə Avstraliyaya, 1959-cu ilin avqustunda isə Asiyaya qastrol səfəri etdi.",0.9926697611808777,0.984697699546814,0.00797206163406372
+paws-x:test:1023,0,2,9,avqustunda,"1953-cü ildə komanda Asiyaya, 1959-cu ilin isə Avstraliyaya qastrol səfəri etdi.",0.9926697611808777,0.9862009882926941,0.006468772888183594
+paws-x:test:1023,0,1,9,avqustunda,"Komanda 1953-cü ildə Avstraliyaya, 1959-cu ilin isə Asiyaya qastrol səfəri etdi.",0.9926697611808777,0.9878087043762207,0.004861056804656982
+paws-x:test:1023,0,1,12,qastrol,"Komanda 1953-cü ildə Avstraliyaya, 1959-cu ilin avqustunda isə Asiyaya səfəri etdi.",0.9926697611808777,0.9891037940979004,0.003565967082977295
+paws-x:test:1023,0,2,12,qastrol,"1953-cü ildə komanda Asiyaya, 1959-cu ilin avqustunda isə Avstraliyaya səfəri etdi.",0.9926697611808777,0.9898870587348938,0.0027827024459838867
+paws-x:test:1023,0,2,14,etdi,"1953-cü ildə komanda Asiyaya, 1959-cu ilin avqustunda isə Avstraliyaya qastrol səfəri.",0.9926697611808777,0.9903071522712708,0.0023626089096069336
+paws-x:test:1023,0,1,10,isə,"Komanda 1953-cü ildə Avstraliyaya, 1959-cu ilin avqustunda Asiyaya qastrol səfəri etdi.",0.9926697611808777,0.9911546111106873,0.0015151500701904297
+paws-x:test:1023,0,1,14,etdi,"Komanda 1953-cü ildə Avstraliyaya, 1959-cu ilin avqustunda isə Asiyaya qastrol səfəri.",0.9926697611808777,0.9914103746414185,0.0012593865394592285
+paws-x:test:1023,0,2,3,ildə,"1953-cü komanda Asiyaya, 1959-cu ilin avqustunda isə Avstraliyaya qastrol səfəri etdi.",0.9926697611808777,0.9918266534805298,0.0008431077003479004
+paws-x:test:1023,0,1,4,ildə,"Komanda 1953-cü Avstraliyaya, 1959-cu ilin avqustunda isə Asiyaya qastrol səfəri etdi.",0.9926697611808777,0.991925835609436,0.0007439255714416504
+paws-x:test:1023,0,2,10,isə,"1953-cü ildə komanda Asiyaya, 1959-cu ilin avqustunda Avstraliyaya qastrol səfəri etdi.",0.9926697611808777,0.9921178221702576,0.0005519390106201172
+paws-x:test:1023,0,2,8,ilin,"1953-cü ildə komanda Asiyaya, 1959-cu avqustunda isə Avstraliyaya qastrol səfəri etdi.",0.9926697611808777,0.992490828037262,0.00017893314361572266
+paws-x:test:1023,0,1,7,cu,"Komanda 1953-cü ildə Avstraliyaya, 1959- ilin avqustunda isə Asiyaya qastrol səfəri etdi.",0.9926697611808777,0.992501974105835,0.0001677870750427246
+paws-x:test:1023,0,1,8,ilin,"Komanda 1953-cü ildə Avstraliyaya, 1959-cu avqustunda isə Asiyaya qastrol səfəri etdi.",0.9926697611808777,0.9925819039344788,8.785724639892578e-05
+paws-x:test:1023,0,2,7,cu,"1953-cü ildə komanda Asiyaya, 1959- ilin avqustunda isə Avstraliyaya qastrol səfəri etdi.",0.9926697611808777,0.9927206635475159,-5.0902366638183594e-05
+paws-x:test:1023,0,2,2,cü,"1953- ildə komanda Asiyaya, 1959-cu ilin avqustunda isə Avstraliyaya qastrol səfəri etdi.",0.9926697611808777,0.9926960468292236,-2.6285648345947266e-05
+paws-x:test:1023,0,1,3,cü,"Komanda 1953- ildə Avstraliyaya, 1959-cu ilin avqustunda isə Asiyaya qastrol səfəri etdi.",0.9926697611808777,0.992674708366394,-4.947185516357422e-06
+paws-x:test:1061,0,1,5,öldürüldü,"Missiya zamanı 65 əsgər: 34 nigeriyalı, 28 çadlı, 2 toqolu və 1 burkinafasolu.",0.9996920824050903,0.9654800891876221,0.03421199321746826
+paws-x:test:1061,0,2,5,öldürüldü,"Missiya zamanı 65 əsgər: 34 çadlı, 28 nigeriyalı, 2 toqolu və 1 burkinafasolu.",0.9996920824050903,0.9656338691711426,0.034058213233947754
+paws-x:test:1061,0,2,1,Missiya,"zamanı 65 əsgər öldürüldü: 34 çadlı, 28 nigeriyalı, 2 toqolu və 1 burkinafasolu.",0.9996920824050903,0.981619656085968,0.018072426319122314
+paws-x:test:1061,0,1,1,Missiya,"zamanı 65 əsgər öldürüldü: 34 nigeriyalı, 28 çadlı, 2 toqolu və 1 burkinafasolu.",0.9996920824050903,0.9820939302444458,0.01759815216064453
+paws-x:test:1061,0,1,3,65,"Missiya zamanı əsgər öldürüldü: 34 nigeriyalı, 28 çadlı, 2 toqolu və 1 burkinafasolu.",0.9996920824050903,0.9845697283744812,0.01512235403060913
+paws-x:test:1061,0,2,3,65,"Missiya zamanı əsgər öldürüldü: 34 çadlı, 28 nigeriyalı, 2 toqolu və 1 burkinafasolu.",0.9996920824050903,0.9848089218139648,0.014883160591125488
+paws-x:test:1061,0,2,9,nigeriyalı,"Missiya zamanı 65 əsgər öldürüldü: 34 çadlı, 28, 2 toqolu və 1 burkinafasolu.",0.9996920824050903,0.9870849847793579,0.012607097625732422
+paws-x:test:1061,0,1,7,nigeriyalı,"Missiya zamanı 65 əsgər öldürüldü: 34, 28 çadlı, 2 toqolu və 1 burkinafasolu.",0.9996920824050903,0.9890139102935791,0.01067817211151123
+paws-x:test:1061,0,1,14,burkinafasolu,"Missiya zamanı 65 əsgər öldürüldü: 34 nigeriyalı, 28 çadlı, 2 toqolu və 1.",0.9996920824050903,0.9891959428787231,0.010496139526367188
+paws-x:test:1061,0,2,14,burkinafasolu,"Missiya zamanı 65 əsgər öldürüldü: 34 çadlı, 28 nigeriyalı, 2 toqolu və 1.",0.9996920824050903,0.9893964529037476,0.010295629501342773
+paws-x:test:1061,0,2,4,əsgər,"Missiya zamanı 65 öldürüldü: 34 çadlı, 28 nigeriyalı, 2 toqolu və 1 burkinafasolu.",0.9996920824050903,0.9911883473396301,0.008503735065460205
+paws-x:test:1061,0,1,4,əsgər,"Missiya zamanı 65 öldürüldü: 34 nigeriyalı, 28 çadlı, 2 toqolu və 1 burkinafasolu.",0.9996920824050903,0.9912006855010986,0.0084913969039917
+paws-x:test:1061,0,2,6,34,"Missiya zamanı 65 əsgər öldürüldü: çadlı, 28 nigeriyalı, 2 toqolu və 1 burkinafasolu.",0.9996920824050903,0.9920073747634888,0.0076847076416015625
+paws-x:test:1061,0,1,6,34,"Missiya zamanı 65 əsgər öldürüldü: nigeriyalı, 28 çadlı, 2 toqolu və 1 burkinafasolu.",0.9996920824050903,0.9929298162460327,0.006762266159057617
+paws-x:test:1061,0,1,8,28,"Missiya zamanı 65 əsgər öldürüldü: 34 nigeriyalı, çadlı, 2 toqolu və 1 burkinafasolu.",0.9996920824050903,0.9931997060775757,0.0064923763275146484
+paws-x:test:1061,0,2,8,28,"Missiya zamanı 65 əsgər öldürüldü: 34 çadlı, nigeriyalı, 2 toqolu və 1 burkinafasolu.",0.9996920824050903,0.9946151971817017,0.005076885223388672
+paws-x:test:1061,0,2,11,toqolu,"Missiya zamanı 65 əsgər öldürüldü: 34 çadlı, 28 nigeriyalı, 2 və 1 burkinafasolu.",0.9996920824050903,0.9953335523605347,0.004358530044555664
+paws-x:test:1061,0,1,11,toqolu,"Missiya zamanı 65 əsgər öldürüldü: 34 nigeriyalı, 28 çadlı, 2 və 1 burkinafasolu.",0.9996920824050903,0.9954136610031128,0.004278421401977539
+paws-x:test:1061,0,1,2,zamanı,"Missiya 65 əsgər öldürüldü: 34 nigeriyalı, 28 çadlı, 2 toqolu və 1 burkinafasolu.",0.9996920824050903,0.9970477819442749,0.0026443004608154297
+paws-x:test:1061,0,2,2,zamanı,"Missiya 65 əsgər öldürüldü: 34 çadlı, 28 nigeriyalı, 2 toqolu və 1 burkinafasolu.",0.9996920824050903,0.9971119165420532,0.0025801658630371094
+paws-x:test:1061,0,1,12,və,"Missiya zamanı 65 əsgər öldürüldü: 34 nigeriyalı, 28 çadlı, 2 toqolu 1 burkinafasolu.",0.9996920824050903,0.9977833032608032,0.0019087791442871094
+paws-x:test:1061,0,1,9,çadlı,"Missiya zamanı 65 əsgər öldürüldü: 34 nigeriyalı, 28, 2 toqolu və 1 burkinafasolu.",0.9996920824050903,0.9978628754615784,0.0018292069435119629
+paws-x:test:1061,0,2,12,və,"Missiya zamanı 65 əsgər öldürüldü: 34 çadlı, 28 nigeriyalı, 2 toqolu 1 burkinafasolu.",0.9996920824050903,0.997873842716217,0.001818239688873291
+paws-x:test:1061,0,2,7,çadlı,"Missiya zamanı 65 əsgər öldürüldü: 34, 28 nigeriyalı, 2 toqolu və 1 burkinafasolu.",0.9996920824050903,0.9980854392051697,0.0016066431999206543
+paws-x:test:1061,0,2,10,2,"Missiya zamanı 65 əsgər öldürüldü: 34 çadlı, 28 nigeriyalı, toqolu və 1 burkinafasolu.",0.9996920824050903,0.9982861280441284,0.001405954360961914
+paws-x:test:1061,0,2,13,1,"Missiya zamanı 65 əsgər öldürüldü: 34 çadlı, 28 nigeriyalı, 2 toqolu və burkinafasolu.",0.9996920824050903,0.9983843564987183,0.0013077259063720703
+paws-x:test:1061,0,1,10,2,"Missiya zamanı 65 əsgər öldürüldü: 34 nigeriyalı, 28 çadlı, toqolu və 1 burkinafasolu.",0.9996920824050903,0.998586893081665,0.001105189323425293
+paws-x:test:1061,0,1,13,1,"Missiya zamanı 65 əsgər öldürüldü: 34 nigeriyalı, 28 çadlı, 2 toqolu və burkinafasolu.",0.9996920824050903,0.9986391663551331,0.0010529160499572754
+paws-x:test:2584,1,1,1,Tobe,"və Gunnar Hansenə görə, onun maska taxmasının səbəbi maskanın həqiqətən onun şəxsiyyətini müəyyən etməsi idi.",0.9279546737670898,0.9158089756965637,0.012145698070526123
+paws-x:test:2584,1,1,14,müəyyən,"Tobe və Gunnar Hansenə görə, onun maska taxmasının səbəbi maskanın həqiqətən onun şəxsiyyətini etməsi idi.",0.9279546737670898,0.9184995889663696,0.009455084800720215
+paws-x:test:2584,1,1,9,səbəbi,"Tobe və Gunnar Hansenə görə, onun maska taxmasının maskanın həqiqətən onun şəxsiyyətini müəyyən etməsi idi.",0.9279546737670898,0.9188057780265808,0.009148895740509033
+paws-x:test:2584,1,2,15,həqiqətən,"Kim belə şərh etdi: “Tobe və Gunnar Hansenə görə, onun maska taxmasının səbəbi maskanın onun şəxsiyyətini müəyyən etməsi idi”.",0.9279546737670898,0.9191068410873413,0.008847832679748535
+paws-x:test:2584,1,1,13,şəxsiyyətini,"Tobe və Gunnar Hansenə görə, onun maska taxmasının səbəbi maskanın həqiqətən onun müəyyən etməsi idi.",0.9279546737670898,0.9203863143920898,0.007568359375
+paws-x:test:2584,1,1,3,Gunnar,"Tobe və Hansenə görə, onun maska taxmasının səbəbi maskanın həqiqətən onun şəxsiyyətini müəyyən etməsi idi.",0.9279546737670898,0.9205314517021179,0.007423222064971924
+paws-x:test:2584,1,1,4,Hansenə,"Tobe və Gunnar görə, onun maska taxmasının səbəbi maskanın həqiqətən onun şəxsiyyətini müəyyən etməsi idi.",0.9279546737670898,0.9210805892944336,0.00687408447265625
+paws-x:test:2584,1,1,2,və,"Tobe Gunnar Hansenə görə, onun maska taxmasının səbəbi maskanın həqiqətən onun şəxsiyyətini müəyyən etməsi idi.",0.9279546737670898,0.9215247631072998,0.006429910659790039
+paws-x:test:2584,1,2,6,və,"Kim belə şərh etdi: “Tobe Gunnar Hansenə görə, onun maska taxmasının səbəbi maskanın həqiqətən onun şəxsiyyətini müəyyən etməsi idi”.",0.9279546737670898,0.9221895933151245,0.005765080451965332
+paws-x:test:2584,1,2,5,Tobe,"Kim belə şərh etdi: “ və Gunnar Hansenə görə, onun maska taxmasının səbəbi maskanın həqiqətən onun şəxsiyyətini müəyyən etməsi idi”.",0.9279546737670898,0.9332395195960999,-0.00528484582901001
+paws-x:test:2584,1,1,10,maskanın,"Tobe və Gunnar Hansenə görə, onun maska taxmasının səbəbi həqiqətən onun şəxsiyyətini müəyyən etməsi idi.",0.9279546737670898,0.9232436418533325,0.004711031913757324
+paws-x:test:2584,1,1,16,idi,"Tobe və Gunnar Hansenə görə, onun maska taxmasının səbəbi maskanın həqiqətən onun şəxsiyyətini müəyyən etməsi.",0.9279546737670898,0.9234075546264648,0.004547119140625
+paws-x:test:2584,1,2,8,Hansenə,"Kim belə şərh etdi: “Tobe və Gunnar görə, onun maska taxmasının səbəbi maskanın həqiqətən onun şəxsiyyətini müəyyən etməsi idi”.",0.9279546737670898,0.923409640789032,0.004545032978057861
+paws-x:test:2584,1,2,2,belə,"Kim şərh etdi: “Tobe və Gunnar Hansenə görə, onun maska taxmasının səbəbi maskanın həqiqətən onun şəxsiyyətini müəyyən etməsi idi”.",0.9279546737670898,0.9240415096282959,0.003913164138793945
+paws-x:test:2584,1,1,5,görə,"Tobe və Gunnar Hansenə, onun maska taxmasının səbəbi maskanın həqiqətən onun şəxsiyyətini müəyyən etməsi idi.",0.9279546737670898,0.9241898059844971,0.0037648677825927734
+paws-x:test:2584,1,2,18,müəyyən,"Kim belə şərh etdi: “Tobe və Gunnar Hansenə görə, onun maska taxmasının səbəbi maskanın həqiqətən onun şəxsiyyətini etməsi idi”.",0.9279546737670898,0.9242238402366638,0.0037308335304260254
+paws-x:test:2584,1,2,7,Gunnar,"Kim belə şərh etdi: “Tobe və Hansenə görə, onun maska taxmasının səbəbi maskanın həqiqətən onun şəxsiyyətini müəyyən etməsi idi”.",0.9279546737670898,0.924615740776062,0.003338932991027832
+paws-x:test:2584,1,1,15,etməsi,"Tobe və Gunnar Hansenə görə, onun maska taxmasının səbəbi maskanın həqiqətən onun şəxsiyyətini müəyyən idi.",0.9279546737670898,0.9249527454376221,0.0030019283294677734
+paws-x:test:2584,1,2,13,səbəbi,"Kim belə şərh etdi: “Tobe və Gunnar Hansenə görə, onun maska taxmasının maskanın həqiqətən onun şəxsiyyətini müəyyən etməsi idi”.",0.9279546737670898,0.9249799251556396,0.0029747486114501953
+paws-x:test:2584,1,2,1,Kim,"belə şərh etdi: “Tobe və Gunnar Hansenə görə, onun maska taxmasının səbəbi maskanın həqiqətən onun şəxsiyyətini müəyyən etməsi idi”.",0.9279546737670898,0.9307352304458618,-0.0027805566787719727
+paws-x:test:2584,1,1,8,taxmasının,"Tobe və Gunnar Hansenə görə, onun maska səbəbi maskanın həqiqətən onun şəxsiyyətini müəyyən etməsi idi.",0.9279546737670898,0.9254481196403503,0.002506554126739502
+paws-x:test:2584,1,2,17,şəxsiyyətini,"Kim belə şərh etdi: “Tobe və Gunnar Hansenə görə, onun maska taxmasının səbəbi maskanın həqiqətən onun müəyyən etməsi idi”.",0.9279546737670898,0.9256753325462341,0.002279341220855713
+paws-x:test:2584,1,2,12,taxmasının,"Kim belə şərh etdi: “Tobe və Gunnar Hansenə görə, onun maska səbəbi maskanın həqiqətən onun şəxsiyyətini müəyyən etməsi idi”.",0.9279546737670898,0.929972767829895,-0.0020180940628051758
+paws-x:test:2584,1,1,7,maska,"Tobe və Gunnar Hansenə görə, onun taxmasının səbəbi maskanın həqiqətən onun şəxsiyyətini müəyyən etməsi idi.",0.9279546737670898,0.9259834885597229,0.0019711852073669434
+paws-x:test:2584,1,2,3,şərh,"Kim belə etdi: “Tobe və Gunnar Hansenə görə, onun maska taxmasının səbəbi maskanın həqiqətən onun şəxsiyyətini müəyyən etməsi idi”.",0.9279546737670898,0.9299241900444031,-0.0019695162773132324
+paws-x:test:2584,1,2,11,maska,"Kim belə şərh etdi: “Tobe və Gunnar Hansenə görə, onun taxmasının səbəbi maskanın həqiqətən onun şəxsiyyətini müəyyən etməsi idi”.",0.9279546737670898,0.9298955202102661,-0.0019408464431762695
+paws-x:test:2584,1,2,4,etdi,"Kim belə şərh: “Tobe və Gunnar Hansenə görə, onun maska taxmasının səbəbi maskanın həqiqətən onun şəxsiyyətini müəyyən etməsi idi”.",0.9279546737670898,0.9260838031768799,0.001870870590209961
+paws-x:test:2584,1,2,19,etməsi,"Kim belə şərh etdi: “Tobe və Gunnar Hansenə görə, onun maska taxmasının səbəbi maskanın həqiqətən onun şəxsiyyətini müəyyən idi”.",0.9279546737670898,0.9298025965690613,-0.0018479228019714355
+paws-x:test:2584,1,2,20,idi,"Kim belə şərh etdi: “Tobe və Gunnar Hansenə görə, onun maska taxmasının səbəbi maskanın həqiqətən onun şəxsiyyətini müəyyən etməsi ”.",0.9279546737670898,0.9264460802078247,0.0015085935592651367
+paws-x:test:2584,1,2,10,onun,"Kim belə şərh etdi: “Tobe və Gunnar Hansenə görə, maska taxmasının səbəbi maskanın həqiqətən onun şəxsiyyətini müəyyən etməsi idi”.",0.9279546737670898,0.9293715953826904,-0.001416921615600586
+paws-x:test:2584,1,2,16,onun,"Kim belə şərh etdi: “Tobe və Gunnar Hansenə görə, onun maska taxmasının səbəbi maskanın həqiqətən şəxsiyyətini müəyyən etməsi idi”.",0.9279546737670898,0.9291203022003174,-0.001165628433227539
+paws-x:test:2584,1,2,14,maskanın,"Kim belə şərh etdi: “Tobe və Gunnar Hansenə görə, onun maska taxmasının səbəbi həqiqətən onun şəxsiyyətini müəyyən etməsi idi”.",0.9279546737670898,0.9288544058799744,-0.0008997321128845215
+paws-x:test:2584,1,2,9,görə,"Kim belə şərh etdi: “Tobe və Gunnar Hansenə, onun maska taxmasının səbəbi maskanın həqiqətən onun şəxsiyyətini müəyyən etməsi idi”.",0.9279546737670898,0.9270998239517212,0.0008548498153686523
+paws-x:test:2584,1,1,11,həqiqətən,"Tobe və Gunnar Hansenə görə, onun maska taxmasının səbəbi maskanın onun şəxsiyyətini müəyyən etməsi idi.",0.9279546737670898,0.9287045001983643,-0.0007498264312744141
+paws-x:test:2584,1,1,6,onun,"Tobe və Gunnar Hansenə görə, maska taxmasının səbəbi maskanın həqiqətən onun şəxsiyyətini müəyyən etməsi idi.",0.9279546737670898,0.9273046255111694,0.0006500482559204102
+paws-x:test:2584,1,1,12,onun,"Tobe və Gunnar Hansenə görə, onun maska taxmasının səbəbi maskanın həqiqətən şəxsiyyətini müəyyən etməsi idi.",0.9279546737670898,0.9281623959541321,-0.00020772218704223633
+paws-x:test:5778,1,1,4,Krzemieniecdə,Təqaüdə çıxdıqdan sonra qaldı və orada öldü.,0.9207311868667603,0.8888778686523438,0.031853318214416504
+paws-x:test:5778,1,2,1,Krzemieniec,onun təqaüdə çıxdıqdan sonra qaldığı və dünyasını dəyişdiyi yer oldu.,0.9207311868667603,0.8975937366485596,0.023137450218200684
+paws-x:test:5778,1,1,8,öldü,Təqaüdə çıxdıqdan sonra Krzemieniecdə qaldı və orada.,0.9207311868667603,0.9370032548904419,-0.01627206802368164
+paws-x:test:5778,1,2,7,və,Krzemieniec onun təqaüdə çıxdıqdan sonra qaldığı dünyasını dəyişdiyi yer oldu.,0.9207311868667603,0.9050832390785217,0.015647947788238525
+paws-x:test:5778,1,2,9,dəyişdiyi,Krzemieniec onun təqaüdə çıxdıqdan sonra qaldığı və dünyasını yer oldu.,0.9207311868667603,0.9359013438224792,-0.015170156955718994
+paws-x:test:5778,1,2,6,qaldığı,Krzemieniec onun təqaüdə çıxdıqdan sonra və dünyasını dəyişdiyi yer oldu.,0.9207311868667603,0.9096521735191345,0.011079013347625732
+paws-x:test:5778,1,2,4,çıxdıqdan,Krzemieniec onun təqaüdə sonra qaldığı və dünyasını dəyişdiyi yer oldu.,0.9207311868667603,0.9104952812194824,0.010235905647277832
+paws-x:test:5778,1,1,6,və,Təqaüdə çıxdıqdan sonra Krzemieniecdə qaldı orada öldü.,0.9207311868667603,0.9110601544380188,0.009671032428741455
+paws-x:test:5778,1,2,5,sonra,Krzemieniec onun təqaüdə çıxdıqdan qaldığı və dünyasını dəyişdiyi yer oldu.,0.9207311868667603,0.911964476108551,0.008766710758209229
+paws-x:test:5778,1,2,8,dünyasını,Krzemieniec onun təqaüdə çıxdıqdan sonra qaldığı və dəyişdiyi yer oldu.,0.9207311868667603,0.9280297756195068,-0.007298588752746582
+paws-x:test:5778,1,1,2,çıxdıqdan,Təqaüdə sonra Krzemieniecdə qaldı və orada öldü.,0.9207311868667603,0.9134982228279114,0.007232964038848877
+paws-x:test:5778,1,1,5,qaldı,Təqaüdə çıxdıqdan sonra Krzemieniecdə və orada öldü.,0.9207311868667603,0.915516197681427,0.005214989185333252
+paws-x:test:5778,1,1,7,orada,Təqaüdə çıxdıqdan sonra Krzemieniecdə qaldı və öldü.,0.9207311868667603,0.915728747844696,0.005002439022064209
+paws-x:test:5778,1,1,1,Təqaüdə,çıxdıqdan sonra Krzemieniecdə qaldı və orada öldü.,0.9207311868667603,0.9173847436904907,0.0033464431762695312
+paws-x:test:5778,1,2,3,təqaüdə,Krzemieniec onun çıxdıqdan sonra qaldığı və dünyasını dəyişdiyi yer oldu.,0.9207311868667603,0.9235491156578064,-0.0028179287910461426
+paws-x:test:5778,1,2,2,onun,Krzemieniec təqaüdə çıxdıqdan sonra qaldığı və dünyasını dəyişdiyi yer oldu.,0.9207311868667603,0.9185395240783691,0.0021916627883911133
+paws-x:test:5778,1,2,10,yer,Krzemieniec onun təqaüdə çıxdıqdan sonra qaldığı və dünyasını dəyişdiyi oldu.,0.9207311868667603,0.9229204058647156,-0.0021892189979553223
+paws-x:test:5778,1,2,11,oldu,Krzemieniec onun təqaüdə çıxdıqdan sonra qaldığı və dünyasını dəyişdiyi yer.,0.9207311868667603,0.920080304145813,0.0006508827209472656
+paws-x:test:5778,1,1,3,sonra,Təqaüdə çıxdıqdan Krzemieniecdə qaldı və orada öldü.,0.9207311868667603,0.9206179976463318,0.0001131892204284668
+paws-x:test:7972,1,1,9,istedadlı,Buraxılış sinfi albomunda ona “Ən yumoristik” və “Ən ” adları verildi.,0.9246985912322998,0.9032762050628662,0.021422386169433594
+paws-x:test:7972,1,2,12,istedadlı,"Son sinfin məktəb albomunda o, həm “Ən zarafatcıl”, həm də “Ən ” seçilmişdi.",0.9246985912322998,0.9105724692344666,0.014126121997833252
+paws-x:test:7972,1,2,13,seçilmişdi,"Son sinfin məktəb albomunda o, həm “Ən zarafatcıl”, həm də “Ən istedadlı”.",0.9246985912322998,0.9112107753753662,0.013487815856933594
+paws-x:test:7972,1,1,4,ona,Buraxılış sinfi albomunda “Ən yumoristik” və “Ən istedadlı” adları verildi.,0.9246985912322998,0.9127860069274902,0.01191258430480957
+paws-x:test:7972,1,1,5,Ən,Buraxılış sinfi albomunda ona “ yumoristik” və “Ən istedadlı” adları verildi.,0.9246985912322998,0.913442850112915,0.011255741119384766
+paws-x:test:7972,1,1,10,adları,Buraxılış sinfi albomunda ona “Ən yumoristik” və “Ən istedadlı” verildi.,0.9246985912322998,0.9336649775505066,-0.008966386318206787
+paws-x:test:7972,1,1,1,Buraxılış,sinfi albomunda ona “Ən yumoristik” və “Ən istedadlı” adları verildi.,0.9246985912322998,0.9336001873016357,-0.008901596069335938
+paws-x:test:7972,1,1,2,sinfi,Buraxılış albomunda ona “Ən yumoristik” və “Ən istedadlı” adları verildi.,0.9246985912322998,0.9161425828933716,0.008556008338928223
+paws-x:test:7972,1,1,3,albomunda,Buraxılış sinfi ona “Ən yumoristik” və “Ən istedadlı” adları verildi.,0.9246985912322998,0.9161546230316162,0.008543968200683594
+paws-x:test:7972,1,1,8,Ən,Buraxılış sinfi albomunda ona “Ən yumoristik” və “ istedadlı” adları verildi.,0.9246985912322998,0.9168233871459961,0.007875204086303711
+paws-x:test:7972,1,2,2,sinfin,"Son məktəb albomunda o, həm “Ən zarafatcıl”, həm də “Ən istedadlı” seçilmişdi.",0.9246985912322998,0.9190330505371094,0.00566554069519043
+paws-x:test:7972,1,2,1,Son,"sinfin məktəb albomunda o, həm “Ən zarafatcıl”, həm də “Ən istedadlı” seçilmişdi.",0.9246985912322998,0.9194060564041138,0.005292534828186035
+paws-x:test:7972,1,2,3,məktəb,"Son sinfin albomunda o, həm “Ən zarafatcıl”, həm də “Ən istedadlı” seçilmişdi.",0.9246985912322998,0.9287927150726318,-0.004094123840332031
+paws-x:test:7972,1,2,4,albomunda,"Son sinfin məktəb o, həm “Ən zarafatcıl”, həm də “Ən istedadlı” seçilmişdi.",0.9246985912322998,0.9206435084342957,0.00405508279800415
+paws-x:test:7972,1,1,6,yumoristik,Buraxılış sinfi albomunda ona “Ən ” və “Ən istedadlı” adları verildi.,0.9246985912322998,0.9208052754402161,0.0038933157920837402
+paws-x:test:7972,1,1,11,verildi,Buraxılış sinfi albomunda ona “Ən yumoristik” və “Ən istedadlı” adları.,0.9246985912322998,0.9281160235404968,-0.0034174323081970215
+paws-x:test:7972,1,1,7,və,Buraxılış sinfi albomunda ona “Ən yumoristik” “Ən istedadlı” adları verildi.,0.9246985912322998,0.9220050573348999,0.0026935338973999023
+paws-x:test:7972,1,2,8,zarafatcıl,"Son sinfin məktəb albomunda o, həm “Ən ”, həm də “Ən istedadlı” seçilmişdi.",0.9246985912322998,0.9225304126739502,0.0021681785583496094
+paws-x:test:7972,1,2,7,Ən,"Son sinfin məktəb albomunda o, həm “ zarafatcıl”, həm də “Ən istedadlı” seçilmişdi.",0.9246985912322998,0.9258971214294434,-0.0011985301971435547
+paws-x:test:7972,1,2,9,həm,"Son sinfin məktəb albomunda o, həm “Ən zarafatcıl”, də “Ən istedadlı” seçilmişdi.",0.9246985912322998,0.9235192537307739,0.001179337501525879
+paws-x:test:7972,1,2,10,də,"Son sinfin məktəb albomunda o, həm “Ən zarafatcıl”, həm “Ən istedadlı” seçilmişdi.",0.9246985912322998,0.9254242181777954,-0.0007256269454956055
+paws-x:test:7972,1,2,11,Ən,"Son sinfin məktəb albomunda o, həm “Ən zarafatcıl”, həm də “ istedadlı” seçilmişdi.",0.9246985912322998,0.9252606630325317,-0.0005620718002319336
+paws-x:test:7972,1,2,5,o,"Son sinfin məktəb albomunda, həm “Ən zarafatcıl”, həm də “Ən istedadlı” seçilmişdi.",0.9246985912322998,0.9242351055145264,0.0004634857177734375
+paws-x:test:7972,1,2,6,həm,"Son sinfin məktəb albomunda o, “Ən zarafatcıl”, həm də “Ən istedadlı” seçilmişdi.",0.9246985912322998,0.9242390990257263,0.00045949220657348633

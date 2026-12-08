@@ -17,3 +17,11 @@ data/cache/batch_jobs/
 
 # Temporary Office lock files
 ~$*
+
+# PAWS-X result archives
+!/results/pawsx_multilingual/pawsx_full_az_results_and_multilingual_inputs.zip
+!/results/pawsx_multilingual/pawsx_common8_az_results_partial.zip
+!/results/pawsx_crosslingual_zeroshot/pawsx_crosslingual_zeroshot_results.zip
+!/results/pawsx_aligned_monolingual/pawsx_aligned_monolingual_results.zip
+!/results/pawsx_all_languages/*.zip
+!/results/professor_pawsx_az/e95444c5fb02_ecf10e23.zip

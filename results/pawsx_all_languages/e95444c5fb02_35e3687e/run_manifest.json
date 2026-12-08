@@ -1,0 +1,45 @@
+{
+  "workbook": "PAWSX_FINAL_AZ_test_identical_fixed.xlsx",
+  "reference": "e95444c5fb02_ecf10e23.zip",
+  "config": {
+    "schema_version": 1,
+    "workbook_sha256": "e95444c5fb022297ac14097c9d6aefdfc629aac4a06539da85010bf3eae8ba55",
+    "baseline_cohort_sha256": "df51e180f49de11dcdff785432163a39e1689d08b7c7246a7f6fd0cf03f22e6f",
+    "languages": [
+      "az",
+      "en",
+      "ko",
+      "de",
+      "es",
+      "fr",
+      "ja",
+      "zh"
+    ],
+    "checkpoint": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "max_tokens": 384,
+    "embed_batch_size": 24,
+    "seed": 2026,
+    "cases_per_label": 3,
+    "threshold_policy": "within-language development macro F1",
+    "cohort_policy": "Professor_01 eligibility, complete and non-identical in all eight languages, no repeated unordered pairs"
+  },
+  "cohort": {
+    "dev": 1418,
+    "test": 1531,
+    "train": 26297
+  },
+  "completed_languages": [
+    "az",
+    "en",
+    "ko",
+    "de",
+    "es",
+    "fr",
+    "ja",
+    "zh"
+  ],
+  "complete": true,
+  "device": "cpu",
+  "torch_version": "2.15.0+cpu"
+}

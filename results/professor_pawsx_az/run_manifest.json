@@ -1,0 +1,92 @@
+{
+  "dataset": "PAWSX_FINAL_AZ_test_identical_fixed.xlsx",
+  "dataset_sha256": "e95444c5fb022297ac14097c9d6aefdfc629aac4a06539da85010bf3eae8ba55",
+  "config": {
+    "checkpoint": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "max_tokens": 384,
+    "embed_batch_size": 24,
+    "cases_per_label": 3,
+    "seed": 2026,
+    "schema_version": 1
+  },
+  "normalized_identical_az_test": 0,
+  "cohort": [
+    {
+      "split": "dev",
+      "eligible": false,
+      "label": 0,
+      "n": 139
+    },
+    {
+      "split": "dev",
+      "eligible": false,
+      "label": 1,
+      "n": 114
+    },
+    {
+      "split": "dev",
+      "eligible": true,
+      "label": 0,
+      "n": 998
+    },
+    {
+      "split": "dev",
+      "eligible": true,
+      "label": 1,
+      "n": 749
+    },
+    {
+      "split": "test",
+      "eligible": false,
+      "label": 0,
+      "n": 150
+    },
+    {
+      "split": "test",
+      "eligible": false,
+      "label": 1,
+      "n": 27
+    },
+    {
+      "split": "test",
+      "eligible": true,
+      "label": 0,
+      "n": 943
+    },
+    {
+      "split": "test",
+      "eligible": true,
+      "label": 1,
+      "n": 880
+    },
+    {
+      "split": "train",
+      "eligible": false,
+      "label": 0,
+      "n": 2507
+    },
+    {
+      "split": "train",
+      "eligible": false,
+      "label": 1,
+      "n": 4245
+    },
+    {
+      "split": "train",
+      "eligible": true,
+      "label": 0,
+      "n": 25065
+    },
+    {
+      "split": "train",
+      "eligible": true,
+      "label": 1,
+      "n": 17584
+    }
+  ],
+  "last_completed_stage": "05_word_attribution",
+  "device": "cpu",
+  "torch_version": "2.15.0+cpu",
+  "mean_word_alignment_coverage": 1.0
+}

@@ -1,0 +1,10 @@
+﻿feature,standardized_weight
+word_jaccard,-0.5227435388527907
+word_dice,-0.09581398374125029
+word_overlap,0.34454733448652425
+word_bigram_jaccard,0.8649162289812635
+char3_jaccard,-0.9712719642174567
+char4_jaccard,0.5419304578269314
+levenshtein,0.3456453751079154
+word_tfidf_cosine,0.1577769201423237
+char_tfidf_cosine,-0.009910193697293866

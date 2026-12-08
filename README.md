@@ -2,6 +2,10 @@
 
 AzSemBench is an Azerbaijani sentence-pair benchmark for semantic textual similarity (STS) and paraphrase detection. English STS-B, PAWS-Wiki and PAWS-X sentences were translated into Azerbaijani, then filtered with explicit translation and pair-consistency checks. Original labels and splits are retained. The repository includes the model-ready datasets, their source snapshots and translation provenance, evaluation and fine-tuning notebooks, and supplied experiment results.
 
+## PAWS-X experiment files
+
+The PAWS-X branch adds the original and repaired workbooks, executed experiments, and the matched 18-method results across eight languages. [Full experiment record](docs/experiment-record.md) ? [Results index](results/README.md) ? [Latest matched comparison](results/pawsx_all_languages/README.md)
+
 ## Repository contents
 
 | Path | Purpose |

@@ -1,0 +1,7 @@
+﻿pair_uid,label,sentence1,sentence2,word_jaccard,sentence_cosine,sentence_cosine__pred
+paws-x:test:1105,0,"Guillermo Coria venció a Alberto Martín 6-3, 3-6, 6-2","6 Alberto Martín venció a Guillermo Coria 6 -- 3, 3 -- 6, 6 -- 2",1.0,0.953047513961792,0
+paws-x:test:1483,0,"Finale es una ciudad de Sudáfrica en la provincia de la municipalidad del distrito de Mopani, Limpopo.","Finale es una ciudad de la Municipalidad del Distrito de Mopani, en la provincia de Limpopo de Sudáfrica.",1.0,0.9961182475090027,1
+paws-x:test:1812,0,Grabó con la banda de Billy Eckstine y en 1946 tocó con la banda de Lionel Hampton.,Tocó con la banda de Lionel Hampton y en 1946 grabó con la banda Billy Eckstine.,1.0,0.9947572350502014,1
+paws-x:test:4298,1,"La limusina se presentó el 5 de julio de 2003 en Europa y en octubre de 2003 en Norte América, y el estado se introdujo a finales de 2004.","El sedan fue lanzado el 5 de julio de 2003 en Europa y en octubre de 2003 en Norteamérica. A finales de 2004, se introdujo la camioneta.",0.6,0.9020265936851501,0
+paws-x:test:48,1,"El ""Fallbeil"" se usó por última vez en Alemania occidental en 1949, en Alemania oriental en 1966.","La ``guillotina'' se usó por última vez en Alemania occidental en 1949, en 1966 se usó en Alemania oriental.",0.7333333333333333,0.9237343072891235,0
+paws-x:test:6397,1,"La plaza Sion ha sido descrita como ""siempre repleta, siempre loca"".","Zion Square ha sido descrita como ""siempre loca, siempre llena de gente"".",0.4,0.9262446165084839,0

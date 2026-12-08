@@ -1,0 +1,13 @@
+﻿split,eligible,label,n
+dev,False,0,139
+dev,False,1,114
+dev,True,0,998
+dev,True,1,749
+test,False,0,150
+test,False,1,27
+test,True,0,943
+test,True,1,880
+train,False,0,2507
+train,False,1,4245
+train,True,0,25065
+train,True,1,17584

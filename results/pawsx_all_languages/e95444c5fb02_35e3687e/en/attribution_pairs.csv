@@ -1,0 +1,7 @@
+﻿pair_uid,label,sentence1,sentence2,word_jaccard,sentence_cosine,sentence_cosine__pred
+paws-x:test:1023,0,The team toured in Australia in 1953 and Asia in August 1959 .,In 1953 the team toured in Asia and in Australia in August 1959 .,1.0,0.9923089742660522,0
+paws-x:test:104,0,Emma Townshend is represented by David Godwin at DGA Associates .,David David Godwin is represented at DGA Associates by Emma Townshend .,1.0,0.9863975644111633,0
+paws-x:test:1061,0,"During the mission , 65 soldiers were killed : 34 Nigerians , 28 Chadians , 2 Togolese and 1 Burkinabé .","During the mission , 65 soldiers were killed : 34 Chadians , 28 Nigerians , 2 Togolese and 1 Burkinabé .",1.0,0.998313307762146,1
+paws-x:test:1192,1,"He died on 19 September 1891 in Gallatin , Tennessee , and received a Masonic in Gallatin .","Bunting died on September 19 , 1891 in Gallatin . He received a Masonic funeral in Gallatin , Tennessee .",0.8,0.9332788586616516,0
+paws-x:test:3153,1,"Bunting died on September 19 , 1891 in Gallatin , Tennessee . He received a Masonic funeral in Gallatin .","He died on September 19 , 1891 in Gallatin , Tennessee , and received a Masonic in Gallatin .",0.8,0.9344319105148315,0
+paws-x:test:3244,1,A biblical doom is a formal blessing in its most negative sense .,"A biblical damnation , in its most negative sense , is a formal blessing .",0.8333333333333334,0.9496991634368896,0

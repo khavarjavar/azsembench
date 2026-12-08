@@ -1,0 +1,178 @@
+﻿pair_uid,label,sentence,word_position,word,perturbed_sentence,original_cosine,perturbed_cosine,delta_original_minus_perturbed
+paws-x:test:104,0,2,10,Townshend,David David Godwin wird bei DGA Associates von Emma vertreten.,0.9902928471565247,0.9600478410720825,0.03024500608444214
+paws-x:test:104,0,1,1,Emma,Townshend wird bei DGA Associates von David Godwin vertreten.,0.9902928471565247,0.9629490971565247,0.02734375
+paws-x:test:104,0,1,2,Townshend,Emma wird bei DGA Associates von David Godwin vertreten.,0.9902928471565247,0.9645941257476807,0.025698721408843994
+paws-x:test:104,0,2,6,DGA,David David Godwin wird bei Associates von Emma Townshend vertreten.,0.9902928471565247,0.9666897654533386,0.023603081703186035
+paws-x:test:104,0,2,9,Emma,David David Godwin wird bei DGA Associates von Townshend vertreten.,0.9902928471565247,0.9673480987548828,0.022944748401641846
+paws-x:test:104,0,1,5,DGA,Emma Townshend wird bei Associates von David Godwin vertreten.,0.9902928471565247,0.9676282405853271,0.02266460657119751
+paws-x:test:104,0,1,9,Godwin,Emma Townshend wird bei DGA Associates von David vertreten.,0.9902928471565247,0.970794677734375,0.019498169422149658
+paws-x:test:104,0,2,3,Godwin,David David wird bei DGA Associates von Emma Townshend vertreten.,0.9902928471565247,0.973839521408081,0.016453325748443604
+paws-x:test:104,0,1,8,David,Emma Townshend wird bei DGA Associates von Godwin vertreten.,0.9902928471565247,0.9784780144691467,0.01181483268737793
+paws-x:test:104,0,1,6,Associates,Emma Townshend wird bei DGA von David Godwin vertreten.,0.9902928471565247,0.9794213771820068,0.010871469974517822
+paws-x:test:104,0,1,10,vertreten,Emma Townshend wird bei DGA Associates von David Godwin.,0.9902928471565247,0.980623185634613,0.009669661521911621
+paws-x:test:104,0,2,11,vertreten,David David Godwin wird bei DGA Associates von Emma Townshend.,0.9902928471565247,0.9811487197875977,0.009144127368927002
+paws-x:test:104,0,2,7,Associates,David David Godwin wird bei DGA von Emma Townshend vertreten.,0.9902928471565247,0.9812753200531006,0.009017527103424072
+paws-x:test:104,0,2,4,wird,David David Godwin bei DGA Associates von Emma Townshend vertreten.,0.9902928471565247,0.9849700927734375,0.005322754383087158
+paws-x:test:104,0,1,3,wird,Emma Townshend bei DGA Associates von David Godwin vertreten.,0.9902928471565247,0.9865676164627075,0.0037252306938171387
+paws-x:test:104,0,2,8,von,David David Godwin wird bei DGA Associates Emma Townshend vertreten.,0.9902928471565247,0.9889876246452332,0.001305222511291504
+paws-x:test:104,0,1,7,von,Emma Townshend wird bei DGA Associates David Godwin vertreten.,0.9902928471565247,0.989018976688385,0.0012738704681396484
+paws-x:test:104,0,2,5,bei,David David Godwin wird DGA Associates von Emma Townshend vertreten.,0.9902928471565247,0.9912752509117126,-0.0009824037551879883
+paws-x:test:104,0,2,1,David,David Godwin wird bei DGA Associates von Emma Townshend vertreten.,0.9902928471565247,0.991080105304718,-0.0007872581481933594
+paws-x:test:104,0,2,2,David,David Godwin wird bei DGA Associates von Emma Townshend vertreten.,0.9902928471565247,0.991080105304718,-0.0007872581481933594
+paws-x:test:104,0,1,4,bei,Emma Townshend wird DGA Associates von David Godwin vertreten.,0.9902928471565247,0.9905266761779785,-0.00023382902145385742
+paws-x:test:1105,0,2,4,besiegte,"6 Alberto Martín Guillermo Coria mit 6:3, 3:6, 6:2",0.9943360090255737,0.9653480648994446,0.02898794412612915
+paws-x:test:1105,0,1,3,besiegte,"Guillermo Coria Alberto Martín mit 6:3, 3:6, 6:2.",0.9943360090255737,0.9715736508369446,0.02276235818862915
+paws-x:test:1105,0,1,5,Martín,"Guillermo Coria besiegte Alberto mit 6:3, 3:6, 6:2.",0.9943360090255737,0.9783773422241211,0.015958666801452637
+paws-x:test:1105,0,2,6,Coria,"6 Alberto Martín besiegte Guillermo mit 6:3, 3:6, 6:2",0.9943360090255737,0.9785014390945435,0.015834569931030273
+paws-x:test:1105,0,2,3,Martín,"6 Alberto besiegte Guillermo Coria mit 6:3, 3:6, 6:2",0.9943360090255737,0.9795725345611572,0.014763474464416504
+paws-x:test:1105,0,1,2,Coria,"Guillermo besiegte Alberto Martín mit 6:3, 3:6, 6:2.",0.9943360090255737,0.9818826913833618,0.012453317642211914
+paws-x:test:1105,0,2,7,mit,"6 Alberto Martín besiegte Guillermo Coria 6:3, 3:6, 6:2",0.9943360090255737,0.9828748106956482,0.011461198329925537
+paws-x:test:1105,0,1,6,mit,"Guillermo Coria besiegte Alberto Martín 6:3, 3:6, 6:2.",0.9943360090255737,0.9836236238479614,0.010712385177612305
+paws-x:test:1105,0,2,2,Alberto,"6 Martín besiegte Guillermo Coria mit 6:3, 3:6, 6:2",0.9943360090255737,0.9841280579566956,0.010207951068878174
+paws-x:test:1105,0,2,5,Guillermo,"6 Alberto Martín besiegte Coria mit 6:3, 3:6, 6:2",0.9943360090255737,0.9844020009040833,0.009934008121490479
+paws-x:test:1105,0,1,4,Alberto,"Guillermo Coria besiegte Martín mit 6:3, 3:6, 6:2.",0.9943360090255737,0.9853470921516418,0.008988916873931885
+paws-x:test:1105,0,1,1,Guillermo,"Coria besiegte Alberto Martín mit 6:3, 3:6, 6:2.",0.9943360090255737,0.9867982268333435,0.007537782192230225
+paws-x:test:1105,0,2,13,2,"6 Alberto Martín besiegte Guillermo Coria mit 6:3, 3:6, 6:",0.9943360090255737,0.988520622253418,0.005815386772155762
+paws-x:test:1105,0,2,8,6,"6 Alberto Martín besiegte Guillermo Coria mit:3, 3:6, 6:2",0.9943360090255737,0.9903512597084045,0.0039847493171691895
+paws-x:test:1105,0,1,7,6,"Guillermo Coria besiegte Alberto Martín mit:3, 3:6, 6:2.",0.9943360090255737,0.9909452199935913,0.003390789031982422
+paws-x:test:1105,0,1,12,2,"Guillermo Coria besiegte Alberto Martín mit 6:3, 3:6, 6:.",0.9943360090255737,0.9914117455482483,0.0029242634773254395
+paws-x:test:1105,0,1,10,6,"Guillermo Coria besiegte Alberto Martín mit 6:3, 3:, 6:2.",0.9943360090255737,0.9925015568733215,0.0018344521522521973
+paws-x:test:1105,0,2,9,3,"6 Alberto Martín besiegte Guillermo Coria mit 6:, 3:6, 6:2",0.9943360090255737,0.9925704598426819,0.0017655491828918457
+paws-x:test:1105,0,1,11,6,"Guillermo Coria besiegte Alberto Martín mit 6:3, 3:6,:2.",0.9943360090255737,0.9928066730499268,0.0015293359756469727
+paws-x:test:1105,0,1,8,3,"Guillermo Coria besiegte Alberto Martín mit 6:, 3:6, 6:2.",0.9943360090255737,0.9929205179214478,0.0014154911041259766
+paws-x:test:1105,0,2,1,6,"Alberto Martín besiegte Guillermo Coria mit 6:3, 3:6, 6:2",0.9943360090255737,0.9930073022842407,0.0013287067413330078
+paws-x:test:1105,0,2,10,3,"6 Alberto Martín besiegte Guillermo Coria mit 6:3,:6, 6:2",0.9943360090255737,0.9933183789253235,0.0010176301002502441
+paws-x:test:1105,0,1,9,3,"Guillermo Coria besiegte Alberto Martín mit 6:3,:6, 6:2.",0.9943360090255737,0.9933812022209167,0.0009548068046569824
+paws-x:test:1105,0,2,12,6,"6 Alberto Martín besiegte Guillermo Coria mit 6:3, 3:6,:2",0.9943360090255737,0.9936479330062866,0.0006880760192871094
+paws-x:test:1105,0,2,11,6,"6 Alberto Martín besiegte Guillermo Coria mit 6:3, 3:, 6:2",0.9943360090255737,0.9939653277397156,0.0003706812858581543
+paws-x:test:1239,0,2,5,Turingmaschine,"Wenn wir eine alternierende haben, verwenden wir die Ressource ATIME.",0.9988651275634766,0.9619938731193542,0.036871254444122314
+paws-x:test:1239,0,1,11,ATIME,"Wenn wir eine alternierende Turingmaschine verwenden, haben wir die Ressource.",0.9988651275634766,0.9632641077041626,0.035601019859313965
+paws-x:test:1239,0,2,11,ATIME,"Wenn wir eine alternierende Turingmaschine haben, verwenden wir die Ressource.",0.9988651275634766,0.965652585029602,0.03321254253387451
+paws-x:test:1239,0,1,5,Turingmaschine,"Wenn wir eine alternierende verwenden, haben wir die Ressource ATIME.",0.9988651275634766,0.9658569097518921,0.03300821781158447
+paws-x:test:1239,0,1,10,Ressource,"Wenn wir eine alternierende Turingmaschine verwenden, haben wir die ATIME.",0.9988651275634766,0.9828310012817383,0.01603412628173828
+paws-x:test:1239,0,2,10,Ressource,"Wenn wir eine alternierende Turingmaschine haben, verwenden wir die ATIME.",0.9988651275634766,0.9836591482162476,0.015205979347229004
+paws-x:test:1239,0,2,4,alternierende,"Wenn wir eine Turingmaschine haben, verwenden wir die Ressource ATIME.",0.9988651275634766,0.9842396974563599,0.0146254301071167
+paws-x:test:1239,0,1,4,alternierende,"Wenn wir eine Turingmaschine verwenden, haben wir die Ressource ATIME.",0.9988651275634766,0.9862632751464844,0.012601852416992188
+paws-x:test:1239,0,1,1,Wenn,"wir eine alternierende Turingmaschine verwenden, haben wir die Ressource ATIME.",0.9988651275634766,0.9908508658409119,0.008014261722564697
+paws-x:test:1239,0,2,1,Wenn,"wir eine alternierende Turingmaschine haben, verwenden wir die Ressource ATIME.",0.9988651275634766,0.9924410581588745,0.006424069404602051
+paws-x:test:1239,0,1,6,verwenden,"Wenn wir eine alternierende Turingmaschine, haben wir die Ressource ATIME.",0.9988651275634766,0.9953840374946594,0.0034810900688171387
+paws-x:test:1239,0,2,7,verwenden,"Wenn wir eine alternierende Turingmaschine haben, wir die Ressource ATIME.",0.9988651275634766,0.9968754053115845,0.00198972225189209
+paws-x:test:1239,0,2,8,wir,"Wenn wir eine alternierende Turingmaschine haben, verwenden die Ressource ATIME.",0.9988651275634766,0.9971072673797607,0.0017578601837158203
+paws-x:test:1239,0,2,2,wir,"Wenn eine alternierende Turingmaschine haben, verwenden wir die Ressource ATIME.",0.9988651275634766,0.9974360466003418,0.0014290809631347656
+paws-x:test:1239,0,1,3,eine,"Wenn wir alternierende Turingmaschine verwenden, haben wir die Ressource ATIME.",0.9988651275634766,0.9974991679191589,0.001365959644317627
+paws-x:test:1239,0,1,2,wir,"Wenn eine alternierende Turingmaschine verwenden, haben wir die Ressource ATIME.",0.9988651275634766,0.9977704882621765,0.0010946393013000488
+paws-x:test:1239,0,2,9,die,"Wenn wir eine alternierende Turingmaschine haben, verwenden wir Ressource ATIME.",0.9988651275634766,0.9978131055831909,0.0010520219802856445
+paws-x:test:1239,0,1,8,wir,"Wenn wir eine alternierende Turingmaschine verwenden, haben die Ressource ATIME.",0.9988651275634766,0.9980697631835938,0.0007953643798828125
+paws-x:test:1239,0,1,9,die,"Wenn wir eine alternierende Turingmaschine verwenden, haben wir Ressource ATIME.",0.9988651275634766,0.9981421232223511,0.0007230043411254883
+paws-x:test:1239,0,2,6,haben,"Wenn wir eine alternierende Turingmaschine, verwenden wir die Ressource ATIME.",0.9988651275634766,0.9981921315193176,0.0006729960441589355
+paws-x:test:1239,0,1,7,haben,"Wenn wir eine alternierende Turingmaschine verwenden, wir die Ressource ATIME.",0.9988651275634766,0.9984947443008423,0.00037038326263427734
+paws-x:test:1239,0,2,3,eine,"Wenn wir alternierende Turingmaschine haben, verwenden wir die Ressource ATIME.",0.9988651275634766,0.9987335205078125,0.0001316070556640625
+paws-x:test:4247,1,2,2,Wrixon,Henry war Ratspräsident und Frederick Brown Vorsitzender des Ausschusses.,0.7473267316818237,0.7796740531921387,-0.03234732151031494
+paws-x:test:4247,1,2,3,war,Henry Wrixon Ratspräsident und Frederick Brown Vorsitzender des Ausschusses.,0.7473267316818237,0.7647352814674377,-0.017408549785614014
+paws-x:test:4247,1,2,1,Henry,Wrixon war Ratspräsident und Frederick Brown Vorsitzender des Ausschusses.,0.7473267316818237,0.7633740305900574,-0.016047298908233643
+paws-x:test:4247,1,1,9,November,"Der Charakter und die Besetzung wurden am 20. enthüllt. als Fotiou in einem ""Behind the scenes-Video"", veröffentlicht von ""Nachbarn"" auf deren YouTube-Kanal, gesehen wurde.",0.7473267316818237,0.7577988505363464,-0.010472118854522705
+paws-x:test:4247,1,2,4,Ratspräsident,Henry Wrixon war und Frederick Brown Vorsitzender des Ausschusses.,0.7473267316818237,0.7570639848709106,-0.009737253189086914
+paws-x:test:4247,1,1,12,Fotiou,"Der Charakter und die Besetzung wurden am 20. November enthüllt. als in einem ""Behind the scenes-Video"", veröffentlicht von ""Nachbarn"" auf deren YouTube-Kanal, gesehen wurde.",0.7473267316818237,0.7562457323074341,-0.008919000625610352
+paws-x:test:4247,1,1,21,Nachbarn,"Der Charakter und die Besetzung wurden am 20. November enthüllt. als Fotiou in einem ""Behind the scenes-Video"", veröffentlicht von """" auf deren YouTube-Kanal, gesehen wurde.",0.7473267316818237,0.7538926005363464,-0.006565868854522705
+paws-x:test:4247,1,1,15,Behind,"Der Charakter und die Besetzung wurden am 20. November enthüllt. als Fotiou in einem "" the scenes-Video"", veröffentlicht von ""Nachbarn"" auf deren YouTube-Kanal, gesehen wurde.",0.7473267316818237,0.7408585548400879,0.00646817684173584
+paws-x:test:4247,1,2,6,Frederick,Henry Wrixon war Ratspräsident und Brown Vorsitzender des Ausschusses.,0.7473267316818237,0.7532800436019897,-0.005953311920166016
+paws-x:test:4247,1,2,7,Brown,Henry Wrixon war Ratspräsident und Frederick Vorsitzender des Ausschusses.,0.7473267316818237,0.7529369592666626,-0.005610227584838867
+paws-x:test:4247,1,1,11,als,"Der Charakter und die Besetzung wurden am 20. November enthüllt. Fotiou in einem ""Behind the scenes-Video"", veröffentlicht von ""Nachbarn"" auf deren YouTube-Kanal, gesehen wurde.",0.7473267316818237,0.7428675293922424,0.004459202289581299
+paws-x:test:4247,1,1,10,enthüllt,"Der Charakter und die Besetzung wurden am 20. November. als Fotiou in einem ""Behind the scenes-Video"", veröffentlicht von ""Nachbarn"" auf deren YouTube-Kanal, gesehen wurde.",0.7473267316818237,0.7507455348968506,-0.0034188032150268555
+paws-x:test:4247,1,1,1,Der,"Charakter und die Besetzung wurden am 20. November enthüllt. als Fotiou in einem ""Behind the scenes-Video"", veröffentlicht von ""Nachbarn"" auf deren YouTube-Kanal, gesehen wurde.",0.7473267316818237,0.7439297437667847,0.0033969879150390625
+paws-x:test:4247,1,1,13,in,"Der Charakter und die Besetzung wurden am 20. November enthüllt. als Fotiou einem ""Behind the scenes-Video"", veröffentlicht von ""Nachbarn"" auf deren YouTube-Kanal, gesehen wurde.",0.7473267316818237,0.7503008246421814,-0.002974092960357666
+paws-x:test:4247,1,2,9,des,Henry Wrixon war Ratspräsident und Frederick Brown Vorsitzender Ausschusses.,0.7473267316818237,0.7445470690727234,0.002779662609100342
+paws-x:test:4247,1,1,24,YouTube,"Der Charakter und die Besetzung wurden am 20. November enthüllt. als Fotiou in einem ""Behind the scenes-Video"", veröffentlicht von ""Nachbarn"" auf deren -Kanal, gesehen wurde.",0.7473267316818237,0.7500894069671631,-0.0027626752853393555
+paws-x:test:4247,1,1,2,Charakter,"Der und die Besetzung wurden am 20. November enthüllt. als Fotiou in einem ""Behind the scenes-Video"", veröffentlicht von ""Nachbarn"" auf deren YouTube-Kanal, gesehen wurde.",0.7473267316818237,0.7497048377990723,-0.002378106117248535
+paws-x:test:4247,1,1,20,von,"Der Charakter und die Besetzung wurden am 20. November enthüllt. als Fotiou in einem ""Behind the scenes-Video"", veröffentlicht ""Nachbarn"" auf deren YouTube-Kanal, gesehen wurde.",0.7473267316818237,0.7451634407043457,0.0021632909774780273
+paws-x:test:4247,1,1,18,Video,"Der Charakter und die Besetzung wurden am 20. November enthüllt. als Fotiou in einem ""Behind the scenes-"", veröffentlicht von ""Nachbarn"" auf deren YouTube-Kanal, gesehen wurde.",0.7473267316818237,0.7494337558746338,-0.0021070241928100586
+paws-x:test:4247,1,1,19,veröffentlicht,"Der Charakter und die Besetzung wurden am 20. November enthüllt. als Fotiou in einem ""Behind the scenes-Video"", von ""Nachbarn"" auf deren YouTube-Kanal, gesehen wurde.",0.7473267316818237,0.7493609189987183,-0.0020341873168945312
+paws-x:test:4247,1,1,25,Kanal,"Der Charakter und die Besetzung wurden am 20. November enthüllt. als Fotiou in einem ""Behind the scenes-Video"", veröffentlicht von ""Nachbarn"" auf deren YouTube-, gesehen wurde.",0.7473267316818237,0.7492066025733948,-0.001879870891571045
+paws-x:test:4247,1,1,17,scenes,"Der Charakter und die Besetzung wurden am 20. November enthüllt. als Fotiou in einem ""Behind the -Video"", veröffentlicht von ""Nachbarn"" auf deren YouTube-Kanal, gesehen wurde.",0.7473267316818237,0.749139130115509,-0.0018123984336853027
+paws-x:test:4247,1,2,5,und,Henry Wrixon war Ratspräsident Frederick Brown Vorsitzender des Ausschusses.,0.7473267316818237,0.7489532828330994,-0.0016265511512756348
+paws-x:test:4247,1,1,5,Besetzung,"Der Charakter und die wurden am 20. November enthüllt. als Fotiou in einem ""Behind the scenes-Video"", veröffentlicht von ""Nachbarn"" auf deren YouTube-Kanal, gesehen wurde.",0.7473267316818237,0.7457631230354309,0.0015636086463928223
+paws-x:test:4247,1,1,3,und,"Der Charakter die Besetzung wurden am 20. November enthüllt. als Fotiou in einem ""Behind the scenes-Video"", veröffentlicht von ""Nachbarn"" auf deren YouTube-Kanal, gesehen wurde.",0.7473267316818237,0.7458182573318481,0.001508474349975586
+paws-x:test:4247,1,1,6,wurden,"Der Charakter und die Besetzung am 20. November enthüllt. als Fotiou in einem ""Behind the scenes-Video"", veröffentlicht von ""Nachbarn"" auf deren YouTube-Kanal, gesehen wurde.",0.7473267316818237,0.7460609674453735,0.0012657642364501953
+paws-x:test:4247,1,1,8,20,"Der Charakter und die Besetzung wurden am. November enthüllt. als Fotiou in einem ""Behind the scenes-Video"", veröffentlicht von ""Nachbarn"" auf deren YouTube-Kanal, gesehen wurde.",0.7473267316818237,0.7484709024429321,-0.0011441707611083984
+paws-x:test:4247,1,2,10,Ausschusses,Henry Wrixon war Ratspräsident und Frederick Brown Vorsitzender des.,0.7473267316818237,0.7462038993835449,0.0011228322982788086
+paws-x:test:4247,1,1,22,auf,"Der Charakter und die Besetzung wurden am 20. November enthüllt. als Fotiou in einem ""Behind the scenes-Video"", veröffentlicht von ""Nachbarn"" deren YouTube-Kanal, gesehen wurde.",0.7473267316818237,0.7478423118591309,-0.0005155801773071289
+paws-x:test:4247,1,1,16,the,"Der Charakter und die Besetzung wurden am 20. November enthüllt. als Fotiou in einem ""Behind scenes-Video"", veröffentlicht von ""Nachbarn"" auf deren YouTube-Kanal, gesehen wurde.",0.7473267316818237,0.7478087544441223,-0.000482022762298584
+paws-x:test:4247,1,1,4,die,"Der Charakter und Besetzung wurden am 20. November enthüllt. als Fotiou in einem ""Behind the scenes-Video"", veröffentlicht von ""Nachbarn"" auf deren YouTube-Kanal, gesehen wurde.",0.7473267316818237,0.7468822002410889,0.0004445314407348633
+paws-x:test:4247,1,1,27,wurde,"Der Charakter und die Besetzung wurden am 20. November enthüllt. als Fotiou in einem ""Behind the scenes-Video"", veröffentlicht von ""Nachbarn"" auf deren YouTube-Kanal, gesehen.",0.7473267316818237,0.747668445110321,-0.00034171342849731445
+paws-x:test:4247,1,2,8,Vorsitzender,Henry Wrixon war Ratspräsident und Frederick Brown des Ausschusses.,0.7473267316818237,0.747054934501648,0.00027179718017578125
+paws-x:test:4247,1,1,26,gesehen,"Der Charakter und die Besetzung wurden am 20. November enthüllt. als Fotiou in einem ""Behind the scenes-Video"", veröffentlicht von ""Nachbarn"" auf deren YouTube-Kanal, wurde.",0.7473267316818237,0.7471354603767395,0.00019127130508422852
+paws-x:test:4247,1,1,14,einem,"Der Charakter und die Besetzung wurden am 20. November enthüllt. als Fotiou in ""Behind the scenes-Video"", veröffentlicht von ""Nachbarn"" auf deren YouTube-Kanal, gesehen wurde.",0.7473267316818237,0.7471709251403809,0.0001558065414428711
+paws-x:test:4247,1,1,7,am,"Der Charakter und die Besetzung wurden 20. November enthüllt. als Fotiou in einem ""Behind the scenes-Video"", veröffentlicht von ""Nachbarn"" auf deren YouTube-Kanal, gesehen wurde.",0.7473267316818237,0.7474575042724609,-0.00013077259063720703
+paws-x:test:4247,1,1,23,deren,"Der Charakter und die Besetzung wurden am 20. November enthüllt. als Fotiou in einem ""Behind the scenes-Video"", veröffentlicht von ""Nachbarn"" auf YouTube-Kanal, gesehen wurde.",0.7473267316818237,0.7473518252372742,-2.5093555450439453e-05
+paws-x:test:6262,1,2,6,Film,"Er produzierte seinen ersten Feature- im Mai 2011, führte Regie und schrieb ihn.",0.750178873538971,0.7657151818275452,-0.015536308288574219
+paws-x:test:6262,1,1,1,Die,"englische Küche dominierte die frühe nationale Küche; aber als neue Einwanderer aus anderen Ländern kamen, gewannen andere koloniale Suppen an Popularität.",0.750178873538971,0.7401432991027832,0.010035574436187744
+paws-x:test:6262,1,1,20,Suppen,"Die englische Küche dominierte die frühe nationale Küche; aber als neue Einwanderer aus anderen Ländern kamen, gewannen andere koloniale an Popularität.",0.750178873538971,0.757996678352356,-0.00781780481338501
+paws-x:test:6262,1,2,4,ersten,"Er produzierte seinen Feature-Film im Mai 2011, führte Regie und schrieb ihn.",0.750178873538971,0.7438921928405762,0.006286680698394775
+paws-x:test:6262,1,1,17,gewannen,"Die englische Küche dominierte die frühe nationale Küche; aber als neue Einwanderer aus anderen Ländern kamen, andere koloniale Suppen an Popularität.",0.750178873538971,0.756324291229248,-0.0061454176902771
+paws-x:test:6262,1,1,7,nationale,"Die englische Küche dominierte die frühe Küche; aber als neue Einwanderer aus anderen Ländern kamen, gewannen andere koloniale Suppen an Popularität.",0.750178873538971,0.7562235593795776,-0.0060446858406066895
+paws-x:test:6262,1,1,19,koloniale,"Die englische Küche dominierte die frühe nationale Küche; aber als neue Einwanderer aus anderen Ländern kamen, gewannen andere Suppen an Popularität.",0.750178873538971,0.7558422088623047,-0.00566333532333374
+paws-x:test:6262,1,1,2,englische,"Die Küche dominierte die frühe nationale Küche; aber als neue Einwanderer aus anderen Ländern kamen, gewannen andere koloniale Suppen an Popularität.",0.750178873538971,0.7558380365371704,-0.005659162998199463
+paws-x:test:6262,1,2,9,2011,"Er produzierte seinen ersten Feature-Film im Mai, führte Regie und schrieb ihn.",0.750178873538971,0.7557701468467712,-0.005591273307800293
+paws-x:test:6262,1,2,5,Feature,"Er produzierte seinen ersten -Film im Mai 2011, führte Regie und schrieb ihn.",0.750178873538971,0.7453387975692749,0.004840075969696045
+paws-x:test:6262,1,2,8,Mai,"Er produzierte seinen ersten Feature-Film im 2011, führte Regie und schrieb ihn.",0.750178873538971,0.7546755075454712,-0.004496634006500244
+paws-x:test:6262,1,1,3,Küche,"Die englische dominierte die frühe nationale Küche; aber als neue Einwanderer aus anderen Ländern kamen, gewannen andere koloniale Suppen an Popularität.",0.750178873538971,0.7543953657150269,-0.004216492176055908
+paws-x:test:6262,1,2,10,führte,"Er produzierte seinen ersten Feature-Film im Mai 2011, Regie und schrieb ihn.",0.750178873538971,0.7464870810508728,0.0036917924880981445
+paws-x:test:6262,1,1,9,aber,"Die englische Küche dominierte die frühe nationale Küche; als neue Einwanderer aus anderen Ländern kamen, gewannen andere koloniale Suppen an Popularität.",0.750178873538971,0.7537701725959778,-0.003591299057006836
+paws-x:test:6262,1,1,11,neue,"Die englische Küche dominierte die frühe nationale Küche; aber als Einwanderer aus anderen Ländern kamen, gewannen andere koloniale Suppen an Popularität.",0.750178873538971,0.7528882026672363,-0.002709329128265381
+paws-x:test:6262,1,2,11,Regie,"Er produzierte seinen ersten Feature-Film im Mai 2011, führte und schrieb ihn.",0.750178873538971,0.7526198625564575,-0.0024409890174865723
+paws-x:test:6262,1,1,18,andere,"Die englische Küche dominierte die frühe nationale Küche; aber als neue Einwanderer aus anderen Ländern kamen, gewannen koloniale Suppen an Popularität.",0.750178873538971,0.7524541020393372,-0.002275228500366211
+paws-x:test:6262,1,2,2,produzierte,"Er seinen ersten Feature-Film im Mai 2011, führte Regie und schrieb ihn.",0.750178873538971,0.7522975206375122,-0.0021186470985412598
+paws-x:test:6262,1,1,6,frühe,"Die englische Küche dominierte die nationale Küche; aber als neue Einwanderer aus anderen Ländern kamen, gewannen andere koloniale Suppen an Popularität.",0.750178873538971,0.7482576966285706,0.0019211769104003906
+paws-x:test:6262,1,1,8,Küche,"Die englische Küche dominierte die frühe nationale; aber als neue Einwanderer aus anderen Ländern kamen, gewannen andere koloniale Suppen an Popularität.",0.750178873538971,0.7520294189453125,-0.0018505454063415527
+paws-x:test:6262,1,2,12,und,"Er produzierte seinen ersten Feature-Film im Mai 2011, führte Regie schrieb ihn.",0.750178873538971,0.751970648765564,-0.0017917752265930176
+paws-x:test:6262,1,2,13,schrieb,"Er produzierte seinen ersten Feature-Film im Mai 2011, führte Regie und ihn.",0.750178873538971,0.7519571185112,-0.001778244972229004
+paws-x:test:6262,1,2,3,seinen,"Er produzierte ersten Feature-Film im Mai 2011, führte Regie und schrieb ihn.",0.750178873538971,0.7484342455863953,0.0017446279525756836
+paws-x:test:6262,1,2,14,ihn,"Er produzierte seinen ersten Feature-Film im Mai 2011, führte Regie und schrieb.",0.750178873538971,0.7486376762390137,0.0015411972999572754
+paws-x:test:6262,1,1,4,dominierte,"Die englische Küche die frühe nationale Küche; aber als neue Einwanderer aus anderen Ländern kamen, gewannen andere koloniale Suppen an Popularität.",0.750178873538971,0.7486964464187622,0.0014824271202087402
+paws-x:test:6262,1,1,10,als,"Die englische Küche dominierte die frühe nationale Küche; aber neue Einwanderer aus anderen Ländern kamen, gewannen andere koloniale Suppen an Popularität.",0.750178873538971,0.7487124800682068,0.0014663934707641602
+paws-x:test:6262,1,1,13,aus,"Die englische Küche dominierte die frühe nationale Küche; aber als neue Einwanderer anderen Ländern kamen, gewannen andere koloniale Suppen an Popularität.",0.750178873538971,0.7515760660171509,-0.0013971924781799316
+paws-x:test:6262,1,1,22,Popularität,"Die englische Küche dominierte die frühe nationale Küche; aber als neue Einwanderer aus anderen Ländern kamen, gewannen andere koloniale Suppen an.",0.750178873538971,0.7510980367660522,-0.0009191632270812988
+paws-x:test:6262,1,1,14,anderen,"Die englische Küche dominierte die frühe nationale Küche; aber als neue Einwanderer aus Ländern kamen, gewannen andere koloniale Suppen an Popularität.",0.750178873538971,0.7510697841644287,-0.0008909106254577637
+paws-x:test:6262,1,1,15,Ländern,"Die englische Küche dominierte die frühe nationale Küche; aber als neue Einwanderer aus anderen kamen, gewannen andere koloniale Suppen an Popularität.",0.750178873538971,0.7493257522583008,0.000853121280670166
+paws-x:test:6262,1,1,16,kamen,"Die englische Küche dominierte die frühe nationale Küche; aber als neue Einwanderer aus anderen Ländern, gewannen andere koloniale Suppen an Popularität.",0.750178873538971,0.7495597004890442,0.0006191730499267578
+paws-x:test:6262,1,1,12,Einwanderer,"Die englische Küche dominierte die frühe nationale Küche; aber als neue aus anderen Ländern kamen, gewannen andere koloniale Suppen an Popularität.",0.750178873538971,0.7505930662155151,-0.00041419267654418945
+paws-x:test:6262,1,2,7,im,"Er produzierte seinen ersten Feature-Film Mai 2011, führte Regie und schrieb ihn.",0.750178873538971,0.7498694658279419,0.00030940771102905273
+paws-x:test:6262,1,1,5,die,"Die englische Küche dominierte frühe nationale Küche; aber als neue Einwanderer aus anderen Ländern kamen, gewannen andere koloniale Suppen an Popularität.",0.750178873538971,0.7498775124549866,0.000301361083984375
+paws-x:test:6262,1,1,21,an,"Die englische Küche dominierte die frühe nationale Küche; aber als neue Einwanderer aus anderen Ländern kamen, gewannen andere koloniale Suppen Popularität.",0.750178873538971,0.7502752542495728,-9.638071060180664e-05
+paws-x:test:6262,1,2,1,Er,"produzierte seinen ersten Feature-Film im Mai 2011, führte Regie und schrieb ihn.",0.750178873538971,0.7502280473709106,-4.9173831939697266e-05
+paws-x:test:6302,1,1,8,Roger,"Sunny schnitt den Song im November 1973, Greenaway produzierte ihn und Chris Gunning kümmerte sich um das Arrangement und die Leitung.",0.7799250483512878,0.7685205340385437,0.01140451431274414
+paws-x:test:6302,1,1,7,1973,"Sunny schnitt den Song im November, Roger Greenaway produzierte ihn und Chris Gunning kümmerte sich um das Arrangement und die Leitung.",0.7799250483512878,0.7904112339019775,-0.010486185550689697
+paws-x:test:6302,1,2,11,in,"Rory Jennings, der Tommy Connolly spielt, spielt den Teenager Davros Big Finish Productions.",0.7799250483512878,0.7876232862472534,-0.007698237895965576
+paws-x:test:6302,1,1,2,schnitt,"Sunny den Song im November 1973, Roger Greenaway produzierte ihn und Chris Gunning kümmerte sich um das Arrangement und die Leitung.",0.7799250483512878,0.7727564573287964,0.007168591022491455
+paws-x:test:6302,1,2,10,Davros,"Rory Jennings, der Tommy Connolly spielt, spielt den Teenager in Big Finish Productions.",0.7799250483512878,0.7862104177474976,-0.006285369396209717
+paws-x:test:6302,1,1,10,produzierte,"Sunny schnitt den Song im November 1973, Roger Greenaway ihn und Chris Gunning kümmerte sich um das Arrangement und die Leitung.",0.7799250483512878,0.7748899459838867,0.005035102367401123
+paws-x:test:6302,1,1,13,Chris,"Sunny schnitt den Song im November 1973, Roger Greenaway produzierte ihn und Gunning kümmerte sich um das Arrangement und die Leitung.",0.7799250483512878,0.7751777172088623,0.004747331142425537
+paws-x:test:6302,1,2,9,Teenager,"Rory Jennings, der Tommy Connolly spielt, spielt den Davros in Big Finish Productions.",0.7799250483512878,0.7846206426620483,-0.004695594310760498
+paws-x:test:6302,1,2,7,spielt,"Rory Jennings, der Tommy Connolly spielt, den Teenager Davros in Big Finish Productions.",0.7799250483512878,0.7844421863555908,-0.0045171380043029785
+paws-x:test:6302,1,1,9,Greenaway,"Sunny schnitt den Song im November 1973, Roger produzierte ihn und Chris Gunning kümmerte sich um das Arrangement und die Leitung.",0.7799250483512878,0.7842881083488464,-0.004363059997558594
+paws-x:test:6302,1,1,6,November,"Sunny schnitt den Song im 1973, Roger Greenaway produzierte ihn und Chris Gunning kümmerte sich um das Arrangement und die Leitung.",0.7799250483512878,0.7840520739555359,-0.004127025604248047
+paws-x:test:6302,1,2,14,Productions,"Rory Jennings, der Tommy Connolly spielt, spielt den Teenager Davros in Big Finish.",0.7799250483512878,0.7764407396316528,0.0034843087196350098
+paws-x:test:6302,1,2,6,spielt,"Rory Jennings, der Tommy Connolly, spielt den Teenager Davros in Big Finish Productions.",0.7799250483512878,0.7765296697616577,0.003395378589630127
+paws-x:test:6302,1,2,1,Rory,"Jennings, der Tommy Connolly spielt, spielt den Teenager Davros in Big Finish Productions.",0.7799250483512878,0.7832580804824829,-0.0033330321311950684
+paws-x:test:6302,1,1,15,kümmerte,"Sunny schnitt den Song im November 1973, Roger Greenaway produzierte ihn und Chris Gunning sich um das Arrangement und die Leitung.",0.7799250483512878,0.7831833362579346,-0.0032582879066467285
+paws-x:test:6302,1,2,3,der,"Rory Jennings, Tommy Connolly spielt, spielt den Teenager Davros in Big Finish Productions.",0.7799250483512878,0.7829018831253052,-0.002976834774017334
+paws-x:test:6302,1,2,5,Connolly,"Rory Jennings, der Tommy spielt, spielt den Teenager Davros in Big Finish Productions.",0.7799250483512878,0.7773891687393188,0.002535879611968994
+paws-x:test:6302,1,1,4,Song,"Sunny schnitt den im November 1973, Roger Greenaway produzierte ihn und Chris Gunning kümmerte sich um das Arrangement und die Leitung.",0.7799250483512878,0.7824386954307556,-0.0025136470794677734
+paws-x:test:6302,1,1,12,und,"Sunny schnitt den Song im November 1973, Roger Greenaway produzierte ihn Chris Gunning kümmerte sich um das Arrangement und die Leitung.",0.7799250483512878,0.782267153263092,-0.0023421049118041992
+paws-x:test:6302,1,1,1,Sunny,"schnitt den Song im November 1973, Roger Greenaway produzierte ihn und Chris Gunning kümmerte sich um das Arrangement und die Leitung.",0.7799250483512878,0.782253086566925,-0.002328038215637207
+paws-x:test:6302,1,2,12,Big,"Rory Jennings, der Tommy Connolly spielt, spielt den Teenager Davros in Finish Productions.",0.7799250483512878,0.7821602821350098,-0.002235233783721924
+paws-x:test:6302,1,1,11,ihn,"Sunny schnitt den Song im November 1973, Roger Greenaway produzierte und Chris Gunning kümmerte sich um das Arrangement und die Leitung.",0.7799250483512878,0.7777689099311829,0.0021561384201049805
+paws-x:test:6302,1,2,8,den,"Rory Jennings, der Tommy Connolly spielt, spielt Teenager Davros in Big Finish Productions.",0.7799250483512878,0.7819060683250427,-0.001981019973754883
+paws-x:test:6302,1,2,4,Tommy,"Rory Jennings, der Connolly spielt, spielt den Teenager Davros in Big Finish Productions.",0.7799250483512878,0.7816851139068604,-0.0017600655555725098
+paws-x:test:6302,1,1,14,Gunning,"Sunny schnitt den Song im November 1973, Roger Greenaway produzierte ihn und Chris kümmerte sich um das Arrangement und die Leitung.",0.7799250483512878,0.7782752513885498,0.0016497969627380371
+paws-x:test:6302,1,1,22,Leitung,"Sunny schnitt den Song im November 1973, Roger Greenaway produzierte ihn und Chris Gunning kümmerte sich um das Arrangement und die.",0.7799250483512878,0.7783281803131104,0.0015968680381774902
+paws-x:test:6302,1,1,5,im,"Sunny schnitt den Song November 1973, Roger Greenaway produzierte ihn und Chris Gunning kümmerte sich um das Arrangement und die Leitung.",0.7799250483512878,0.7783573269844055,0.0015677213668823242
+paws-x:test:6302,1,2,2,Jennings,"Rory, der Tommy Connolly spielt, spielt den Teenager Davros in Big Finish Productions.",0.7799250483512878,0.7812222242355347,-0.0012971758842468262
+paws-x:test:6302,1,1,17,um,"Sunny schnitt den Song im November 1973, Roger Greenaway produzierte ihn und Chris Gunning kümmerte sich das Arrangement und die Leitung.",0.7799250483512878,0.7811973094940186,-0.0012722611427307129
+paws-x:test:6302,1,1,19,Arrangement,"Sunny schnitt den Song im November 1973, Roger Greenaway produzierte ihn und Chris Gunning kümmerte sich um das und die Leitung.",0.7799250483512878,0.7791610360145569,0.000764012336730957
+paws-x:test:6302,1,1,18,das,"Sunny schnitt den Song im November 1973, Roger Greenaway produzierte ihn und Chris Gunning kümmerte sich um Arrangement und die Leitung.",0.7799250483512878,0.7806754112243652,-0.0007503628730773926
+paws-x:test:6302,1,1,21,die,"Sunny schnitt den Song im November 1973, Roger Greenaway produzierte ihn und Chris Gunning kümmerte sich um das Arrangement und Leitung.",0.7799250483512878,0.7794222831726074,0.0005027651786804199
+paws-x:test:6302,1,2,13,Finish,"Rory Jennings, der Tommy Connolly spielt, spielt den Teenager Davros in Big Productions.",0.7799250483512878,0.7803561687469482,-0.0004311203956604004
+paws-x:test:6302,1,1,16,sich,"Sunny schnitt den Song im November 1973, Roger Greenaway produzierte ihn und Chris Gunning kümmerte um das Arrangement und die Leitung.",0.7799250483512878,0.7797873020172119,0.00013774633407592773
+paws-x:test:6302,1,1,20,und,"Sunny schnitt den Song im November 1973, Roger Greenaway produzierte ihn und Chris Gunning kümmerte sich um das Arrangement die Leitung.",0.7799250483512878,0.7798529863357544,7.206201553344727e-05
+paws-x:test:6302,1,1,3,den,"Sunny schnitt Song im November 1973, Roger Greenaway produzierte ihn und Chris Gunning kümmerte sich um das Arrangement und die Leitung.",0.7799250483512878,0.7799088358879089,1.621246337890625e-05
