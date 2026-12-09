@@ -4,6 +4,8 @@ AzSemBench is an Azerbaijani sentence-pair benchmark for semantic textual simila
 
 ## PAWS-X experiment files
 
+The [13-model PAWS-X experiment](notebooks/13_models_experiment/README.md) includes one notebook per model setting and a results collector. Its [results folder](notebooks/13_models_experiment/results/README.md) records the completed runs on the repaired eight-language cohort.
+
 The PAWS-X branch adds the original and repaired workbooks, executed experiments, and the matched 18-method results across eight languages. [Full experiment record](docs/experiment-record.md) ? [Results index](results/README.md) ? [Latest matched comparison](results/pawsx_all_languages/README.md)
 
 ## Repository contents
